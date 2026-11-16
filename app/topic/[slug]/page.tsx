@@ -9,6 +9,21 @@ type Props = {
   params: Promise<{ slug: string }>;
 };
 
+const MAX_STORIES = 60;
+
+// Only the fields the shelf store needs — keeps the client payload small.
+function toSavedStory(s: any) {
+  return {
+    id: s.id,
+    topic: s.topic,
+    headline: s.headline,
+    dek: s.dek,
+    source: s.source,
+    sourceUrl: s.sourceUrl,
+    imageUrl: s.imageUrl,
+  };
+}
+
 function getImageUrl(story: any) {
   if (story.imageUrl) return story.imageUrl;
   const q = `${story.headline.split(" ").slice(0, 4).join(" ")} ${story.topic}`;
@@ -35,7 +50,10 @@ export default async function TopicPage({ params }: Props) {
     notFound();
   }
 
-  const stories = getStoriesByTopic(slug);
+  // Stories are newest-first. Cap the page: rendering every story ever collected
+  // grows unbounded and exceeded Vercel's 20 MB ISR page limit.
+  const allStories = getStoriesByTopic(slug);
+  const stories = allStories.slice(0, MAX_STORIES);
   const label = TOPIC_LABELS[slug] || slug;
 
   if (stories.length === 0) {
@@ -68,7 +86,8 @@ export default async function TopicPage({ params }: Props) {
           {label}
         </h1>
         <p className="text-[var(--text-muted)] mt-4 text-lg">
-          {stories.length} {stories.length === 1 ? "story" : "stories"}
+          {allStories.length} {allStories.length === 1 ? "story" : "stories"}
+          {allStories.length > stories.length && ` · showing latest ${stories.length}`}
         </p>
       </div>
 
@@ -114,7 +133,7 @@ export default async function TopicPage({ params }: Props) {
                   <span className="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">
                     {story.source}
                   </span>
-                  <SaveButton story={story} />
+                  <SaveButton story={toSavedStory(story)} />
                 </div>
               </div>
             </article>
