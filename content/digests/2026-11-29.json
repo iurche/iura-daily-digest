@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-29",
+  "heroStoryId": "2026-11-29-product-design-0",
+  "stories": [
+    {
+      "id": "2026-11-29-product-design-0",
+      "topic": "product-design",
+      "headline": "Product design trends 2026: personality that can't be prompted",
+      "dek": "DesignRush argues differentiation now comes from distinctive, adaptive products, with personality reserved for onboarding and brand moments while core workflows stay clean.",
+      "source": "DesignRush",
+      "sourceUrl": "https://www.designrush.com/trends/product-design-trends",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": true
+    },
+    {
+      "id": "2026-11-29-product-design-1",
+      "topic": "product-design",
+      "headline": "Navigating the next decade as a product designer in tech",
+      "dek": "Atlassian notes the engineering-product-design triad is now standard practice and design literacy is spreading across PMs, engineers and researchers.",
+      "source": "Atlassian",
+      "sourceUrl": "https://www.atlassian.com/blog/how-we-build/navigating-the-next-decade-as-a-product-designer-in-tech",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-product-design-2",
+      "topic": "product-design",
+      "headline": "Product management trends 2026: the PM role splits as AI rises",
+      "dek": "Userpilot argues the PM role is dividing in two while AI becomes a baseline expectation and teams shift from output to outcomes.",
+      "source": "Userpilot",
+      "sourceUrl": "https://userpilot.com/blog/product-management-trends-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ux-research-0",
+      "topic": "ux-research",
+      "headline": "UX research tools by phase: matching methods to the Double Diamond",
+      "dek": "UserTesting maps research deliverables, methods and tools to each design phase, recommending a repository that auto-clusters findings into themes.",
+      "source": "UserTesting",
+      "sourceUrl": "https://www.usertesting.com/blog/ux-research-tools",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ux-research-1",
+      "topic": "ux-research",
+      "headline": "Figma's guide to UX design research methods",
+      "dek": "A practical overview of research methods and how they feed into interactive prototyping without code.",
+      "source": "Figma",
+      "sourceUrl": "https://figma.com/resource-library/ux-design-research-methods/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ux-research-2",
+      "topic": "ux-research",
+      "headline": "65 UX methods and when to use them",
+      "dek": "A reference catalogue of UX methods organised by when each fits in the process.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/65-ux-methods-and-when-to-use-them-73e70c742d12",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ai-tools-0",
+      "topic": "ai-tools",
+      "headline": "Claude Design lets anyone create slides, prototypes and marketing assets",
+      "dek": "Anthropic's Claude Design is among the 2026 launches in enterprise AI roundups, alongside OpenAI's Agents SDK Sandbox Agents and AWS Agent Registry.",
+      "source": "eMarketer",
+      "sourceUrl": "https://www.emarketer.com/content/google-anthropic-microsoft-release-productivity-enhancing-enterprise-tools-video-features",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ai-tools-1",
+      "topic": "ai-tools",
+      "headline": "Daily AI Launch Radar: Copilot Chat sees cloud-agent sessions",
+      "dek": "Roundup of agent-workflow and voice-agent launches, including GitHub Copilot Chat visibility into cloud-agent sessions.",
+      "source": "Kingy AI",
+      "sourceUrl": "https://kingy.ai/ai-launch-tracker/2026-06-11-ai-launch-radar/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ai-research-0",
+      "topic": "ai-research",
+      "headline": "McKinsey: the next innovation revolution is powered by AI",
+      "dek": "Identifies three routes for AI to speed innovation: faster design generation, surrogate models for evaluating candidates, and quicker research operations.",
+      "source": "McKinsey",
+      "sourceUrl": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-next-innovation-revolution-powered-by-ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ai-research-1",
+      "topic": "ai-research",
+      "headline": "2025's AI-fueled scientific breakthroughs",
+      "dek": "Axios rounds up AI advances in diagnosis, extreme-weather forecasting and lower-emission cement ingredients.",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-ai-research-2",
+      "topic": "ai-research",
+      "headline": "Machine intelligence for scientific discovery and engineering invention",
+      "dek": "Georgetown CSET checks global publication data for whether AI's spread into gene editing and chip design shows up in research output.",
+      "source": "CSET Georgetown",
+      "sourceUrl": "https://cset.georgetown.edu/publication/machine-intelligence-for-scientific-discovery-and-engineering-invention/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-iot-hardware-0",
+      "topic": "iot-hardware",
+      "headline": "LoRaWAN tops 125 million IoT devices worldwide",
+      "dek": "Deployments are accelerating, with leading networks growing up to 50% a year.",
+      "source": "IoT industry press",
+      "sourceUrl": "https://www.rcrwireless.com/category/sensors",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-iot-hardware-1",
+      "topic": "iot-hardware",
+      "headline": "Fast Company IoT: Trustable Technology Mark for connected devices",
+      "dek": "A labeling scheme aims to signal trustworthiness of connected consumer devices.",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/section/iot",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-iot-hardware-2",
+      "topic": "iot-hardware",
+      "headline": "Computer Weekly IoT news: security and scale",
+      "dek": "Coverage of IoT security as device counts grow across cellular and LPWA networks.",
+      "source": "Computer Weekly",
+      "sourceUrl": "https://www.computerweekly.com/news/Internet-of-Things-IoT/page/3",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-aiot-0",
+      "topic": "aiot",
+      "headline": "AI upgrades the Internet of Things",
+      "dek": "Communications of the ACM on how AI is reshaping sensing, computing and networking in IoT systems.",
+      "source": "Communications of the ACM",
+      "sourceUrl": "https://cacm.acm.org/news/ai-upgrades-the-internet-of-things",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-aiot-1",
+      "topic": "aiot",
+      "headline": "The convergence of AI and IoT in the embedded space",
+      "dek": "Renesas on running intelligence on constrained devices, where model size, energy and security remain the open issues.",
+      "source": "Renesas",
+      "sourceUrl": "https://www.renesas.com/us/en/blogs/convergence-ai-and-iot-embedded-space",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-aiot-2",
+      "topic": "aiot",
+      "headline": "What is AIoT? Cisco on real-time anomaly detection",
+      "dek": "Cisco frames AIoT as analysing device data to flag anomalies and threats in real time.",
+      "source": "Cisco",
+      "sourceUrl": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-aiot.html",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-smart-agriculture-0",
+      "topic": "smart-agriculture",
+      "headline": "AI for green agriculture and sustainable resource management",
+      "dek": "IEEE notes more energy-efficient AI models are emerging but adoption is limited and sustainability data quality is often poor.",
+      "source": "IEEE Innovate",
+      "sourceUrl": "https://innovate.ieee.org/innovation-spotlight/ai-for-green-agriculture-and-sustainable-resource-management/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-smart-agriculture-1",
+      "topic": "smart-agriculture",
+      "headline": "Edge AI for precise irrigation and greenhouse control",
+      "dek": "A review in Applied Sciences describes running AI at the edge to cut energy-intensive data transmission.",
+      "source": "MDPI Applied Sciences",
+      "sourceUrl": "https://www.mdpi.com/2076-3417/16/1/225/html",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-smart-agriculture-2",
+      "topic": "smart-agriculture",
+      "headline": "ITU: AI and IoT use cases in digital agriculture",
+      "dek": "A focus-group report catalogues use cases, environmental impacts and recommendations for productivity and sustainability.",
+      "source": "ITU",
+      "sourceUrl": "https://itu.int/en/ITU-T/focusgroups/ai4a/Documents/Deliverables/FGAI4A-05.pdf",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-career-signals-0",
+      "topic": "career-signals",
+      "headline": "Factorial: Senior Director of Product Design, Barcelona",
+      "dek": "€120k–150k plus equity; director-level design leadership role.",
+      "source": "Factorial (General Catalyst jobs)",
+      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268757-senior-director-of-product-design",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-career-signals-1",
+      "topic": "career-signals",
+      "headline": "Factorial: Senior/Staff Product Designer, Barcelona",
+      "dek": "€68k–107k; partners with the Design Director and product leadership.",
+      "source": "Factorial (General Catalyst jobs)",
+      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268764-senior-staff-product-designer",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-career-signals-2",
+      "topic": "career-signals",
+      "headline": "Wallapop: Senior Product Designer, Barcelona",
+      "dek": "Asks for 8–10 years of product design experience, 5+ at senior or lead level.",
+      "source": "Wallapop",
+      "sourceUrl": "https://job-boards.greenhouse.io/wallapop/jobs/4483615101",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-29-career-signals-3",
+      "topic": "career-signals",
+      "headline": "Spendesk: Lead Product Designer, Barcelona",
+      "dek": "Interview includes a live workshop on product thinking, systems thinking and design leadership.",
+      "source": "Spendesk",
+      "sourceUrl": "https://www.indexventures.com/startup-jobs/spendesk/lead-product-designer-1/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "isHero": false
+    }
+  ]
+}
