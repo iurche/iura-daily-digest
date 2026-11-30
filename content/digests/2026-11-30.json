@@ -1,0 +1,303 @@
+{
+  "date": "2026-11-30",
+  "heroStoryId": "2026-11-30-product-design-0",
+  "stories": [
+    {
+      "id": "2026-11-30-product-design-0",
+      "topic": "product-design",
+      "headline": "The PM role is splitting in two, with the middle ground shrinking",
+      "dek": "Userpilot's 2026 outlook cites 14% YoY growth in PM postings and argues the role is dividing into two tracks while hiring stays hard.",
+      "source": "Userpilot",
+      "sourceUrl": "https://userpilot.com/blog/product-management-trends-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": true
+    },
+    {
+      "id": "2026-11-30-product-design-1",
+      "topic": "product-design",
+      "headline": "10 product design trends for 2026 and where each one actually works",
+      "dek": "DesignRush suggests personality belongs in marketing and onboarding while core workflows stay clean. Vendor content, so treat it as directional.",
+      "source": "DesignRush",
+      "sourceUrl": "https://www.designrush.com/trends/product-design-trends",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-product-design-2",
+      "topic": "product-design",
+      "headline": "Navigating the next decade as a product designer in tech",
+      "dek": "Atlassian argues design is now a core competency and the engineering-product-design triad is standard practice.",
+      "source": "Atlassian",
+      "sourceUrl": "https://www.atlassian.com/blog/how-we-build/navigating-the-next-decade-as-a-product-designer-in-tech",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-product-design-3",
+      "topic": "product-design",
+      "headline": "RSA appoints new Royal Designers for Industry, including Durrell Bishop",
+      "dek": "The UK's Royal Society for Arts named its 2026 cohort of Royal Designers for Industry, including the product and interaction designer.",
+      "source": "Dezeen",
+      "sourceUrl": "https://dezeen.com/2026/11/26/royal-society-for-arts-royal-designers-industry",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ux-research-0",
+      "topic": "ux-research",
+      "headline": "Research Tools Radar: Redge free tier, Crowdmines MCP, QuestionPro buys Contlo",
+      "dek": "Redge launched a free self-serve tier for combined qual and quant studies with AI probing. Crowdmines released an MCP for running cross-tabs in natural language.",
+      "source": "Insight Platforms",
+      "sourceUrl": "https://www.insightplatforms.com/news/research-tools-radar-for-nov-11th-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ux-research-1",
+      "topic": "ux-research",
+      "headline": "UX Roundup: AI is weaker at hard-to-verify work like UX analysis than at coding",
+      "dek": "Jakob Nielsen's roundup weighs new METR data on AI capability doubling against the difficulty of verifying design and usability work.",
+      "source": "UX Tigers",
+      "sourceUrl": "https://www.uxtigers.com/post/ux-roundup-20261123",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ux-research-2",
+      "topic": "ux-research",
+      "headline": "Best AI tools for UX research in 2026: 15 tools compared",
+      "dek": "A comparison of AI moderators, synthesis and repository tools. Vendor-authored, so useful as a map of the category rather than a ranking.",
+      "source": "BuildBetter",
+      "sourceUrl": "https://blog.buildbetter.ai/best-ai-tools-ux-research-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ai-tools-0",
+      "topic": "ai-tools",
+      "headline": "AI models released in November 2026: tracker",
+      "dek": "Tracks November releases including Claude Fable 5.2, OpenAI GPT-6.2 and Google Gemini 4 variants. Aggregator data; verify against vendor announcements.",
+      "source": "nocode.mba",
+      "sourceUrl": "https://www.nocode.mba/ai-release-tracker/2026/11",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ai-tools-1",
+      "topic": "ai-tools",
+      "headline": "New AI tools November 2026: launches, deals, shutdowns",
+      "dek": "Monthly roundup of AI tool launches, acquisitions and shutdowns.",
+      "source": "Tool Directory",
+      "sourceUrl": "https://tooldirectory.ai/blog/ai-tools-news-november-2026",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ai-tools-2",
+      "topic": "ai-tools",
+      "headline": "Product launches recap: AI agents, Mac and dev tools",
+      "dek": "Today's launch digest highlights Voice Cursor, Skillland and other agent products.",
+      "source": "Startup Corners",
+      "sourceUrl": "https://startupcorners.com/digest/product-digest-2026-11-30",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ai-research-0",
+      "topic": "ai-research",
+      "headline": "2025's AI-fueled scientific breakthroughs",
+      "dek": "Year-in-review of AI in diagnostics, materials such as cement alternatives, and extreme-weather prediction, plus the US federal Genesis Mission.",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ai-research-1",
+      "topic": "ai-research",
+      "headline": "Benjamin Kompa and the push for autonomous science tools",
+      "dek": "MIT Technology Review profiles an innovator building tools that automate parts of the scientific process.",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/innovator/benjamin-kompa-autonomous-science-tools/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-ai-research-2",
+      "topic": "ai-research",
+      "headline": "The next innovation revolution, powered by AI",
+      "dek": "McKinsey argues AI can accelerate R&D and create entirely new products and services.",
+      "source": "McKinsey",
+      "sourceUrl": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-next-innovation-revolution-powered-by-ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-iot-hardware-0",
+      "topic": "iot-hardware",
+      "headline": "IoT devices to exceed 40.6 billion by 2034, with smart rings a rising category",
+      "dek": "Built In's guide, updated April 2026, covers connected wearables and device-count forecasts.",
+      "source": "Built In",
+      "sourceUrl": "https://builtin.com/internet-things/iot-devices",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-iot-hardware-1",
+      "topic": "iot-hardware",
+      "headline": "The next generation of connected IoT needs standards and smaller, cheaper sensors",
+      "dek": "Panasonic argues fragmented ecosystems and standards leave connected devices clunky.",
+      "source": "Panasonic",
+      "sourceUrl": "https://connect.na.panasonic.com/blog/toughbook/the-next-generation-of-connected-iot",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-iot-hardware-2",
+      "topic": "iot-hardware",
+      "headline": "Embedded sensor news: STMicro time-of-flight sensor with 4 m range",
+      "dek": "CNX Software tracks new sensor and embedded hardware releases.",
+      "source": "CNX Software",
+      "sourceUrl": "https://www.cnx-software.com/news/sensor/page/12/?amp=1",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-aiot-0",
+      "topic": "aiot",
+      "headline": "AI upgrades the Internet of Things",
+      "dek": "Communications of the ACM on how machine learning is moving into IoT devices and the challenges it brings.",
+      "source": "CACM",
+      "sourceUrl": "https://cacm.acm.org/news/ai-upgrades-the-internet-of-things",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-aiot-1",
+      "topic": "aiot",
+      "headline": "AIoT: the convergence of AI and IoT across sensors, edge, fog and cloud",
+      "dek": "A Frontiers research topic on integrating AI across the IoT stack, with edge intelligence and lightweight models a recurring theme.",
+      "source": "Frontiers",
+      "sourceUrl": "https://www.frontiersin.org/research-topics/73661",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-aiot-2",
+      "topic": "aiot",
+      "headline": "The convergence of AI and IoT in the embedded space",
+      "dek": "Renesas on running AI on resource-limited devices. Vendor perspective.",
+      "source": "Renesas",
+      "sourceUrl": "https://www.renesas.com/us/en/blogs/convergence-ai-and-iot-embedded-space",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-smart-agriculture-0",
+      "topic": "smart-agriculture",
+      "headline": "Edge AI moves agricultural intelligence from the cloud to the field",
+      "dek": "EE Times reports Nvidia sees farm systems moving beyond single tasks like weed detection and plant health monitoring.",
+      "source": "EE Times",
+      "sourceUrl": "https://www.eetimes.com/edge-ai-moves-agricultural-intelligence-from-the-cloud-to-the-field/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-smart-agriculture-1",
+      "topic": "smart-agriculture",
+      "headline": "IoT and machine learning for multi-horizon soil moisture forecasting",
+      "dek": "A November 2026 Springer study proposes an edge ML framework for soil moisture forecasting in precision agriculture.",
+      "source": "Springer",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s44397-026-00099-1",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-smart-agriculture-2",
+      "topic": "smart-agriculture",
+      "headline": "SMART-CAB: edge AIoT system for Chinese cabbage cultivation",
+      "dek": "An MDPI paper combines YOLOv5 crop-condition detection with sensor thresholds; the model raises alerts but does not control actuators.",
+      "source": "MDPI",
+      "sourceUrl": "https://www.mdpi.com/2571-5577/9/11/243",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-smart-agriculture-3",
+      "topic": "smart-agriculture",
+      "headline": "Smart farming tools aim to help farmers through El Niño drought",
+      "dek": "A Philippine Tribune profile of an app that helps farmers detect plant diseases with AI.",
+      "source": "Philippine Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/11/29/smart-farming-technologies-aid-sustainable-agriculture",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-career-signals-0",
+      "topic": "career-signals",
+      "headline": "Factorial: Senior Director of Product Design (Barcelona)",
+      "dek": "Listed at €120,000–€150,000 plus equity; posted October 2026.",
+      "source": "Factorial via General Catalyst",
+      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268757-senior-director-of-product-design",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-career-signals-1",
+      "topic": "career-signals",
+      "headline": "Factorial: Senior/Staff Product Designer (Barcelona)",
+      "dek": "Listed at €68,000–€107,000, partnering with the Design Director and product leadership.",
+      "source": "Factorial via General Catalyst",
+      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268764-senior-staff-product-designer",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-career-signals-2",
+      "topic": "career-signals",
+      "headline": "Wallapop: Senior Product Designer",
+      "dek": "Looking for a very senior profile, ideally 8–10 years of experience with 5+ at senior or lead level.",
+      "source": "Wallapop (Greenhouse)",
+      "sourceUrl": "https://job-boards.greenhouse.io/wallapop/jobs/4483615101",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-11-30-career-signals-3",
+      "topic": "career-signals",
+      "headline": "Spendesk: Senior Product Designer (hybrid, AI-powered workflows)",
+      "dek": "Hybrid Barcelona role focused on AI-powered workflows.",
+      "source": "Index Ventures",
+      "sourceUrl": "https://www.indexventures.com/startup-jobs/spendesk/senior-product-designer-4/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "isHero": false
+    }
+  ]
+}
