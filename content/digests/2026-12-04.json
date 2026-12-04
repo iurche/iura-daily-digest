@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-04",
+  "heroStoryId": "2026-12-04-in-the-world-0",
+  "stories": [
+    {
+      "id": "2026-12-04-in-the-world-0",
+      "topic": "in-the-world",
+      "headline": "Rethinking governance for AI at scale",
+      "dek": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSZXRoaW5raW5nJTIwZ292ZXJuYW5jZSUyMGZvciUyMEFJJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTYzNjU5MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-1",
+      "topic": "in-the-world",
+      "headline": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+      "dek": "Mike Benz pushed conspiracy theories that helped inspire DOGE to destroy USAID. Then the government hired him. The result? The release of files that have put people at risk all over the world.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+      "publishedAt": "Thu, 03 Dec 2026 10:30:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1612278920639-cfbae3835fee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjB0aGUlMjBUcnVtcCUyMEFkbWluaXN0cmF0aW9uJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTYzNjU5MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by History in HD on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-2",
+      "topic": "in-the-world",
+      "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "dek": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX.\nThe reason they avoided the",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "publishedAt": "2026-12-04T00:06:25.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1663008519747-9da38bbfd132?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUZXNsYSUyMHNoYXJlaG9sZGVycyUyMGxhdmlzaCUyMHByYWlzZSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2MzY1OTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Prometheus 🔥 on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "1 in 5 workers who use AI say it’s slowing them down in this specific way",
+      "dek": "It’s clear that AI is changing the way we work—but what isn’t clear is if it is actually making us more productive, and what is lost as a result.\nFor its November report, Gallup polled 21,648 U.S. employees and found that while artificial intelligence helps employees save time on specific tasks, 21%",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91651713/workers-who-use-ai-say-its-slowing-them-down-in-this-specific-way",
+      "publishedAt": "2026-12-03T23:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1577199001468-44c049e7603f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxJTIwaW4lMjA1JTIwd29ya2VycyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2MzY1OTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Shubham Verma on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "The NSA's six steps to prepare for post-quantum cryptography",
+      "dek": "Preparing for quantum-safe encryption means securing today's systems.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "publishedAt": "Thu, 03 Dec 2026 22:46:16 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1783093127902-b4d2ca8246c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBOU0ElMjdzJTIwc2l4JTIwc3RlcHMlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjM2NTkxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "publishedAt": "Fri, 04 Dec 2026 04:17:06 +0000",
+      "imageUrl": "https://images.pexels.com/photos/3665443/pexels-photo-3665443.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Jeremy Waterhouse on Pexels"
+    },
+    {
+      "id": "2026-12-04-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "Building for two complementary modes of AI work",
+      "dek": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1651847162774-2b3d32468388?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxCdWlsZGluZyUyMGZvciUyMHR3byUyMGNvbXBsZW1lbnRhcnklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjM2NTkxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Klim Musalimov on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "The Download: A renewables power couple and encryption alarm bells",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "publishedAt": "Thu, 03 Dec 2026 13:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1508791290064-c27cc1ef7a9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMEElMjByZW5ld2FibGVzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTYzNjU5MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by American Public Power Association on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "Silicon Valley, is this your king?",
+      "dek": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals n",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "publishedAt": "2026-12-03T23:15:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1678564205744-3dc5913fc3fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTaWxpY29uJTIwVmFsbGV5JTJDJTIwaXMlMjB0aGlzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTYzNjU5MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Rumors of the encryption AI apocalypse keep coming",
+      "dek": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "publishedAt": "2026-12-03T22:59:14.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1740477959006-798042a324aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSdW1vcnMlMjBvZiUyMHRoZSUyMGVuY3J5cHRpb24lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjM2NTkxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Markus Winkler on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "9 big moments from Jensen Huang’s hearing",
+      "dek": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "publishedAt": "2026-12-03T21:47:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1795107646072-edd9ac9f6c39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw5JTIwYmlnJTIwbW9tZW50cyUyMGZyb20lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjM2NTkxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-04-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "Congress to Jensen: Seriously?",
+      "dek": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "publishedAt": "2026-12-03T21:36:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1635627013734-f66718a70c7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDb25ncmVzcyUyMHRvJTIwSmVuc2VuJTNBJTIwU2VyaW91c2x5JTNGJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTYzNjU5MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Dulcey Lima on Unsplash"
+    }
+  ]
+}
