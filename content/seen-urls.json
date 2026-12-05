@@ -1,49 +1,5 @@
 [
   {
-    "url": "https://www.technologyreview.com/2026/11/05/1144908/the-download-texas-fragile-ai-boom-us-energy-policy/",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://www.wired.com/story/a-new-uk-ban-sparks-fears-of-unprecedented-sex-censorship/",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/04/snapchat-surpasses-30m-paid-subscribers/",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://www.fastcompany.com/91624559/stop-climbing-the-wrong-mountain-leadership-wealth-happiness",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://arstechnica.com/cars/2026/11/mercedes-amg-gt-4-door-coupe-first-drive-where-tech-and-fun-collide/",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://sshhole.com",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/05/1148062/permitting-reform/",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/04/1148022/us-energy-midterm/",
-    "date": "2026-11-05"
-  },
-  {
-    "url": "https://www.wired.com/story/the-biggest-pro-ai-super-pac-network-didnt-really-impact-the-midterms/",
-    "date": "2026-11-05"
-  },
-  {
     "url": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
     "date": "2026-11-06"
   },
@@ -1574,5 +1530,145 @@
   {
     "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
     "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.airtable.com/articles/product/product-management-trends",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://antmurphy.medium.com/how-product-is-changing-in-2026-78a08f150aca",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.toptal.com/designers/ux-research/guide-to-ux-research-methods",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.qualtrics.com/articles/strategy-research/ux-research-tools",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://ixdf.org/literature/article/ux-design-tools-definitive-guide",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://newegg.com/insider/ai-news-this-week-november-30-december-4-2026",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://opper.ai/model-releases",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://blog.mean.ceo/ai-product-launches-news-december-2026",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://llm-stats.com/llm-updates",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://venturebeat.com/technology/four-ai-research-trends-enterprise-teams-should-watch-in-2026",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.fastcompany.com/91609818/applied-ai-next-big-things-in-tech-2026",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://interestingengineering.substack.com/p/convergence-signals-bridging-research",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://iot-analytics.com/edge-ai-chipset-market/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://electronics360.globalspec.com/article/23240/ces-2026-nordic-semiconductor-simplifies-edge-ai-for-billions-of-iot-devices",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://telconews.ca/story/edge-ai-security-risc-v-to-redefine-iot-chips-by-2026",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://iotdigest.substack.com/p/iot-news-digest-2648",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.iotevolutionworld.com/iot/articles/463180-aiot-2026-from-edge-intelligence-agentic-systems.htm",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.hikvision.com/us-en/newsroom/blog/2026/top-5-aiot-trends-in-2026/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://electronics360.globalspec.com/article/22543/aiot-is-here-how-intelligent-systems-are-redefining-the-connected-world",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://ivtinternational.com/news/agriculture/john-deere-acquires-crop-intelligence-firm-orchard-ai.html",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://agweb.com/news/crops/ai-does-numbers-crunching-so-farmers-dont-have",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.precisionfarmingdealer.com/articles/7389-precision-farming-dealers-best-of-the-web-december-2-2026",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://news.uga.edu/precision-agriculture-sensors-help-farmers-detect-drought-disease-and-crop-stress-early/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://unu.edu/vie/news/5-benefits-innovative-iot-irrigation-changing-climate",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.fastcompany.com/91631691/want-to-increase-roi-on-ai-bridge-the-ai-culture-gap-leadership-ai",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "date": "2026-12-05"
   }
 ]

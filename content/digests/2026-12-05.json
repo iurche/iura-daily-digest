@@ -1,18 +1,7 @@
 {
   "date": "2026-12-05",
-  "heroStoryId": "2026-12-05-product-design-0",
+  "heroStoryId": "2026-12-05-product-design-1",
   "stories": [
-    {
-      "id": "2026-12-05-product-design-0",
-      "topic": "product-design",
-      "headline": "Product design in 2026: winners have a point of view and adaptive interfaces",
-      "dek": "DesignRush maps ten 2026 design trends and where each actually pays off — personality in onboarding, restraint in core flows.",
-      "source": "DesignRush",
-      "sourceUrl": "https://www.designrush.com/trends/product-design-trends",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": true
-    },
     {
       "id": "2026-12-05-product-design-1",
       "topic": "product-design",
@@ -20,20 +9,10 @@
       "dek": "Airtable argues adaptive, conversational UX patterns and AI-led strategy have moved from experiment to table stakes.",
       "source": "Airtable",
       "sourceUrl": "https://www.airtable.com/articles/product/product-management-trends",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1648134859211-4a1b57575f4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBaXJ0YWJsZSUzQSUyMEFJLXBvd2VyZWQlMjBwcm9kdWN0JTIwc3RyYXRlZ3klMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk2NDgyMzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-product-design-2",
-      "topic": "product-design",
-      "headline": "The PM role is splitting in two — and the middle is collapsing",
-      "dek": "Userpilot's 2026 outlook describes PM work polarising into AI-native builders and strategic owners.",
-      "source": "Userpilot",
-      "sourceUrl": "https://userpilot.com/blog/product-management-trends-2026/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Team Nocoloco on Unsplash"
     },
     {
       "id": "2026-12-05-product-design-3",
@@ -42,20 +21,10 @@
       "dek": "Anthony Murphy on strategy, business acumen and AI/ML fluency as the defining PM skills this year.",
       "source": "Medium — Anthony Murphy",
       "sourceUrl": "https://antmurphy.medium.com/how-product-is-changing-in-2026-78a08f150aca",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1582192904915-d89c7250b235?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjBwcm9kdWN0JTIwaXMlMjBjaGFuZ2luZyUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTY0ODIzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-ux-research-0",
-      "topic": "ux-research",
-      "headline": "UX research methods mapped to discovery, validation and optimisation",
-      "dek": "Lazarev groups methods by product stage, with diary studies flagged for surfacing longitudinal pain points.",
-      "source": "Lazarev",
-      "sourceUrl": "https://www.lazarev.agency/articles/ux-research-methods",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Product School on Unsplash"
     },
     {
       "id": "2026-12-05-ux-research-1",
@@ -64,9 +33,10 @@
       "dek": "An updated primer framing research as risk reduction, with a method picker for each project phase.",
       "source": "Toptal",
       "sourceUrl": "https://www.toptal.com/designers/ux-research/guide-to-ux-research-methods",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUb3B0YWwlMjdzJTIwZ3VpZGUlMjB0byUyMFVYJTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5NjQ4MjMxNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-05-ux-research-2",
@@ -75,9 +45,10 @@
       "dek": "Qualtrics reviews all-in-one research platforms and where they fit in a modern research stack.",
       "source": "Qualtrics",
       "sourceUrl": "https://www.qualtrics.com/articles/strategy-research/ux-research-tools",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMCUyMGVzc2VudGlhbCUyMFVYJTIwcmVzZWFyY2glMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk2NDgyMzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-05-ux-research-3",
@@ -86,9 +57,10 @@
       "dek": "IxDF's 2026 roundup of design and prototyping tools, compared by workflow stage.",
       "source": "Interaction Design Foundation",
       "sourceUrl": "https://ixdf.org/literature/article/ux-design-tools-definitive-guide",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1630852722069-7062272a0f8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBkZWZpbml0aXZlJTIwZ3VpZGUlMjB0byUyMHV4LXJlc2VhcmNofGVufDB8MHx8fDE3OTY0ODIzMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Karl Solano on Unsplash"
     },
     {
       "id": "2026-12-05-ai-tools-0",
@@ -97,9 +69,10 @@
       "dek": "Weekly roundup of Nov 30–Dec 4 launches, dominated by open-weight and enterprise releases rather than one flagship.",
       "source": "Newegg Insider",
       "sourceUrl": "https://newegg.com/insider/ai-news-this-week-november-30-december-4-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1746286720965-cccf57e56c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMG5ld3MlMjB0aGlzJTIwd2VlayUzQSUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTY0ODIzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Aerps.com on Unsplash"
     },
     {
       "id": "2026-12-05-ai-tools-1",
@@ -108,9 +81,10 @@
       "dek": "Running log of new models including DeepSeek V4.1 Flash and Z.AI's GLM-5.4, released Dec 2–3.",
       "source": "Opper",
       "sourceUrl": "https://opper.ai/model-releases",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1763568258533-d0597f86ce62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMG1vZGVsJTIwcmVsZWFzZSUyMHRyYWNrZXIlM0ElMjBhaS10b29sc3xlbnwwfDB8fHwxNzk2NDgyMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Daniil Komov on Unsplash"
     },
     {
       "id": "2026-12-05-ai-tools-2",
@@ -119,9 +93,10 @@
       "dek": "Startup-focused digest of the month's launch categories, noting identity and permissions layers dominate SaaS releases.",
       "source": "Mean CEO",
       "sourceUrl": "https://blog.mean.ceo/ai-product-launches-news-december-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1758626038030-96f813504d15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMHByb2R1Y3QlMjBsYXVuY2hlcyUyQyUyMERlY2VtYmVyJTIwYWktdG9vbHN8ZW58MHwwfHx8MTc5NjQ4MjMxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jo Lin on Unsplash"
     },
     {
       "id": "2026-12-05-ai-tools-3",
@@ -130,9 +105,10 @@
       "dek": "Live leaderboard of model releases and benchmark changes across labs.",
       "source": "LLM Stats",
       "sourceUrl": "https://llm-stats.com/llm-updates",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1692598578454-570cb62ecf2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxMTE0lMjB1cGRhdGVzJTIwdG9kYXklM0ElMjBEZWNlbWJlciUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTY0ODIzMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Bernd 📷 Dittrich on Unsplash"
     },
     {
       "id": "2026-12-05-ai-research-0",
@@ -141,9 +117,10 @@
       "dek": "Continual learning and productionisation techniques are moving agentic apps from proofs of concept to scale.",
       "source": "VentureBeat",
       "sourceUrl": "https://venturebeat.com/technology/four-ai-research-trends-enterprise-teams-should-watch-in-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGb3VyJTIwQUklMjByZXNlYXJjaCUyMHRyZW5kcyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTY0ODIzMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-05-ai-research-1",
@@ -152,20 +129,10 @@
       "dek": "Fast Company's picks of AI that completes useful work — from enterprise governance to real-time voice translation.",
       "source": "Fast Company",
       "sourceUrl": "https://www.fastcompany.com/91609818/applied-ai-next-big-things-in-tech-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBuZXh0JTIwYmlnJTIwdGhpbmdzJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5NjQ4MjMxOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-ai-research-2",
-      "topic": "ai-research",
-      "headline": "Benjamin Kompa and the tools for autonomous science",
-      "dek": "MIT Technology Review profiles an innovator building systems that let AI run parts of the scientific loop.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/innovator/benjamin-kompa-autonomous-science-tools/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-05-ai-research-3",
@@ -174,9 +141,10 @@
       "dek": "Interesting Engineering on the widening gap between lab breakthroughs and deployable AI systems.",
       "source": "Interesting Engineering",
       "sourceUrl": "https://interestingengineering.substack.com/p/convergence-signals-bridging-research",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxCcmlkZ2luZyUyMHJlc2VhcmNoJTIwaWRlYXMlMjBhbmQlMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk2NDgyMzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-05-iot-hardware-0",
@@ -185,9 +153,10 @@
       "dek": "IoT Analytics' December report: vision, AI-enabled MCUs and physical AI drive growth across 15 profiled vendors.",
       "source": "IoT Analytics",
       "sourceUrl": "https://iot-analytics.com/edge-ai-chipset-market/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1762330916855-117daacbf851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxFZGdlJTIwQUklMjBjaGlwc2V0JTIwbWFya2V0JTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTY0ODIzMjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
     },
     {
       "id": "2026-12-05-iot-hardware-1",
@@ -196,9 +165,10 @@
       "dek": "The nRF54LM20B integrates an Axon NPU designed for battery-powered sensors.",
       "source": "Electronics360",
       "sourceUrl": "https://electronics360.globalspec.com/article/23240/ces-2026-nordic-semiconductor-simplifies-edge-ai-for-billions-of-iot-devices",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/1472443/pexels-photo-1472443.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Alessandro Oliverio on Pexels"
     },
     {
       "id": "2026-12-05-iot-hardware-2",
@@ -207,9 +177,10 @@
       "dek": "Analysts expect on-device inference, hardware security and open ISAs to reshape IoT silicon.",
       "source": "Telco News",
       "sourceUrl": "https://telconews.ca/story/edge-ai-security-risc-v-to-redefine-iot-chips-by-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1762330916855-117daacbf851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxFZGdlJTIwQUklMkMlMjBzZWN1cml0eSUyMGFuZCUyMGlvdC1oYXJkd2FyZXxlbnwwfDB8fHwxNzk2NDgyMzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
     },
     {
       "id": "2026-12-05-iot-hardware-3",
@@ -218,9 +189,10 @@
       "dek": "Weekly digest covering CamThink's HaLow cameras and Siemens' SPS 2026 industrial AI.",
       "source": "IoT News Digest",
       "sourceUrl": "https://iotdigest.substack.com/p/iot-news-digest-2648",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677092419414-e974582c492c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJb1QlMjBOZXdzJTIwRGlnZXN0JTNBJTIwV2ktRmklMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5NjQ4MjMyMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amal S on Unsplash"
     },
     {
       "id": "2026-12-05-aiot-0",
@@ -229,9 +201,10 @@
       "dek": "Sensors feed edge models, which feed AI agents that take automated action — utilities lead deployments.",
       "source": "IoT Evolution World",
       "sourceUrl": "https://www.iotevolutionworld.com/iot/articles/463180-aiot-2026-from-edge-intelligence-agentic-systems.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39724371/pexels-photo-39724371.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steppe Walker on Pexels"
     },
     {
       "id": "2026-12-05-aiot-1",
@@ -240,20 +213,10 @@
       "dek": "Hikvision sees AIoT maturing from infrastructure rollouts to outcome-focused, domain-specific systems.",
       "source": "Hikvision",
       "sourceUrl": "https://www.hikvision.com/us-en/newsroom/blog/2026/top-5-aiot-trends-in-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUb3AlMjA1JTIwQUlvVCUyMHRyZW5kcyUyMGFpb3R8ZW58MHwwfHx8MTc5NjQ4MjMyMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-aiot-2",
-      "topic": "aiot",
-      "headline": "AI upgrades the Internet of Things",
-      "dek": "Communications of the ACM on how on-device AI changes what connected devices can do.",
-      "source": "Communications of the ACM",
-      "sourceUrl": "https://cacm.acm.org/news/ai-upgrades-the-internet-of-things",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-05-aiot-3",
@@ -262,9 +225,10 @@
       "dek": "Electronics360 on distributed intelligence across edge, fog and cloud layers.",
       "source": "Electronics360",
       "sourceUrl": "https://electronics360.globalspec.com/article/22543/aiot-is-here-how-intelligent-systems-are-redefining-the-connected-world",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSW9UJTIwaXMlMjBoZXJlJTNBJTIwaG93JTIwYWlvdHxlbnwwfDB8fHwxNzk2NDgyMzIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-05-smart-agriculture-0",
@@ -273,9 +237,10 @@
       "dek": "Vehicle-mounted cameras capturing plant-level fruit, yield and canopy data join Deere's precision stack.",
       "source": "IVT International",
       "sourceUrl": "https://ivtinternational.com/news/agriculture/john-deere-acquires-crop-intelligence-firm-orchard-ai.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1527847263472-aa5338d178b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxKb2huJTIwRGVlcmUlMjBhY3F1aXJlcyUyMGNyb3AtaW50ZWxsaWdlbmNlJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5NjQ4MjMyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jed Owen on Unsplash"
     },
     {
       "id": "2026-12-05-smart-agriculture-1",
@@ -284,9 +249,10 @@
       "dek": "MSU's Bruno Basso layers 15–20 years of satellite, yield, soil and weather data into yield-stability maps.",
       "source": "AgWeb",
       "sourceUrl": "https://agweb.com/news/crops/ai-does-numbers-crunching-so-farmers-dont-have",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920769541-daa658ed6b59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGNhbiUyMGRvJTIwdGhlJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5NjQ4MjMyNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-05-smart-agriculture-2",
@@ -295,9 +261,10 @@
       "dek": "Roundup including Deere's JD Assist AI assistant and new precision tools from the LSU AgCenter summit.",
       "source": "Precision Farming Dealer",
       "sourceUrl": "https://www.precisionfarmingdealer.com/articles/7389-precision-farming-dealers-best-of-the-web-december-2-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1594771804886-a933bb2d609b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQcmVjaXNpb24lMjBGYXJtaW5nJTIwRGVhbGVyJTI3cyUyMGJlc3QlMjBzbWFydC1hZ3JpY3VsdHVyZXxlbnwwfDB8fHwxNzk2NDgyMzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Randy Fath on Unsplash"
     },
     {
       "id": "2026-12-05-smart-agriculture-3",
@@ -306,9 +273,10 @@
       "dek": "UGA researchers build sensors that detect crop stress before it is visible.",
       "source": "UGA Today",
       "sourceUrl": "https://news.uga.edu/precision-agriculture-sensors-help-farmers-detect-drought-disease-and-crop-stress-early/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1656407410275-e63e689bcd90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQbGFudC13ZWFyYWJsZSUyMHNlbnNvcnMlMjBnaXZlJTIwZmFybWVycyUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTY0ODIzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Marios Gkortsilas on Unsplash"
     },
     {
       "id": "2026-12-05-smart-agriculture-4",
@@ -317,108 +285,131 @@
       "dek": "UNU on sensor-guided irrigation and AI forecasting as tools for water conservation and crop resilience.",
       "source": "United Nations University",
       "sourceUrl": "https://unu.edu/vie/news/5-benefits-innovative-iot-irrigation-changing-climate",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920769541-daa658ed6b59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw1JTIwYmVuZWZpdHMlMjBvZiUyMElvVCUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTY0ODIzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-career-signals-0",
-      "topic": "career-signals",
-      "headline": "Factorial: Senior Director of Product Design, Barcelona (€120–150k + equity)",
-      "dek": "Director-level role positioning design as a strategic function, not a service team.",
-      "source": "Factorial via General Catalyst",
-      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268757-senior-director-of-product-design",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-career-signals-1",
-      "topic": "career-signals",
-      "headline": "Factorial: Senior/Staff Product Designer, Barcelona (€68–107k)",
-      "dek": "Works with the Design Director and product leadership on long-term direction.",
-      "source": "Factorial via General Catalyst",
-      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268764-senior-staff-product-designer",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-career-signals-2",
-      "topic": "career-signals",
-      "headline": "Wallapop: Senior Product Designer, Barcelona",
-      "dek": "Seeks 8–10 years of product design experience, 5+ at senior or lead level.",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/wallapop/jobs/4483615101",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-career-signals-3",
-      "topic": "career-signals",
-      "headline": "Spendesk: Lead Product Designer",
-      "dek": "Hybrid role focused on AI-powered and automation-driven finance workflows.",
-      "source": "Index Ventures",
-      "sourceUrl": "https://www.indexventures.com/startup-jobs/spendesk/lead-product-designer-1/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-05-career-signals-4",
-      "topic": "career-signals",
-      "headline": "Rover: Senior Product Designer, Barcelona (hybrid)",
-      "dek": "Hybrid Barcelona role; some positions approved for work-visa sponsorship.",
-      "source": "Lever",
-      "sourceUrl": "https://jobs.lever.co/rover/bf6aa5e2-d5ad-4e10-8257-1990ca2533c2/apply",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-05-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "Noema VII: The Next Axial Age",
-      "dek": "Noema's fall issue asks whether planetary-scale AI computation marks a new axial age in human thought.",
-      "source": "Berggruen Institute",
-      "sourceUrl": "https://berggruen.org/library/noema-vii-a-new-axial-age-fall-2026",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "dek": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "publishedAt": "Sat, 05 Dec 2026 13:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1737388771382-c3bb931d3832?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxWYWd1ZXBvc3RpbmclMjBJcyUyMEZ1ZWxpbmclMjBBSS1SZWxhdGVkJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY0ODIzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-05-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Technology and the Human",
-      "dek": "Noema's ongoing essays on AI swarms, machine minds and what technology does to us.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/article-topic/technology-and-the-human/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "headline": "Solitaire is having a moment",
+      "dek": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks th",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/1007523/pexels-photo-1007523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by jalil shams on Pexels"
     },
     {
       "id": "2026-12-05-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "Future of technology",
-      "dek": "Aeon essays including 'A linkless internet', on how AI summaries flatten the shape of online thought.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/society/future-of-technology",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "headline": "Want to increase your ROI on AI? Bridge the AI-culture gap",
+      "dek": "The head of AI transformation at a major global logistics company was facing a dilemma. The company had recently invested a lot of capital in building infrastructure for AI transformation but its employees, who numbered in the many tens of thousands, weren’t using artificial intelligence in the righ",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91631691/want-to-increase-roi-on-ai-bridge-the-ai-culture-gap-leadership-ai",
+      "publishedAt": "2026-12-05T13:43:00",
+      "imageUrl": "https://images.unsplash.com/photo-1592496431160-00dee11029cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXYW50JTIwdG8lMjBpbmNyZWFzZSUyMHlvdXIlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjQ4MjMyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Morgan Housel on Unsplash"
     },
     {
       "id": "2026-12-05-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "Tech done to us",
-      "dek": "An essay drawing on Jacques Ellul: technology tends toward its most efficient use, regardless of what we intend.",
-      "source": "Justin Jackson",
-      "sourceUrl": "https://justinjackson.ca/tech-done-to-us",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "isHero": false
+      "headline": "Ars Live: How to make sure AI benefits society",
+      "dek": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "publishedAt": "Fri, 04 Dec 2026 19:48:39 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1777043683279-44993862c58d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBcnMlMjBMaXZlJTNBJTIwSG93JTIwdG8lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjQ4MjMyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-05-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "Attention Costs $100k",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://tornikeo.com/your-attention-costs-100k/",
+      "publishedAt": "Sat, 05 Dec 2026 10:41:53 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1636115734305-aac2f83cd8d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBdHRlbnRpb24lMjBDb3N0cyUyMCUyNDEwMGslMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjQ4MjMyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by engin akyurt on Unsplash"
+    },
+    {
+      "id": "2026-12-05-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "A great new app for saving almost anything",
+      "dek": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1657868203197-627e5ab86e19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwZ3JlYXQlMjBuZXclMjBhcHAlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjQ4MjMyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
+    },
+    {
+      "id": "2026-12-05-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "dek": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overhauling its",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "publishedAt": "2026-12-04T23:32:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1740069120597-ac032461917e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDaGFtYmVybGFpbiUyMGlzJTIwZ2l2aW5nJTIwaXRzZWxmJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY0ODIzMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-05-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "dek": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images\t\n\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "publishedAt": "2026-12-04T22:57:28.000Z",
+      "imageUrl": "https://images.pexels.com/photos/30547566/pexels-photo-30547566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Pachon in Motion on Pexels"
+    },
+    {
+      "id": "2026-12-05-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "Drugs aren’t good for everyone",
+      "dek": "I blame Burning Man. | Photo: Andrew Harnik / Getty Images\t\n\nYou know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "publishedAt": "2026-12-04T22:57:14.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1600068497303-aaa2a264f0d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEcnVncyUyMGFyZW4lRTIlODAlOTl0JTIwZ29vZCUyMGZvciUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2NDgyMzMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by the blowup on Unsplash"
+    },
+    {
+      "id": "2026-12-05-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "dek": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "publishedAt": "2026-12-04T21:42:36.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1666137270524-5131ac07314d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxFeC1OQVNBJTIwY29udHJhY3RvciUyMGFkbWl0cyUyMGhlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY0ODIzMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Robin Jonathan Deutsch on Unsplash"
+    },
+    {
+      "id": "2026-12-05-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "The Verge’s 2026 holiday gift guide",
+      "dek": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "publishedAt": "2026-12-04T19:27:07.000Z",
+      "imageUrl": "https://images.pexels.com/photos/346696/pexels-photo-346696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Porapak Apichodilok on Pexels"
     }
   ]
 }
