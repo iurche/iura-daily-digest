@@ -9,9 +9,10 @@
       "dek": "Teams can now co-edit and review a Figma canvas without leaving ChatGPT, pulling design collaboration into the chat surface.",
       "source": "Figma",
       "sourceUrl": "https://www.figma.com/release-notes/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1660806982611-0a41c0527966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGaWdtYSUyMHB1dHMlMjBhJTIwbGl2ZSUyQyUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTY3NTA2Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
     },
     {
       "id": "2026-12-08-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "A blank prompt box hides the requirements work users still have to do. The piece looks at how to design the steps between intent and output.",
       "source": "UXmatters",
       "sourceUrl": "https://www.uxmatters.com/mt/archives/2026/12/designing-the-missing-middle-between-prompt-and-production.php",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEZXNpZ25pbmclMjB0aGUlMjBtaXNzaW5nJTIwbWlkZGxlJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5Njc1MDYzOXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-08-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "AI that acts without being asked can unsettle users, which makes restraint a design decision in its own right.",
       "source": "UXmatters",
       "sourceUrl": "https://www.uxmatters.com/mt/archives/2026/12/uncanny-valley-of-helpfulness-when-proactive-ai-feels-too-eager.php",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1640500515656-344e5512c87c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxVbmNhbm55JTIwdmFsbGV5JTIwb2YlMjBoZWxwZnVsbmVzcyUzQSUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTY3NTA2NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Simran Sood on Unsplash"
     },
     {
       "id": "2026-12-08-product-design-3",
@@ -42,9 +45,10 @@
       "dek": "A startup-focused view that a short written design spec plus AI coding tools now covers routine pages, with designers leading high-risk work.",
       "source": "Mean CEO",
       "sourceUrl": "https://blog.mean.ceo/design-trends-december-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1716471330463-f475b00f0506?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEZXNpZ24lMjB0cmVuZHMlMjBmb3IlMjBEZWNlbWJlciUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTY3NTA2NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Andy Brown on Unsplash"
     },
     {
       "id": "2026-12-08-ux-research-0",
@@ -53,9 +57,10 @@
       "dek": "Practical approaches for testing products where no two participants see the same response.",
       "source": "UXmatters",
       "sourceUrl": "https://www.uxmatters.com/mt/archives/2026/12/six-methods-for-testing-the-usability-of-an-ai-feature-whose-output-continually-changes.php",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1634245482394-1bcf5ccffcc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTaXglMjBtZXRob2RzJTIwZm9yJTIwdXNhYmlsaXR5JTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5Njc1MDY0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kelly Sikkema on Unsplash"
     },
     {
       "id": "2026-12-08-ux-research-1",
@@ -64,9 +69,10 @@
       "dek": "The field is splitting between companies that cut research and those rebuilding it around standards for what counts as evidence.",
       "source": "The Voice of User",
       "sourceUrl": "https://www.thevoiceofuser.com/ux-research-the-state-of-the-craft-at-the-end-of-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxVWCUyMHJlc2VhcmNoJTNBJTIwdGhlJTIwc3RhdGUlMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk2NzUwNjQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-08-ux-research-2",
@@ -75,9 +81,10 @@
       "dek": "NN/g shares seven prompting tactics for mock data that holds up in prototypes and usability tests.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/videos/generating-realistic-mock-data-with-ai/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHZW5lcmF0aW5nJTIwcmVhbGlzdGljJTIwbW9jayUyMGRhdGElMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk2NzUwNjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Luke Chesser on Unsplash"
     },
     {
       "id": "2026-12-08-ux-research-3",
@@ -86,9 +93,10 @@
       "dek": "Jakob Nielsen's weekly roundup includes the case for using AI to coach novice usability inspectors before replacing them.",
       "source": "Jakob Nielsen on UX",
       "sourceUrl": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261207",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxVWCUyMFJvdW5kdXAlM0ElMjBjb2FjaGluZyUyMGhldXJpc3RpYyUyMHV4LXJlc2VhcmNofGVufDB8MHx8fDE3OTY3NTA2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-08-ai-tools-0",
@@ -97,9 +105,10 @@
       "dek": "The Apache 2.0 models cover 14 languages and add word-level timestamps and automatic language detection.",
       "source": "Cohere",
       "sourceUrl": "https://cohere.com/blog/transcribe-2",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Markus Winkler on Pexels"
     },
     {
       "id": "2026-12-08-ai-tools-1",
@@ -108,9 +117,10 @@
       "dek": "Review comments can be sent straight to the Framer Agent, and also work with Automations, the Slack Agent and MCP clients.",
       "source": "Framer",
       "sourceUrl": "https://www.framer.com/updates/agent-friendly-comments",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1610513320995-1ad4bbf25e55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGcmFtZXIlMjBjb21tZW50cyUyMGNhbiUyMG5vdyUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTY3NTA2NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mayer Tawfik on Unsplash"
     },
     {
       "id": "2026-12-08-ai-tools-2",
@@ -119,9 +129,10 @@
       "dek": "Sites can now be translated from external AI tools connected to Framer's MCP server.",
       "source": "Framer",
       "sourceUrl": "https://www.framer.com/updates/localization-via-mcp",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/41389985/pexels-photo-41389985.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Dan Davison on Pexels"
     },
     {
       "id": "2026-12-08-ai-tools-3",
@@ -130,9 +141,10 @@
       "dek": "Users can attach MP4 files of up to 50 MB to agent chats in design files.",
       "source": "Figma Help Center",
       "sourceUrl": "https://help.figma.com/hc/en-us/articles/37998629035799-Work-with-the-Figma-agent-in-design-files",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1660806982611-0a41c0527966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGaWdtYSUyN3MlMjBhZ2VudCUyMG5vdyUyMGFjY2VwdHMlMjBhaS10b29sc3xlbnwwfDB8fHwxNzk2NzUwNjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
     },
     {
       "id": "2026-12-08-ai-research-0",
@@ -141,9 +153,10 @@
       "dek": "Google DeepMind's Apache 2.0 model is built on Gemma 4 and small enough to run on a single workstation GPU.",
       "source": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Google DeepMind on Pexels"
     },
     {
       "id": "2026-12-08-ai-research-1",
@@ -152,9 +165,10 @@
       "dek": "An AI-based method shows how glioblastoma cells change shape and movement as they invade tissue.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMHJldmVhbHMlMjB3aHklMjBhJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5Njc1MDY1MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-08-ai-research-2",
@@ -163,9 +177,10 @@
       "dek": "Brain-inspired oxide components process information, store memories and adapt based on past activity.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwdGlueSUyMGVsZWN0cm9uaWMlMjBkZXZpY2UlMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk2NzUwNjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-08-ai-research-3",
@@ -174,9 +189,10 @@
       "dek": "Yale researchers report that users gained control after less than an hour of training.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1770233621425-5d9ee7a0a700?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxCcmFpbi1jb21wdXRlciUyMGludGVyZmFjZSUyMGxldHMlMjB1c2VycyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTY3NTA2NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zach M on Unsplash"
     },
     {
       "id": "2026-12-08-iot-hardware-0",
@@ -185,9 +201,10 @@
       "dek": "Transforma Insights outlines what it expects to change in IoT connectivity next year.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/07/12-key-trends-set-to-shape-iot-connectivity-in-2027/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1676285437175-4c271304f343?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMiUyMHRyZW5kcyUyMHNldCUyMHRvJTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTY3NTA2NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Walls.io on Unsplash"
     },
     {
       "id": "2026-12-08-iot-hardware-1",
@@ -196,9 +213,10 @@
       "dek": "Berg Insight projects the installed base will grow from 12.5 million units in 2025 to 31.6 million in 2030.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/07/remote-tank-monitoring-deployments-to-more-than-double-by-2030/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1646488993053-8c182b628696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSZW1vdGUlMjB0YW5rJTIwbW9uaXRvcmluZyUyMGRlcGxveW1lbnRzJTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTY3NTA2NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Haseeb Modi on Unsplash"
     },
     {
       "id": "2026-12-08-iot-hardware-2",
@@ -207,9 +225,10 @@
       "dek": "The expansion starts with autonomous trucks, managed alongside conventional fleets.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/04/samsara-extends-its-connected-operations-platform-to-autonomous-assets/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-08-iot-hardware-3",
@@ -218,9 +237,10 @@
       "dek": "The controller combines Niagara 4, LoRaWAN and 4G/LTE for building automation.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/02/159636-robustel-lg5120-building-edge-controller-powered-by-niagara/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-08-aiot-0",
@@ -229,9 +249,10 @@
       "dek": "The deal bundles connectivity, AI and cloud to shorten the path to commercial connected products.",
       "source": "EE Journal",
       "sourceUrl": "https://eejournal.com/industry_news/streamlining-global-aiot-deployment-simcom-and-tuya-smart-forge-deep-collaboration-to-accelerate-commercialization",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/22307556/pexels-photo-22307556.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jakub Zerdzicki on Pexels"
     },
     {
       "id": "2026-12-08-aiot-1",
@@ -240,9 +261,10 @@
       "dek": "A testbed study reports edge inference cut upstream camera bandwidth by 95.6% to 99.6%.",
       "source": "Bioengineer.org",
       "sourceUrl": "https://bioengineer.org/edge-iot-framework-cuts-video-bandwidth-and-blocks-firmware-attacks-in-tests",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxFZGdlJTIwSW9UJTIwZnJhbWV3b3JrJTIwY3V0cyUyMGFpb3R8ZW58MHwwfHx8MTc5Njc1MDY1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-08-aiot-2",
@@ -251,9 +273,10 @@
       "dek": "The companies report validating AI-on-RAN infrastructure for real-world physical AI applications.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/07/159660-nokia-nvidia-ai-ran-physical-ai-t-mobile/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/30608594/pexels-photo-30608594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UMA media on Pexels"
     },
     {
       "id": "2026-12-08-smart-agriculture-0",
@@ -262,9 +285,10 @@
       "dek": "The agriculture ministry says its program has reached 5,729 farm households and is pushing for wider adoption.",
       "source": "Nocut News",
       "sourceUrl": "https://en.nocutnews.co.kr/news/6618111",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/38171273/pexels-photo-38171273.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Dongsoo Yu on Pexels"
     },
     {
       "id": "2026-12-08-smart-agriculture-1",
@@ -273,9 +297,10 @@
       "dek": "Field results over two crop cycles show 29.6% better water-use efficiency and 18.3% lower energy consumption.",
       "source": "ScienceDirect",
       "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2773186326002410",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920769541-daa658ed6b59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTZW5zb3IlMjBmcmFtZXdvcmslMjBmb3IlMjBwcmVjaXNpb24lMjBzbWFydC1hZ3JpY3VsdHVyZXxlbnwwfDB8fHwxNzk2NzUwNjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-08-smart-agriculture-2",
@@ -284,9 +309,10 @@
       "dek": "Speakers at a Dubai conference warned that AI compute demand is straining electricity grids.",
       "source": "The National",
       "sourceUrl": "https://thenationalnews.com/news/uae/2026/12/07/uae-could-move-ahead-in-ai-race-amid-global-data-centre-energy-shortfall-dubai-conference-told",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1643456457241-745a30930c17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEYXRhJTIwY2VudHJlJTIwZW5lcmd5JTIwc2hvcnRmYWxsJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5Njc1MDY1OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Bernd 📷 Dittrich on Unsplash"
     },
     {
       "id": "2026-12-08-career-signals-0",
@@ -295,9 +321,10 @@
       "dek": "Full-time remote role open to Barcelona, Madrid, Málaga and Valencia, on consumer mobile and web.",
       "source": "Airalo",
       "sourceUrl": "https://jobs.lever.co/airalo/7ac0ed1c-0cce-4719-8283-4d85ab7c7173",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/13450790/pexels-photo-13450790.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jonathan Borba on Pexels"
     },
     {
       "id": "2026-12-08-career-signals-1",
@@ -306,9 +333,10 @@
       "dek": "The posting lists €68,000 to €107,000 a year and emphasizes agentic AI experience.",
       "source": "Factorial",
       "sourceUrl": "https://careers.factorial.com/job_posting/senior-staff-product-designer-271104",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1676285436418-e6bc92a45fdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGYWN0b3JpYWwlM0ElMjBTZW5pb3IlMkZTdGFmZiUyMFByb2R1Y3QlMjBEZXNpZ25lciUyQyUyMGNhcmVlci1zaWduYWxzfGVufDB8MHx8fDE3OTY3NTA2NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Walls.io on Unsplash"
     },
     {
       "id": "2026-12-08-career-signals-2",
@@ -317,42 +345,131 @@
       "dek": "AI-first B2B data product role asking for 5+ years. Listed on an aggregator, so confirm on the company site.",
       "source": "DesignRemoteJobs",
       "sourceUrl": "https://www.designremotejobs.com/job/ververica-senior-product-designer-m-f-d-remote-eu",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/13450790/pexels-photo-13450790.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jonathan Borba on Pexels"
     },
     {
       "id": "2026-12-08-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "Intellectual debt after generative AI",
-      "dek": "James O'Sullivan argues that leaning on AI-generated explanations erodes the expertise people and institutions depend on.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "dek": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1628968434441-d9c1c66dcde7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBjcmVhdG9yJTIwb2YlMjBQb2slQzMlQTltb24lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Njc1MDY2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Mick Haupt on Unsplash"
     },
     {
       "id": "2026-12-08-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Programming existed before code. It will survive AI too",
-      "dek": "Samuel Arbesman looks at what remains of programming as developers shift from writing code to directing agents.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "dek": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1586125674857-4eb86880905d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjBXYW50cyUyMEFJJTIwQXJ0JTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY3NTA2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Nathana Rebouças on Unsplash"
     },
     {
       "id": "2026-12-08-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "Most of Character.AI's downloads came from outside the U.S.",
-      "dek": "A Rest of World chart shows how global the companion chatbot's audience has been.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/charts/2026/XRp2G-characterais-downloads-came-outside-us",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "isHero": false
+      "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "dek": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3.\t\n\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with ima",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1605666807892-8c11d020bede?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlRTIlODAlOTlzJTIwTmFubyUyMEJhbmFuYSUyMDMlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Njc1MDY2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Deon Black on Unsplash"
+    },
+    {
+      "id": "2026-12-08-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "This 19-year-old turned down Harvard and Yale. Now, investors are betting $11 million on his big idea",
+      "dek": "Zain Javaid says that when he was 9 years old, he taught himself how to code through YouTube. After watching a documentary on quantitative finance, the self-proclaimed “money-motivated kid” became obsessed with programming software as a means to get rich. Now 19, Javaid dropped his Wall Street dream",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91654186/19-year-old-turned-down-harvard-yale-now-investors-betting-11-million-big-idea",
+      "publishedAt": "2026-12-08T16:15:16",
+      "imageUrl": "https://images.unsplash.com/photo-1790955240132-298b82c64589?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGlzJTIwMTkteWVhci1vbGQlMjB0dXJuZWQlMjBkb3duJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY3NTA2NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-08-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "Nano Banana 3",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publishedAt": "Tue, 08 Dec 2026 17:03:55 +0000",
+      "imageUrl": "https://images.pexels.com/photos/8059555/pexels-photo-8059555.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Eva Bronzini on Pexels"
+    },
+    {
+      "id": "2026-12-08-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "The Download: The retro tech revival and AI’s communication problem",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the ",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "publishedAt": "Tue, 08 Dec 2026 13:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1629119882618-2588ea55cc44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMFRoZSUyMHJldHJvJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY3NTA2NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Erik Mclean on Unsplash"
+    },
+    {
+      "id": "2026-12-08-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "Why nostalgia and retro tech went mainstream this year",
+      "dek": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "publishedAt": "Tue, 08 Dec 2026 09:40:15 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1697465379722-98040bb9c509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaHklMjBub3N0YWxnaWElMjBhbmQlMjByZXRybyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2NzUwNjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by nik radzi on Unsplash"
+    },
+    {
+      "id": "2026-12-08-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "dek": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSVFMiU4MCU5OXMlMjBjcnlwdG9ncmFwaHklMjBzY2FyZSUyMGV4cG9zZWQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Njc1MDY2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by FlyD on Unsplash"
+    },
+    {
+      "id": "2026-12-08-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "Hinge’s CEO Wants You to Get Offline",
+      "dek": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
+      "publishedAt": "Tue, 08 Dec 2026 11:30:00 +0000",
+      "imageUrl": "https://images.pexels.com/photos/7643740/pexels-photo-7643740.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by MART  PRODUCTION on Pexels"
+    },
+    {
+      "id": "2026-12-08-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "The Apple Watch Series 12 has returned to its lowest price to date",
+      "dek": "The Apple Watch Series 12 is on sale in multiple colors and configurations. | Image: The Verge\t\n\nFrom the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, wh",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+      "publishedAt": "2026-12-08T16:43:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBBcHBsZSUyMFdhdGNoJTIwU2VyaWVzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY3NTA2Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Simon Daoudi on Unsplash"
+    },
+    {
+      "id": "2026-12-08-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "dek": "The Ear Note’s headphones and case are equally important. | Image: Nothing\t\n\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help yo",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1670411288827-b50d387259b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOb3RoaW5nJUUyJTgwJTk5cyUyMEVhciUyME5vdGUlMjBpcyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2NzUwNjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Marija Zaric on Unsplash"
     }
   ]
 }
