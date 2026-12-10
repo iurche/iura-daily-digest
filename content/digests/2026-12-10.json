@@ -9,9 +9,10 @@
       "dek": "Smashing Magazine looks at how to structure design system documentation so AI tools can read and apply it, not just human designers.",
       "source": "Smashing Magazine",
       "sourceUrl": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjBUbyUyME1ha2UlMjBZb3VyJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5NjkzODQ0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Theme Photos on Unsplash"
     },
     {
       "id": "2026-12-10-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "A UXmatters piece on leading a UX team through AI adoption when tooling has outpaced any plan for using it.",
       "source": "UXmatters",
       "sourceUrl": "https://www.uxmatters.com/mt/archives/2026/12/when-the-tools-arrive-before-the-strategy-navigating-ai-adoption-for-a-ux-team.php",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/reserve/oIpwxeeSPy1cnwYpqJ1w_Dufer%20Collateral%20test.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGVuJTIwdGhlJTIwVG9vbHMlMjBBcnJpdmUlMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk2OTM4NDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Todd Quackenbush on Unsplash"
     },
     {
       "id": "2026-12-10-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "A UX Collective essay on making design arguments land with executives who have little time.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1645658043538-fc2bb1702cfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaHklMjB5b3VyJTIwZGVzaWduJTIwY29udmVyc2F0aW9ucyUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTY5Mzg0NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Hank Paul on Unsplash"
     },
     {
       "id": "2026-12-10-ux-research-0",
@@ -42,9 +45,10 @@
       "dek": "The guide maps methods to four product stages: Discover, Explore, Test and Listen.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192286-defd01e1e4b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOTiUyRmclMjB1cGRhdGVzJTIwaXRzJTIwVVglMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk2OTM4NDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-10-ux-research-1",
@@ -53,9 +57,10 @@
       "dek": "An analysis of job postings finds research roles on AI products advertise higher median pay than the rest.",
       "source": "The Voice of User",
       "sourceUrl": "https://www.thevoiceofuser.com/who-is-getting-hired-in-ux-research-in-2026-and-what-theyre-getting-paid/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1664651205193-bfb6bfdd3b09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaG8lMjBpcyUyMGdldHRpbmclMjBoaXJlZCUyMHV4LXJlc2VhcmNofGVufDB8MHx8fDE3OTY5Mzg0NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Hitesh Choudhary on Unsplash"
     },
     {
       "id": "2026-12-10-ux-research-2",
@@ -64,9 +69,10 @@
       "dek": "Part one of a UXmatters series on the behavioral principles behind designs that help people change habits and keep them.",
       "source": "UXmatters",
       "sourceUrl": "https://www.uxmatters.com/mt/archives/2026/12/designing-for-sustainable-behavior-part-1-the-foundations-of-behavioral-ux.php",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEZXNpZ25pbmclMjBmb3IlMjBTdXN0YWluYWJsZSUyMEJlaGF2aW9yJTNBJTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5NjkzODQ0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UX Indonesia on Unsplash"
     },
     {
       "id": "2026-12-10-ai-tools-0",
@@ -75,9 +81,10 @@
       "dek": "Cora replaces more than a dozen specialised agents and keeps output editable; Canva says it cuts AI delivery cost by over 90%.",
       "source": "The Next Web",
       "sourceUrl": "https://thenextweb.com/news/canva-cora-ai-agent-jumped-the-gun",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/17771096/pexels-photo-17771096.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jonathan Borba on Pexels"
     },
     {
       "id": "2026-12-10-ai-tools-1",
@@ -86,9 +93,10 @@
       "dek": "OpenAI's always-on personal agents are no longer limited to higher tiers, with a phased rollout across Plus, Pro and Business plans.",
       "source": "9to5Mac",
       "sourceUrl": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1675865254433-6ba341f0f00b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDaGF0R1BUJTIwRG90cyUyMG9wZW5zJTIwdG8lMjBhaS10b29sc3xlbnwwfDB8fHwxNzk2OTM4NDQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Levart_Photographer on Unsplash"
     },
     {
       "id": "2026-12-10-ai-tools-2",
@@ -97,9 +105,10 @@
       "dek": "The Neuron's December 9 roundup of model releases, product launches and research results.",
       "source": "The Neuron",
       "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1500835040699-ac0b86579095?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMHRvZGF5JTNBJTIwQ2xhdWRlJTIwZmxhZ3MlMjBhaS10b29sc3xlbnwwfDB8fHwxNzk2OTM4NDQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jon Tyson on Unsplash"
     },
     {
       "id": "2026-12-10-ai-research-0",
@@ -108,9 +117,10 @@
       "dek": "Built on Gemma 4 in server and edge sizes, it adds native medical tool calling. Google says it needs validation before clinical use.",
       "source": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/18069490/pexels-photo-18069490.png?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Google DeepMind on Pexels"
     },
     {
       "id": "2026-12-10-ai-research-1",
@@ -119,9 +129,10 @@
       "dek": "Harvard's Zitnik Lab proposes an open record of each AI model invocation to support monitoring and audit in clinical settings.",
       "source": "Zitnik Lab, Harvard",
       "sourceUrl": "https://zitniklab.hms.harvard.edu/2026/06/28/MedLog/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1759339226827-341e53ac0e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNZWRMb2clM0ElMjBhbiUyMGV2ZW50LWxldmVsJTIwbG9nZ2luZyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTY5Mzg0NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Loris Boulinguez on Unsplash"
     },
     {
       "id": "2026-12-10-ai-research-2",
@@ -130,9 +141,10 @@
       "dek": "Ai2 reports state-of-the-art results among open deep research agents on 9 of 10 benchmarks; these are its own figures.",
       "source": "AI Weekly",
       "sourceUrl": "https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/8439099/pexels-photo-8439099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Pavel Danilyuk on Pexels"
     },
     {
       "id": "2026-12-10-iot-hardware-0",
@@ -141,9 +153,10 @@
       "dek": "IoT Analytics forecasts 37.9 billion connected IoT devices by 2030 and 53.5 billion by 2035.",
       "source": "IoT Analytics",
       "sourceUrl": "https://iot-analytics.com/number-connected-iot-devices/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1789484491020-32b5a804d00c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTdGF0ZSUyMG9mJTIwSW9UJTIwMjAyNiUzQSUyMGlvdC1oYXJkd2FyZXxlbnwwfDB8fHwxNzk2OTM4NDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-10-iot-hardware-1",
@@ -152,9 +165,10 @@
       "dek": "The programme extends certification from end devices to gateways.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/08/lora-alliance-introduces-certification-program-for-lorawan-gateways/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1604088069732-ff0249c1e824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxMb1JhJTIwQWxsaWFuY2UlMjBpbnRyb2R1Y2VzJTIwY2VydGlmaWNhdGlvbiUyMGlvdC1oYXJkd2FyZXxlbnwwfDB8fHwxNzk2OTM4NDUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jorge Ramirez on Unsplash"
     },
     {
       "id": "2026-12-10-iot-hardware-2",
@@ -163,9 +177,10 @@
       "dek": "The network will support smart metering in the Netherlands.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/nokia-private-lte-m-network/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1655375020643-3458bfee6865?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOb2tpYSUyMHRvJTIwYnVpbGQlMjBwcml2YXRlJTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTY5Mzg0NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by M. Rennim on Unsplash"
     },
     {
       "id": "2026-12-10-iot-hardware-3",
@@ -174,9 +189,10 @@
       "dek": "A look at how reduced-capability 5G offers a route forward for lower-bandwidth cellular IoT devices.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/09/5g-eredcap-a-migration-path-for-cellular-iot/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1740393068229-7cb0a545d754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw1RyUyMGVSZWRDYXAlM0ElMjBhJTIwbWlncmF0aW9uJTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTY5Mzg0NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Markus Winkler on Unsplash"
     },
     {
       "id": "2026-12-10-aiot-0",
@@ -185,9 +201,10 @@
       "dek": "A reference architecture shows AI agents reading sensor telemetry to work out what is wrong with construction machinery.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/aws-smart-machines-bedrock-agents-to-diagnose-faults/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/10081281/pexels-photo-10081281.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Sofia Guzeva on Pexels"
     },
     {
       "id": "2026-12-10-aiot-1",
@@ -196,9 +213,10 @@
       "dek": "Ray helps manufacturers decide which vulnerabilities to fix first, with the EU Cyber Resilience Act as backdrop.",
       "source": "SC Media",
       "sourceUrl": "https://www.scworld.com/brief/exein-launches-ai-agent-to-secure-connected-device-firmware",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/8566470/pexels-photo-8566470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kindel Media on Pexels"
     },
     {
       "id": "2026-12-10-aiot-2",
@@ -207,9 +225,10 @@
       "dek": "The annual congress covers edge-cloud computing, digital twins, TinyML and multi-agent AI for IoT.",
       "source": "IEEE",
       "sourceUrl": "https://www.ieee-aiot.org/2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1653206203552-636527f1294c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJRUVFJTIwQUlvVCUyMGNvbmdyZXNzJTIwb3BlbnMlMjBhaW90fGVufDB8MHx8fDE3OTY5Mzg0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vlad Kutepov on Unsplash"
     },
     {
       "id": "2026-12-10-smart-agriculture-0",
@@ -218,9 +237,10 @@
       "dek": "A new consortium aims to help smallholders in Asia, Africa and Central America detect crop threats early.",
       "source": "UT Arlington",
       "sourceUrl": "https://www.uta.edu/news/news-releases/2026/12/09/uta-leads-global-ai-effort-to-help-farmers",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/37168028/pexels-photo-37168028.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zaryab  Haider on Pexels"
     },
     {
       "id": "2026-12-10-smart-agriculture-1",
@@ -229,9 +249,10 @@
       "dek": "The company says its 10-day production forecast is 97.5% accurate against processing plant weights.",
       "source": "AgFunderNews",
       "sourceUrl": "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5878120/pexels-photo-5878120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Cannafornia on Pexels"
     },
     {
       "id": "2026-12-10-smart-agriculture-2",
@@ -240,9 +261,10 @@
       "dek": "The platform already holds data on about 4,000 fields.",
       "source": "The Times of Central Asia",
       "sourceUrl": "https://timesca.com/kyrgyzstan-launches-agromap-to-monitor-crops-with-ai/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/31622298/pexels-photo-31622298.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Ehaan Dewa on Pexels"
     },
     {
       "id": "2026-12-10-career-signals-0",
@@ -251,9 +273,10 @@
       "dek": "A design leadership role on Datadog's security products.",
       "source": "Datadog Careers",
       "sourceUrl": "https://careers.datadoghq.com/detail/8279650/?gh_jid=8279650",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/3865599/pexels-photo-3865599.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Andrea Piacquadio on Pexels"
     },
     {
       "id": "2026-12-10-career-signals-1",
@@ -262,9 +285,10 @@
       "dek": "A senior individual contributor role in New Relic's Spain design organisation.",
       "source": "New Relic",
       "sourceUrl": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1762330466678-45b42e02f5a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOZXclMjBSZWxpYyUzQSUyMFByaW5jaXBhbCUyMFByb2R1Y3QlMjBjYXJlZXItc2lnbmFsc3xlbnwwfDB8fHwxNzk2OTM4NDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
     },
     {
       "id": "2026-12-10-career-signals-2",
@@ -273,53 +297,142 @@
       "dek": "The Barcelona startup asks for a CV and a portfolio with two to three case studies. Listed since September.",
       "source": "Tendios",
       "sourceUrl": "https://tendios.teamtailor.com/jobs/8339604-senior-product-designer",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39853122/pexels-photo-39853122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vitaly Gariev on Pexels"
     },
     {
       "id": "2026-12-10-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "Intellectual Debt After Generative AI",
-      "dek": "James O'Sullivan asks who pays when people and institutions stop cultivating real expertise.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "headline": "The Download: An AI doomsday forecast and the end of gas stations",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attem",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "publishedAt": "Thu, 10 Dec 2026 13:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1774636815965-985e74eb51e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMEFuJTIwQUklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjkzODQ2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-10-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Character.AI's planned bankruptcy sale threatens global user data",
-      "dek": "Rest of World asks who protects users' private chats if the company is auctioned.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "headline": "The FCC has failed to whack DJI’s latest mole",
+      "dek": "The Xtra Muse 2 Pro. | Image: Xtra\t\n\nThis summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "publishedAt": "2026-12-10T20:00:01.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1743785416211-1eaa5a6232b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBGQ0MlMjBoYXMlMjBmYWlsZWQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjkzODQ2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-10-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "Programming existed before code. It will survive AI too",
-      "dek": "An Aeon essay argues the practice of programming is older and more durable than writing code.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "headline": "AARP down: Accounts, retirement benefits, services taken offline after AI security concerns",
+      "dek": "The American Association of Retired Persons, or AARP, has moved some of its member accounts offline, citing AI-related security concerns. AARP, a nonprofit organization, provides retirement benefits and services to older Americans (age 50 and older)—including Medicare, Social Security, retirement pl",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91656349/aarp-outage-retirement-benefits-accounts-services-taken-offline-ai-security-risks",
+      "publishedAt": "2026-12-10T21:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1659386513903-4245f0d39d6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBQVJQJTIwZG93biUzQSUyMEFjY291bnRzJTJDJTIwcmV0aXJlbWVudCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2OTM4NDYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Richard Bell on Unsplash"
     },
     {
       "id": "2026-12-10-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "Satellite internet is no safeguard against shutdowns",
-      "dek": "Rest of World examines the myth of the shutdown-proof satellite network.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "isHero": false
+      "headline": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "dek": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "publishedAt": "Thu, 10 Dec 2026 20:31:32 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1716967318503-05b7064afa41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBOdmlkaWElMjBTY2FuZGFsJTIwSXMlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjkzODQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
+    },
+    {
+      "id": "2026-12-10-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+      "dek": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "publishedAt": "Thu, 10 Dec 2026 15:15:14 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1605841561924-926295c558fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBVUyUyMG5lZWRzJTIwcmFyZSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2OTM4NDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Nico Smit on Unsplash"
+    },
+    {
+      "id": "2026-12-10-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Worst. Car Rental. Ever.",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "publishedAt": "Thu, 10 Dec 2026 19:44:36 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1658075924124-4cdb1909417d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXb3JzdC4lMjBDYXIlMjBSZW50YWwuJTIwRXZlci4lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NjkzODQ2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Tao Yuan on Unsplash"
+    },
+    {
+      "id": "2026-12-10-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "The EV transition is coming. What happens to gas stations?",
+      "dek": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1663579747243-d639fc94e28d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBFViUyMHRyYW5zaXRpb24lMjBpcyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2OTM4NDY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Jesse Donoghoe on Unsplash"
+    },
+    {
+      "id": "2026-12-10-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Google’s new Gemini transcription models are built right into the app",
+      "dek": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.\nHere's",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "publishedAt": "2026-12-10T19:29:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1675352161828-c07170f1b114?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlRTIlODAlOTlzJTIwbmV3JTIwR2VtaW5pJTIwdHJhbnNjcmlwdGlvbiUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2OTM4NDY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Shutter Speed on Unsplash"
+    },
+    {
+      "id": "2026-12-10-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "The Verge’s 2026 holiday gift guide for moms",
+      "dek": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've don",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/41550562/pexels-photo-41550562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Steppe Walker on Pexels"
+    },
+    {
+      "id": "2026-12-10-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+      "dek": "The limited edition X25 Xbox Series X console has a translucent green shell and green light for the power button.\t\n\nMicrosoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+      "publishedAt": "2026-12-10T17:55:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNaWNyb3NvZnQlRTIlODAlOTlzJTIwMjV0aCUyMGFubml2ZXJzYXJ5JTIwWGJveCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk2OTM4NDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Billy Freeman on Unsplash"
+    },
+    {
+      "id": "2026-12-10-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "Cryptography for normies",
+      "dek": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.\nWith a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "publishedAt": "2026-12-10T17:37:01.000Z",
+      "imageUrl": "https://images.pexels.com/photos/30885763/pexels-photo-30885763.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Markus Winkler on Pexels"
+    },
+    {
+      "id": "2026-12-10-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+      "dek": "Sony’s WH-1000XM4C offer many of the features we loved in the XM4, including a foldable design. | Photo: John Higgins / The Verge\t\n\nIf you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three co",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+      "publishedAt": "2026-12-10T17:30:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1612858249816-5a91a9fb9886?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTb255JUUyJTgwJTk5cyUyMFhNNEMlMjBoZWFkcGhvbmVzJTIwYXJlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTY5Mzg0Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by YearOne on Unsplash"
     }
   ]
 }
