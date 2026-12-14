@@ -9,9 +9,10 @@
       "dek": "Jeff Patton joins Lenny's Podcast to talk about ditching the user story template and the two things every great product team does.",
       "source": "Lenny's Newsletter",
       "sourceUrl": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1591202928585-ae660165f73c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwZ3JvdW5kaW5nJTIwY29udmVyc2F0aW9uJTIwb24lMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk3MjkyMTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Md Mahdi on Unsplash"
     },
     {
       "id": "2026-12-14-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "A designer sets out five reasons why learning about code is still worth it when designing with AI.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1680016661694-1cd3faf31c3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjBsZWFybmluZyUyMGFib3V0JTIwY29kZSUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTcyOTIxMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amper on Unsplash"
     },
     {
       "id": "2026-12-14-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "From skeuomorphism to Liquid Glass, Smashing looks at where different interface styles work best.",
       "source": "Smashing Magazine",
       "sourceUrl": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1633082568100-b23b295589f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBzZWNyZXQlMjBvZiUyMHRvbW9ycm93JTNBJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5NzI5MjExMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by The 77 Human Needs System on Unsplash"
     },
     {
       "id": "2026-12-14-product-design-3",
@@ -42,9 +45,10 @@
       "dek": "Lessons from aviation on how products can fail in the best possible way.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1562151346-1cec04f852dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxZb3VyJTIwcGxhbmUlMjBpcyUyMGJ1aWx0JTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5NzI5MjExM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vadim Sadovski on Unsplash"
     },
     {
       "id": "2026-12-14-ux-research-0",
@@ -53,9 +57,10 @@
       "dek": "NN/g argues that frequent AI use does not guarantee skilled use, and outlines six proficiencies for getting value from AI in UX work.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1770233621425-5d9ee7a0a700?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGZvciUyMFVYJTNBJTIwZ2V0dGluZyUyMHV4LXJlc2VhcmNofGVufDB8MHx8fDE3OTcyOTIxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zach M on Unsplash"
     },
     {
       "id": "2026-12-14-ux-research-1",
@@ -64,9 +69,10 @@
       "dek": "The NN/g study guides and glossaries that were most popular this year.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/top-guides-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUb3AlMjAxMCUyMFVYJTIwc3R1ZHklMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3MjkyMTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-14-ux-research-2",
@@ -75,9 +81,10 @@
       "dek": "A case for not relying on AI to give the hard feedback an idea needs.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1644771571024-fa2bb17bdd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMHdvbiUyN3QlMjB0ZWxsJTIweW91JTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5NzI5MjExNXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zhivko Minkov on Unsplash"
     },
     {
       "id": "2026-12-14-ai-tools-0",
@@ -86,9 +93,10 @@
       "dek": "OpenAI is rolling out a more efficient flagship model that it says can perceive audio and video natively for the first time.",
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPcGVuQUklMjBzYXlzJTIwR1BULTYuMyUyMEFzdHJhJTIwYWktdG9vbHN8ZW58MHwwfHx8MTc5NzI5MjExNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Levart_Photographer on Unsplash"
     },
     {
       "id": "2026-12-14-ai-tools-1",
@@ -97,9 +105,10 @@
       "dek": "The detector can now spot C2PA content credentials as well as SynthID watermarks to flag AI-generated or AI-edited media.",
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/25630347/pexels-photo-25630347.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Google DeepMind on Pexels"
     },
     {
       "id": "2026-12-14-ai-tools-2",
@@ -108,9 +117,10 @@
       "dek": "Lenny's podcast tests Astra, including Codex Persistent Mode and a 70-subagent overnight code cleanup.",
       "source": "Lenny's Newsletter",
       "sourceUrl": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/30530407/pexels-photo-30530407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Matheus Bertelli on Pexels"
     },
     {
       "id": "2026-12-14-ai-research-0",
@@ -119,9 +129,10 @@
       "dek": "AI tools are spreading through fertility medicine faster than the evidence that they improve outcomes.",
       "source": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGlzJTIwaW5maWx0cmF0aW5nJTIwSVZGLiUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTcyOTIxMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-14-ai-research-1",
@@ -130,9 +141,10 @@
       "dek": "Anthropic asked 490,074 users how AI has affected their lives and what they want from the company.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1781324134202-b1b542932a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDbGF1ZGUlMjB1c2VycyUyNyUyMGJpZ2dlc3QlMjByZXF1ZXN0JTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5NzI5MjExOXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-14-ai-research-2",
@@ -141,9 +153,10 @@
       "dek": "An MIT Technology Review argument that draws on 1980s car manufacturing to question building software for volume.",
       "source": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaHklMjBkaW0lMjBzb2Z0d2FyZSUyMGZhY3RvcmllcyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTcyOTIxMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-14-iot-hardware-0",
@@ -152,9 +165,10 @@
       "dek": "The early-warning sensor pairs a 4.5 Hz geophone and 32-bit ADC with a three-axis MEMS accelerometer and dual-core RISC-V processor.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-14-iot-hardware-1",
@@ -163,9 +177,10 @@
       "dek": "The smaller ESP32-S3 module uses a 7x7mm system-in-package and keeps 8MB of flash.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/11/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-14-iot-hardware-2",
@@ -174,9 +189,10 @@
       "dek": "Berg Insight finds 600 deployments account for nearly 21% of global cellular IoT connections, led by automotive, utilities and logistics.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/11/the-600-largest-cellular-iot-deployments-to-reach-1-33-billion-units-by-2030/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1660620949746-c0f2a54538ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw2MDAlMjBsYXJnZXN0JTIwY2VsbHVsYXIlMjBJb1QlMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5NzI5MjEyMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zac Gudakov on Unsplash"
     },
     {
       "id": "2026-12-14-aiot-0",
@@ -185,9 +201,10 @@
       "dek": "The Qualcomm QCS6490-based smart module combines edge computing, multimedia processing and wireless connectivity.",
       "source": "Embedded",
       "sourceUrl": "https://www.embedded.com/simcom-launches-sim9650w-ai-module/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-14-aiot-1",
@@ -196,9 +213,10 @@
       "dek": "The new brand frames a shift from IoT devices that report to physical AI machines that decide.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/11/159756-flolive-a-network-beyond-physical-ai/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/17323801/pexels-photo-17323801.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by panumas nikhomkhai on Pexels"
     },
     {
       "id": "2026-12-14-aiot-2",
@@ -207,9 +225,10 @@
       "dek": "Micron says qualified samples of the memory will help accelerate AI at the intelligent edge.",
       "source": "Edge AI and Vision Alliance",
       "sourceUrl": "https://www.edge-ai-vision.com/2026/12/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1781324149991-1adae00f5c90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNaWNyb24lMjBzaGlwcyUyMGZpcnN0JTIwYXV0b21vdGl2ZS1ncmFkZSUyMGFpb3R8ZW58MHwwfHx8MTc5NzI5MjEyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-14-smart-agriculture-0",
@@ -218,9 +237,10 @@
       "dek": "A research review finds that people's skills remain as important as the technology on the farm.",
       "source": "AgTechNavigator",
       "sourceUrl": "https://www.agnavigator.com/Article/2026/12/14/agriculture-50-human-expertise-matters-as-much-as-technology-review-finds/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1594771804886-a933bb2d609b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBZ3JpY3VsdHVyZSUyMDUuMCUzQSUyMGh1bWFuJTIwZXhwZXJ0aXNlJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5NzI5MjEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Randy Fath on Unsplash"
     },
     {
       "id": "2026-12-14-smart-agriculture-1",
@@ -229,9 +249,10 @@
       "dek": "GPS-controlled hose reels, variable-rate systems and self-driving robots are making watering more precise and less labour-intensive.",
       "source": "Future Farming",
       "sourceUrl": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1692369584496-3216a88f94c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJcnJpZ2F0aW9uJTIwZ2V0cyUyMHNtYXJ0ZXIlMjBhbmQlMjBzbWFydC1hZ3JpY3VsdHVyZXxlbnwwfDB8fHwxNzk3MjkyMTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Lumin Osity on Unsplash"
     },
     {
       "id": "2026-12-14-smart-agriculture-2",
@@ -240,9 +261,10 @@
       "dek": "The consultancy's expanded database and web tool show a fourfold rise in mapped operational and planned capacity.",
       "source": "pv magazine",
       "sourceUrl": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5230957/pexels-photo-5230957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Anna Shvets on Pexels"
     },
     {
       "id": "2026-12-14-smart-agriculture-3",
@@ -251,9 +273,10 @@
       "dek": "The RENOINN awards support more than 1,500 MW of generation and 2,600 MWh of storage, with agrivoltaics among the beneficiaries.",
       "source": "pv magazine",
       "sourceUrl": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/34182311/pexels-photo-34182311.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Magda Ehlers on Pexels"
     },
     {
       "id": "2026-12-14-career-signals-0",
@@ -262,9 +285,10 @@
       "dek": "Hybrid B2B fintech and payments role posted 11 December; listed starting salary €76,500–€96,750.",
       "source": "Perk",
       "sourceUrl": "https://jobs.ashbyhq.com/Perk/8e71c56f-6886-4f0a-94f1-ccb44d0b0fd8",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1587355760421-b9de3226a046?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQZXJrJTNBJTIwUHJvZHVjdCUyMERlc2lnbiUyME1hbmFnZXIlMkMlMjBjYXJlZXItc2lnbmFsc3xlbnwwfDB8fHwxNzk3MjkyMTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UX Indonesia on Unsplash"
     },
     {
       "id": "2026-12-14-career-signals-1",
@@ -273,64 +297,142 @@
       "dek": "Posted 8 December; fully remote from anywhere in Europe, listed in Barcelona.",
       "source": "Salve.Inno Consulting",
       "sourceUrl": "https://careers.salveinno.com/jobs/8853895-senior-product-designer-ai-consumer-experiences",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1662027044921-6febc57a0c53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTYWx2ZS5Jbm5vJTNBJTIwU2VuaW9yJTIwUHJvZHVjdCUyMERlc2lnbmVyJTJDJTIwY2FyZWVyLXNpZ25hbHN8ZW58MHwwfHx8MTc5NzI5MjEyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-14-career-signals-2",
-      "topic": "career-signals",
-      "headline": "New Relic: Principal Product Designer, Barcelona or Madrid",
-      "dek": "A principal-level design role that is still open on New Relic's job board.",
-      "source": "New Relic",
-      "sourceUrl": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Rubaitul Azad on Unsplash"
     },
     {
       "id": "2026-12-14-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "AI is about to bestow income inequality we've never seen before",
-      "dek": "An argument that how income is shared in the AI era will be decided in a contest between workers and machines.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "headline": "The AI clone economy",
+      "dek": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "publishedAt": "Mon, 14 Dec 2026 18:07:49 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBBSSUyMGNsb25lJTIwZWNvbm9teSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3MjkyMTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-14-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Plan for 1m datacentres in space would come at 'significant cost'",
-      "dek": "Advocates call the FCC's approval of SpaceX's Starmind network, with no environmental review, reckless.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "headline": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+      "dek": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/review/tru-tone-christmas-lights/",
+      "publishedAt": "Mon, 14 Dec 2026 18:32:41 +0000",
+      "imageUrl": "https://images.pexels.com/photos/14899028/pexels-photo-14899028.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Mick Haupt on Pexels"
     },
     {
       "id": "2026-12-14-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "So I hired an AI wife",
-      "dek": "A bot as household middleman proved surprisingly effective, and disturbing.",
-      "source": "The Atlantic",
-      "sourceUrl": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "headline": "Kodiak launches daily driverless freight runs in Texas",
+      "dek": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.\nThe inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "publishedAt": "2026-12-14T22:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/35076289/pexels-photo-35076289.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Stephen Leonardi on Pexels"
     },
     {
       "id": "2026-12-14-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "The vindication of Ernst Mach?",
-      "dek": "Katharine Mullen revisits Mach's quarrel with Max Planck over whether physics describes reality or only what we observe.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "isHero": false
+      "headline": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time",
+      "dek": "OpenAI may have finally delivered on the long-sought after goal of controlling a computer using one’s voice, and AI.\nThe company announced on Monday a computer use interface called Skydive, which is presented as a new feature within ChatGPT. Users simply click a small arrow icon to activate the feat",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91658001/openai-skydive-ai-model-release",
+      "publishedAt": "2026-12-14T21:34:03",
+      "imageUrl": "https://images.unsplash.com/photo-1675557009317-bb59e35aba82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPcGVuQUklRTIlODAlOTlzJTIwU2t5ZGl2ZSUyMEFJJTIwbW9kZWwlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzI5MjEzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Jonathan Kemper on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "dek": "The NemesIIS fallout is still very much in play.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "publishedAt": "Mon, 14 Dec 2026 21:38:06 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1592496000931-e50d83df1286?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPbmUlMjBvZiUyMHRoZSUyMG1vc3QlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzI5MjEzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Morgan Housel on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Skydive",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://openai.com/index/meet-skydive/",
+      "publishedAt": "Mon, 14 Dec 2026 19:02:44 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1630879937467-4afa290b1a6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTa3lkaXZlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTcyOTIxMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Kamil Pietrzak on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave o",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "publishedAt": "Mon, 14 Dec 2026 13:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1674027214993-52de23be5a18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMEFJJTIwY2xvbmVzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTcyOTIxMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Growtika on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "dek": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEb2N0b3JzJTIwYXJlJTIwZ2V0dGluZyUyMHBhaWQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzI5MjEzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Online Marketing on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "dek": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "publishedAt": "Mon, 14 Dec 2026 17:55:49 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1660227948241-9176c3a6ddf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwQ2hpbGQlMjBTYWZldHklMjBCaWxsJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTcyOTIxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Ilsu Fan on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "The EPA is about to pull the plug on 30 years of environmental records",
+      "dek": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive.\nThere were plans in 2022, during the Biden adm",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "publishedAt": "2026-12-14T20:48:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1771934218700-c1c5ec318cfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBFUEElMjBpcyUyMGFib3V0JTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTcyOTIxMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Dwayne joe on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "One label is about to change how you shop online",
+      "dek": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. \nNow, the FCC is doing something dramatic that could change which products you see ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "publishedAt": "2026-12-14T19:41:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1763705857736-2b4f16a33758?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPbmUlMjBsYWJlbCUyMGlzJTIwYWJvdXQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzI5MjEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Rochelle Lee on Unsplash"
+    },
+    {
+      "id": "2026-12-14-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "dek": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/16461434/pexels-photo-16461434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Sanket  Mishra on Pexels"
     }
   ]
 }
