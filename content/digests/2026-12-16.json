@@ -9,9 +9,10 @@
       "dek": "The third part of a Designative series argues AI narrows the gap between design intent and executable behaviour, letting teams test assumptions earlier.",
       "source": "Designative",
       "sourceUrl": "https://www.designative.info/2026/12/14/designing-behavior-through-ai-prototyping-product-discovery-in-the-age-of-ai/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576595580361-90a855b84b20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEZXNpZ25pbmclMjBiZWhhdmlvciUyMHRocm91Z2glMjBBSSUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTc0Mzg0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-16-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "The Interline looks at what it takes to embed AI inside fashion product development workflows rather than bolt it on.",
       "source": "The Interline",
       "sourceUrl": "https://www.theinterline.com/2026/12/15/embedding-ai-into-fashion-product-development/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1603189343302-e603f7add05a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGYXNoaW9uJTIwYnJhbmRzJTIwbW92ZSUyMEFJJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5NzQzODQzNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Malicki M Beser on Unsplash"
     },
     {
       "id": "2026-12-16-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "A roundup of Figma's latest releases, centred on agent and prototyping features on the canvas.",
       "source": "Createwith",
       "sourceUrl": "https://createwith.com/tool/figma/updates/what-figma-shipped-in-early-december",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1625335524754-9e26bc4aecc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGF0JTIwRmlnbWElMjBzaGlwcGVkJTIwaW4lMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk3NDM4NDM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Marília Castelli on Unsplash"
     },
     {
       "id": "2026-12-16-ux-research-0",
@@ -42,9 +45,10 @@
       "dek": "A new study covered by Knowledge at Wharton finds agentic shopping assistants vary sharply in what they recommend, a trust problem for product teams.",
       "source": "Knowledge at Wharton",
       "sourceUrl": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1483985988355-763728e1935b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTaG9wcGluZyUyMGFnZW50cyUyMGdpdmUlMjB3aWxkbHklMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3NDM4NDM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by freestocks on Unsplash"
     },
     {
       "id": "2026-12-16-ux-research-1",
@@ -53,9 +57,10 @@
       "dek": "Nielsen Norman Group's reference framework maps methods across attitudinal versus behavioural and qualitative versus quantitative dimensions.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/which-ux-research-methods/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGljaCUyMFVYJTIwcmVzZWFyY2glMjBtZXRob2QlMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3NDM4NDM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UX Indonesia on Unsplash"
     },
     {
       "id": "2026-12-16-ux-research-2",
@@ -64,9 +69,10 @@
       "dek": "NN/G compares standard perceived-usability measures and notes quantitative scores need larger samples than qualitative testing.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/measuring-perceived-usability/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1634245482394-1bcf5ccffcc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxCZXlvbmQlMjBOUFMlM0ElMjBtZWFzdXJpbmclMjB1c2FiaWxpdHklMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3NDM4NDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kelly Sikkema on Unsplash"
     },
     {
       "id": "2026-12-16-ai-tools-0",
@@ -75,9 +81,10 @@
       "dek": "The new mode in ChatGPT for macOS watches the screen and operates apps from voice or text, starting with Pro and Business Premium users.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1675557009317-bb59e35aba82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPcGVuQUklMjdzJTIwU2t5ZGl2ZSUyMGJyaW5ncyUyMGhpZ2gtc3BlZWQlMkMlMjBhaS10b29sc3xlbnwwfDB8fHwxNzk3NDM4NDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jonathan Kemper on Unsplash"
     },
     {
       "id": "2026-12-16-ai-tools-1",
@@ -86,9 +93,10 @@
       "dek": "Gemini Agent is free in four countries at launch, with calling and purchasing limited to the US.",
       "source": "Digital Today",
       "sourceUrl": "https://www.digitaltoday.co.kr/en/view/139157/google-overhauls-gemini-agent-for-third-time-in-7-months-adds-calling-shopping-and-payments",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1654277041042-8927699fcfd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjdzJTIwcmVkZXNpZ25lZCUyMEdlbWluaSUyMGFnZW50JTIwYWktdG9vbHN8ZW58MHwwfHx8MTc5NzQzODQzOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Rubaitul Azad on Unsplash"
     },
     {
       "id": "2026-12-16-ai-tools-2",
@@ -97,9 +105,10 @@
       "dek": "Cloud features rely on Alibaba's Qwen to meet local rules; the new Siri AI is not included.",
       "source": "MacDailyNews",
       "sourceUrl": "https://macdailynews.com/2026/12/15/apple-intelligence-officially-launches-in-china-with-ios-27-3-powered-by-alibabas-qwen/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1716436330152-a58390897652?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBcHBsZSUyMEludGVsbGlnZW5jZSUyMGxhdW5jaGVzJTIwaW4lMjBhaS10b29sc3xlbnwwfDB8fHwxNzk3NDM4NDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by BoliviaInteligente on Unsplash"
     },
     {
       "id": "2026-12-16-ai-research-0",
@@ -108,9 +117,10 @@
       "dek": "University of Colorado Anschutz researchers are testing whether models can spot risk years before joint symptoms appear.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNYWNoaW5lJTIwbGVhcm5pbmclMjBjb3VsZCUyMGZsYWclMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3NDM4NDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-16-ai-research-1",
@@ -119,9 +129,10 @@
       "dek": "A technique that incrementally transfers a larger network's internals aims to let smaller models match it at deployment.",
       "source": "MIT News",
       "sourceUrl": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1692607431225-5f4564c8f132?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNSVQlMjBkZXNpZ25zJTIwZGVlcC1sZWFybmluZyUyMG1vZGVscyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTc0Mzg0NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Google DeepMind on Unsplash"
     },
     {
       "id": "2026-12-16-ai-research-2",
@@ -130,9 +141,10 @@
       "dek": "The editorial argues risk depends on how AI is designed and deployed, and calls for more safety spending and stronger oversight.",
       "source": "Nature",
       "sourceUrl": "https://www.nature.com/articles/d41586-026-03977-1",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1646583288948-24548aedffd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOYXR1cmUlM0ElMjBBSSUyN3MlMjBkYW5nZXJzJTIwd2VyZSUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTc0Mzg0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Markus Spiske on Unsplash"
     },
     {
       "id": "2026-12-16-iot-hardware-0",
@@ -141,9 +153,10 @@
       "dek": "The Talaria 7 family combines Wi-Fi 7, Bluetooth and GNSS for battery-powered and wired edge devices.",
       "source": "PR Newswire",
       "sourceUrl": "https://prnewswire.com/news-releases/innophase-iot-unveils-the-worlds-smallest-tri-band-wi-fi-7-connected-mcu-with-bluetooth-and-gnss-302967049.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-16-iot-hardware-1",
@@ -152,9 +165,10 @@
       "dek": "The GMSL2-based architecture aims to simplify camera integration for robotics and humanoid developers.",
       "source": "PR Newswire",
       "sourceUrl": "https://www.prnewswire.com/news-releases/advantech-introduces-unicam-to-unify-multi-camera-integration-for-robotics-and-physical-ai-302967566.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-16-iot-hardware-2",
@@ -163,9 +177,10 @@
       "dek": "This week's digest covers connectivity news alongside security warnings for industrial operators.",
       "source": "IoT News Digest",
       "sourceUrl": "https://iotdigest.substack.com/p/iot-news-digest-2649",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJb1QlMjBOZXdzJTIwRGlnZXN0JTIwZmxhZ3MlMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5NzQzODQ0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Nick Fewings on Unsplash"
     },
     {
       "id": "2026-12-16-aiot-0",
@@ -174,9 +189,10 @@
       "dek": "EdgeFirst perception software is now available on Ezurio's NXP i.MX 95 and i.MX 8M Plus modules.",
       "source": "PR Newswire",
       "sourceUrl": "https://www.prnewswire.com/news-releases/ezurio-and-au-zone-technologies-bring-production-ready-edge-ai-perception-to-system-on-modules-302968161.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/19317897/pexels-photo-19317897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Hyundai Motor Group on Pexels"
     },
     {
       "id": "2026-12-16-smart-agriculture-0",
@@ -185,9 +201,10 @@
       "dek": "A new market report projects growth from $2.4bn in 2025. These are analyst estimates.",
       "source": "GlobeNewswire",
       "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/15/3422119/28124/en/ai-in-agriculture-market-forecast-to-grow-from-2-4-billion-2025-to-9-2-billion-by-2032-profiling-accenture-agroscout-agshift-other-key-players.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920769541-daa658ed6b59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGluJTIwYWdyaWN1bHR1cmUlMjBmb3JlY2FzdCUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTc0Mzg0NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-16-smart-agriculture-1",
@@ -196,9 +213,10 @@
       "dek": "Growers in Europe and the US can order wireless environmental sensors compatible with Priva climate computers directly.",
       "source": "HortiDaily",
       "sourceUrl": "https://www.hortidaily.com/article/9891325/aranet-and-priva-launch-joint-web-shop-for-greenhouse-sensors/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5230957/pexels-photo-5230957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Anna Shvets on Pexels"
     },
     {
       "id": "2026-12-16-smart-agriculture-2",
@@ -207,9 +225,10 @@
       "dek": "The deal adds vehicle-mounted camera analytics for orchards and vineyards.",
       "source": "AgNavigator",
       "sourceUrl": "https://www.agnavigator.com/Article/2026/11/20/john-deere-acquires-ai-start-up-to-bolster-specialty-crop-offerings/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/38841756/pexels-photo-38841756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Charles Criscuolo on Pexels"
     },
     {
       "id": "2026-12-16-career-signals-0",
@@ -218,9 +237,10 @@
       "dek": "The role covers the VPN product with emphasis on visual craft and design systems; Barcelona or Geneva.",
       "source": "Proton",
       "sourceUrl": "https://job-boards.eu.greenhouse.io/proton/jobs/4999112101",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1768839724944-6f7101c5a4da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQcm90b24lMjBpcyUyMGhpcmluZyUyMGElMjBjYXJlZXItc2lnbmFsc3xlbnwwfDB8fHwxNzk3NDM4NDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Sasun Bughdaryan on Unsplash"
     },
     {
       "id": "2026-12-16-career-signals-1",
@@ -229,9 +249,10 @@
       "dek": "Open Barcelona-based role listed on the company's Greenhouse board.",
       "source": "Enginy",
       "sourceUrl": "https://job-boards.eu.greenhouse.io/enginy/jobs/5040281101",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1768839724944-6f7101c5a4da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxFbmdpbnklMjBpcyUyMGhpcmluZyUyMGElMjBjYXJlZXItc2lnbmFsc3xlbnwwfDB8fHwxNzk3NDM4NDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Sasun Bughdaryan on Unsplash"
     },
     {
       "id": "2026-12-16-career-signals-2",
@@ -240,130 +261,142 @@
       "dek": "An AI-focused senior design opening on Fever's careers board.",
       "source": "Fever",
       "sourceUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/4797550101",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1635350736475-c8cef4b21906?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGZXZlciUyMGlzJTIwaGlyaW5nJTIwYW4lMjBjYXJlZXItc2lnbmFsc3xlbnwwfDB8fHwxNzk3NDM4NDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-16T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Eric Prouzet on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "The Download: Teaching robots to move and the AI clone economy",
-      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s r",
+      "headline": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out there. That might b",
       "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "publishedAt": "Tue, 15 Dec 2026 13:10:00 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1527430253228-e93688616381?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMFRlYWNoaW5nJTIwcm9ib3RzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTczODUzNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Emilipothèse on Unsplash"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "publishedAt": "Wed, 16 Dec 2026 14:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1762330471491-297fa1ad33c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMFRoZSUyMGludGVybmV0JUUyJTgwJTk5cyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NDM4NDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-      "dek": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
+      "headline": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+      "dek": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
       "source": "Wired",
-      "sourceUrl": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
-      "publishedAt": "Tue, 15 Dec 2026 10:15:00 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1621768216002-5ac171876625?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBCZXN0JTIwMy1pbi0xJTIwQXBwbGUlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzM4NTM1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Sumudu Mohottige on Unsplash"
+      "sourceUrl": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+      "publishedAt": "Wed, 16 Dec 2026 11:30:00 +0000",
+      "imageUrl": "https://images.pexels.com/photos/4133684/pexels-photo-4133684.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Davide Locatelli on Pexels"
     },
     {
       "id": "2026-12-16-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "Sky blue is the future of LG’s RGB LED TVs",
-      "dek": "This image LG shared is labeled “AI-generated,” but it’s unclear if that referred only to the picture on the TV or to the entire photo. | Image: LG\t\n\nLG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) ",
+      "headline": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+      "dek": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-subl",
       "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "publishedAt": "2026-12-16T01:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1566321343730-237ec35e53f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTa3klMjBibHVlJTIwaXMlMjB0aGUlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzM4NTM1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Geri Mis on Unsplash"
+      "sourceUrl": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/2880732/pexels-photo-2880732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Torsten Dettlaff on Pexels"
     },
     {
       "id": "2026-12-16-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "Getting hired takes a lot longer than it did just 10 years ago, but why?",
-      "dek": "Escaping employer ghosting and landing an interview is hard enough in today’s job market, but getting across the finish line and actually landing the job has only gotten harder.\nAccording to new data from Glassdoor, a job search and workplace review platform, the time between an interview and an off",
+      "headline": "The irony of the ‘American Dream’: More Americans now think it can be achieved by living abroad",
+      "dek": "More Americans are thinking about moving abroad than ever in 2026.\nIt’s no question that living in the U.S. through modern political upheaval has strained our collective capacity for optimism. However, political strife is not the biggest reason why escaping to a foreign land looks more appealing. Mo",
       "source": "Fast Company",
-      "sourceUrl": "https://www.fastcompany.com/91658584/getting-hired-takes-longer-interview-to-job-offer-study",
-      "publishedAt": "2026-12-15T22:09:00",
-      "imageUrl": "https://images.unsplash.com/photo-1664651205193-bfb6bfdd3b09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHZXR0aW5nJTIwaGlyZWQlMjB0YWtlcyUyMGElMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzM4NTM1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Hitesh Choudhary on Unsplash"
+      "sourceUrl": "https://www.fastcompany.com/91659089/the-irony-of-the-american-dream-more-americans-now-think-it-can-be-achieved-by-living-abroad",
+      "publishedAt": "2026-12-16T15:45:00",
+      "imageUrl": "https://images.unsplash.com/photo-1776952199880-b9619672c86a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBpcm9ueSUyMG9mJTIwdGhlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc0Mzg0NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-4",
       "topic": "in-the-world",
-      "headline": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "dek": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
+      "headline": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "dek": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
       "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "publishedAt": "Tue, 15 Dec 2026 14:32:10 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1614348291683-f0653ef36f10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwbWFqZXN0aWMlMjBBc2xhbiUyMGlzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTczODUzNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Mathias Reding on Unsplash"
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "publishedAt": "Wed, 16 Dec 2026 15:14:56 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1744827324103-6aae68abb440?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDaGluYSUyMHNheXMlMjBEb25hbGQlMjBUcnVtcCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NDM4NDUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-5",
       "topic": "in-the-world",
-      "headline": "An Open Letter and Public Petition to the United States Congress",
+      "headline": "Gemini Titanium",
       "dek": "Comments",
       "source": "Hacker News",
-      "sourceUrl": "https://openintelligence.foundation/protect-open-models/",
-      "publishedAt": "Wed, 16 Dec 2026 00:36:57 +0000",
-      "imageUrl": "https://images.unsplash.com/photo-1626080269871-dacc78129528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBbiUyME9wZW4lMjBMZXR0ZXIlMjBhbmQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzM4NTM1NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Brett Jordan on Unsplash"
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "publishedAt": "Wed, 16 Dec 2026 16:03:28 +0000",
+      "imageUrl": "https://images.pexels.com/photos/36617473/pexels-photo-36617473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by 🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳 on Pexels"
     },
     {
       "id": "2026-12-16-in-the-world-6",
       "topic": "in-the-world",
-      "headline": "Gemini’s computer use is now free on Mac",
-      "dek": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms a",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "publishedAt": "2026-12-15T21:45:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1788837368825-45c06f4a87cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHZW1pbmklRTIlODAlOTlzJTIwY29tcHV0ZXIlMjB1c2UlMjBpcyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3Mzg1MzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by MARCO on Unsplash"
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "dek": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1779976706581-d4557f21489d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxCb3RzJTIwaGF2ZSUyMHRha2VuJTIwb3ZlciUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NDM4NDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-7",
       "topic": "in-the-world",
-      "headline": "The New York Times reaches AI licensing deal with Google",
-      "dek": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nThis marks ",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "publishedAt": "2026-12-15T21:09:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1692756227212-554860533282?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBOZXclMjBZb3JrJTIwVGltZXMlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzM4NTM1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Rafael Hoyos Weht on Unsplash"
+      "headline": "Modernizing enterprise infrastructure for AI",
+      "dek": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "publishedAt": "Wed, 16 Dec 2026 13:30:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNb2Rlcm5pemluZyUyMGVudGVycHJpc2UlMjBpbmZyYXN0cnVjdHVyZSUyMGZvciUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NDM4NDUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Taylor Vick on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-8",
       "topic": "in-the-world",
-      "headline": "Skylight’s latest smart calendars have returned to their best price of the year",
-      "dek": "You can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight\t\n\nWhether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, th",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-      "publishedAt": "2026-12-15T20:30:00.000Z",
-      "imageUrl": "https://images.pexels.com/photos/6823515/pexels-photo-6823515.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-      "imageCredit": "Photo by Artem Podrez on Pexels"
+      "headline": "Making data security an advantage in the AI era",
+      "dek": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "publishedAt": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNYWtpbmclMjBkYXRhJTIwc2VjdXJpdHklMjBhbiUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NDM4NDUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by FlyD on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-9",
       "topic": "in-the-world",
-      "headline": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "dek": "The redemption code will come in the form of a tracking number. | Image: Rockstar Games\t\n\nOwn a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The ",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-      "publishedAt": "2026-12-15T19:33:05.000Z",
-      "imageUrl": "https://images.pexels.com/photos/41444093/pexels-photo-41444093.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-      "imageCredit": "Photo by Blackcurrant Great on Pexels"
+      "headline": "Introducing AI @ Work",
+      "dek": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "publishedAt": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1758626104169-6835c0bd03e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJbnRyb2R1Y2luZyUyMEFJJTIwJTQwJTIwV29yayUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NDM4NDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Jo Lin on Unsplash"
     },
     {
       "id": "2026-12-16-in-the-world-10",
       "topic": "in-the-world",
-      "headline": "Bluesky gets an edit button",
-      "dek": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features.\nThe edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images or video, you can e",
+      "headline": "Groupon Promo Codes: 60% Off in December 2026",
+      "dek": "Unlock up to 60% off, 40% off packages, and 20% off with top Groupon coupon codes. Explore coupons to save extra on travel getaways, holiday gifts, spa days, and event tickets.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/groupon-promo-code/",
+      "publishedAt": "Wed, 16 Dec 2026 06:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1730818876599-5ea748971304?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHcm91cG9uJTIwUHJvbW8lMjBDb2RlcyUzQSUyMDYwJTI1JTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc0Mzg0NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by appshunter.io on Unsplash"
+    },
+    {
+      "id": "2026-12-16-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "Photoshop and Lightroom will let you disable generative AI",
+      "dek": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests ",
       "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-      "publishedAt": "2026-12-15T19:15:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1568121254362-2ebd42878eb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxCbHVlc2t5JTIwZ2V0cyUyMGFuJTIwZWRpdCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3Mzg1MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": "Photo by Deepa _$ on Unsplash"
+      "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "publishedAt": "2026-12-16T15:45:27.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQaG90b3Nob3AlMjBhbmQlMjBMaWdodHJvb20lMjB3aWxsJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc0Mzg0NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Emily Bernal on Unsplash"
     }
   ]
 }
