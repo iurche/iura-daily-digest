@@ -9,9 +9,10 @@
       "dek": "The Figma agent now keeps preferences per file, so new chats can build on earlier decisions. The release also adds queued prompts, glass effects and controls for model and effort.",
       "source": "Figma Blog",
       "sourceUrl": "https://www.figma.com/blog/9-figma-agent-updates/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1692699203597-b5a4464f3f9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOaW5lJTIwdXBkYXRlcyUyMGNoYW5nZSUyMGhvdyUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTc1MDg4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Matilda Alloway on Unsplash"
     },
     {
       "id": "2026-12-17-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "A UX Collective writer explains why they stopped a test their rules seemed to win, and what the team is trying instead of a better model.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1600697395543-ef3ee6e9af7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMG1hZGUlMjBvdXIlMjBwcm90b3R5cGVzJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5NzUwODg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kumpan Electric on Unsplash"
     },
     {
       "id": "2026-12-17-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "A design essay on why a single approval click is not enough to give people real oversight of what an AI system does.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1692607431225-5f4564c8f132?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIdW1hbi1pbi10aGUtbG9vcCUyMEFJJTIwbmVlZHMlMjBtb3JlJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5NzUwODg4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Google DeepMind on Unsplash"
     },
     {
       "id": "2026-12-17-product-design-3",
@@ -42,9 +45,10 @@
       "dek": "A new Figma plugin brings the collaborative canvas into ChatGPT, where teams can explore, edit and build on ideas together.",
       "source": "Figma Blog",
       "sourceUrl": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/16037283/pexels-photo-16037283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Hatice Baran on Pexels"
     },
     {
       "id": "2026-12-17-ux-research-0",
@@ -53,9 +57,10 @@
       "dek": "The additions include Listen Labs, whose AI agents conduct customer interviews, alongside AI brand tracking and a campaign agent.",
       "source": "CMSWire",
       "sourceUrl": "https://cmswire.com/digital-marketing/salesforce-marketing-cloud-gains-ai-discovery-agentic-tools",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1555371363-27a37f8e8c46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTYWxlc2ZvcmNlJTIwYWRkcyUyMEFJJTIwY3VzdG9tZXIlMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3NTA4ODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Yucel M on Unsplash"
     },
     {
       "id": "2026-12-17-ux-research-1",
@@ -64,9 +69,10 @@
       "dek": "NN/g explains how watching people use a design uncovers problems and opportunities, and why anyone on a product team can learn to do it.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/usability-testing-101/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1518349619113-03114f06ac3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxVc2FiaWxpdHklMjBUZXN0aW5nJTIwMTAxJTNBJTIwdGhlJTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5NzUwODg4NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by David Travis on Unsplash"
     },
     {
       "id": "2026-12-17-ux-research-2",
@@ -75,9 +81,10 @@
       "dek": "A UX Collective piece looks back four decades for a design approach that applies to a current AI interaction challenge.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1600132806608-231446b2e7af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjBhJTIwNDAteWVhci1vbGQlMjBkZXNpZ24lMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3NTA4ODg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Compagnons on Unsplash"
     },
     {
       "id": "2026-12-17-ai-tools-0",
@@ -86,9 +93,10 @@
       "dek": "The two models target more natural, real-time audio and video conversation.",
       "source": "Google DeepMind",
       "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1654277041042-8927699fcfd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjBhbm5vdW5jZXMlMjBHZW1pbmklMjBMaXZlJTIwYWktdG9vbHN8ZW58MHwwfHx8MTc5NzUwODg4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Rubaitul Azad on Unsplash"
     },
     {
       "id": "2026-12-17-ai-tools-1",
@@ -97,9 +105,10 @@
       "dek": "The creative agent enters experimental preview for AI Ultra subscribers, producing finished multi-shot videos in one workspace.",
       "source": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1678483790053-71367bc7a02c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjBGbG93JTIwYWdlbnQlMjB0dXJucyUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTc1MDg4ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by BoliviaInteligente on Unsplash"
     },
     {
       "id": "2026-12-17-ai-tools-2",
@@ -108,9 +117,10 @@
       "dek": "The faster model improves long-context, multimodal and routing tasks through the Decisions API.",
       "source": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/30869085/pexels-photo-30869085.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Markus Winkler on Pexels"
     },
     {
       "id": "2026-12-17-ai-tools-3",
@@ -119,9 +129,10 @@
       "dek": "Meta's new generative models include a video model that produces clips of up to 30 seconds. VentureBeat reports it now ranks first among AI video models.",
       "source": "VentureBeat",
       "sourceUrl": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/17614479/pexels-photo-17614479.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Julio Lopez on Pexels"
     },
     {
       "id": "2026-12-17-ai-research-0",
@@ -130,9 +141,10 @@
       "dek": "Research from Google, Google DeepMind and MIT FutureTech finds scientists use AI to save time and to answer questions they could not tackle before.",
       "source": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjBzY2llbnRpc3RzJTIwcmVhbGx5JTIwdXNlJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5NzUwODg4OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-17-ai-research-1",
@@ -141,9 +153,10 @@
       "dek": "Google describes how Gemini 4 and Antigravity are accelerating discovery in quantum physics, protein biology and scientific simulation.",
       "source": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/30839680/pexels-photo-30839680.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Markus Winkler on Pexels"
     },
     {
       "id": "2026-12-17-ai-research-2",
@@ -152,9 +165,10 @@
       "dek": "Frontier models can tell a robot what to do, but executing those instructions has to be learned on the robot's own body.",
       "source": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1737644467636-6b0053476bb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMHRhdWdodCUyMHJvYm90cyUyMHRvJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5NzUwODg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Gabriele Malaspina on Unsplash"
     },
     {
       "id": "2026-12-17-ai-research-3",
@@ -163,9 +177,10 @@
       "dek": "Google Research outlines work on using its Earth AI models to help prepare for disease outbreaks.",
       "source": "Google Research",
       "sourceUrl": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1529612700005-e35377bf1415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjBhcHBsaWVzJTIwRWFydGglMjBBSSUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTc1MDg4OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Pawel Czerwinski on Unsplash"
     },
     {
       "id": "2026-12-17-iot-hardware-0",
@@ -174,9 +189,10 @@
       "dek": "The upcoming open standard promises secure, low-power, IP-based mesh networking with greater range and wall penetration for commercial and industrial sites.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-17-iot-hardware-1",
@@ -185,9 +201,10 @@
       "dek": "The HSM110XC is a low-power Bluetooth module designed to cut device size, energy use and operating costs.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/14/quectel-launches-compact-low-power-ble-5-4-module-for-iot-devices/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-17-iot-hardware-2",
@@ -196,9 +213,10 @@
       "dek": "Businesses can remotely add, switch and manage eSIM profiles across more than 900 carrier networks.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/16/159846-pond-iot-sgp32-support-global-iot-deployments/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/41087146/pexels-photo-41087146.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Stas Knop on Pexels"
     },
     {
       "id": "2026-12-17-aiot-0",
@@ -207,9 +225,10 @@
       "dek": "An IoT Now analysis opens with an attack on refrigeration controllers in about 700 French supermarkets to argue that connectivity is now critical to physical systems.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/14/159787-physical-ai-is-the-next-wave-of-iot-now-the-network-is-part-of-the-machine/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQaHlzaWNhbCUyMEFJJTIwbWFrZXMlMjB0aGUlMjBhaW90fGVufDB8MHx8fDE3OTc1MDg4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-17-aiot-1",
@@ -218,9 +237,10 @@
       "dek": "Its solar-powered sensors will use Soracom cellular and satellite connectivity to expand beyond Europe.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/15/159822-hula-earth-soracom-iot-biodiversity-monitoring/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1661705969607-cde73828023d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIdWxhJTIwRWFydGglMjBzY2FsZXMlMjBBSSUyMGFpb3R8ZW58MHwwfHx8MTc5NzUwODg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vimal S on Unsplash"
     },
     {
       "id": "2026-12-17-aiot-2",
@@ -229,9 +249,10 @@
       "dek": "A developer project uses the Orange Pi 4 Pro's built-in AI hardware to serve inference to other machines over the network.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/1472443/pexels-photo-1472443.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Alessandro Oliverio on Pexels"
     },
     {
       "id": "2026-12-17-smart-agriculture-0",
@@ -240,9 +261,10 @@
       "dek": "CANOS-PST and CANOS-Switch are designed to help grid operators ease congestion far faster than before.",
       "source": "Google DeepMind",
       "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5230957/pexels-photo-5230957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Anna Shvets on Pexels"
     },
     {
       "id": "2026-12-17-smart-agriculture-1",
@@ -251,9 +273,10 @@
       "dek": "Researchers are developing models that give farmers more control over their data and a fairer share of the benefits.",
       "source": "Future Farming",
       "sourceUrl": "https://www.futurefarming.com/smart-farming/tools-data/europe-wants-its-own-agricultural-ai-but-who-benefits-from-farmers-data/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5230957/pexels-photo-5230957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Anna Shvets on Pexels"
     },
     {
       "id": "2026-12-17-smart-agriculture-2",
@@ -262,9 +285,10 @@
       "dek": "The Danish maker is investing heavily in the FD60, a seeding and weeding robot aimed at larger arable farms.",
       "source": "Future Farming",
       "sourceUrl": "https://www.futurefarming.com/tech-in-focus/field-robots/farmdroid-bets-on-bigger-robot-despite-mounting-financial-losses/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/34182409/pexels-photo-34182409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Magda Ehlers on Pexels"
     },
     {
       "id": "2026-12-17-smart-agriculture-3",
@@ -273,9 +297,10 @@
       "dek": "The Dutch company behind Vlastuin and D-TEC is developing its own laser weeder and aiming for market leadership.",
       "source": "Future Farming",
       "sourceUrl": "https://www.futurefarming.com/crop-solutions/weed-pest-control/new-manufacturer-aims-for-market-leadership-in-laser-weeders-with-artlinum/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/3912509/pexels-photo-3912509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by ThisIsEngineering on Pexels"
     },
     {
       "id": "2026-12-17-career-signals-0",
@@ -284,9 +309,10 @@
       "dek": "The workflow orchestration company is hiring a design leader, open to candidates in several European countries including Spain.",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/n8n/eee6e2dc-c565-4cef-adee-a054b59b1c28",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1553877522-43269d4ea984?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIZWFkJTIwb2YlMjBQcm9kdWN0JTIwRGVzaWduJTIwY2FyZWVyLXNpZ25hbHN8ZW58MHwwfHx8MTc5NzUwODg5OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by charlesdeluvio on Unsplash"
     },
     {
       "id": "2026-12-17-career-signals-1",
@@ -295,9 +321,10 @@
       "dek": "Fever is hiring a product design lead based in Madrid.",
       "source": "Greenhouse",
       "sourceUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/4964211101",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39205091/pexels-photo-39205091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vitaly Gariev on Pexels"
     },
     {
       "id": "2026-12-17-career-signals-2",
@@ -306,64 +333,98 @@
       "dek": "Scopely is hiring a principal-level UX designer in Spain for its Monopoly GO! team.",
       "source": "Greenhouse",
       "sourceUrl": "https://job-boards.greenhouse.io/scopely/jobs/5294097008",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/16323580/pexels-photo-16323580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Ofspace LLC, Culture on Pexels"
     },
     {
       "id": "2026-12-17-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "2027 is our last chance to control AI",
-      "dek": "Nicolas Berggruen and Nathan Gardels argue that superintelligence is close to accelerating beyond human control as US-China competition pushes frontier models forward.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "headline": "Why is the world so worried about China’s control of rare earths?",
+      "dek": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you ",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "publishedAt": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1589519160732-57fc498494f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaHklMjBpcyUyMHRoZSUyMHdvcmxkJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc1MDg5MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Greg Rosenke on Unsplash"
     },
     {
       "id": "2026-12-17-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "AI is a good scientific tool: no more, but also no less",
-      "dek": "AlphaFold is AI's greatest gift to science, but predicting a protein's shape is not the same as understanding why it folds.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "headline": "Tesla spent 2026 quietly quitting the car business",
+      "dek": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab.\nOne is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineeri",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1782189752463-efbad5b716b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUZXNsYSUyMHNwZW50JTIwMjAyNiUyMHF1aWV0bHklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzUwODkwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-17-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "The Gulf is testing AI models on local customs and language",
-      "dek": "The UAE, Qatar and Saudi Arabia are setting exams for Arabic chatbots, and the scores are shaping what the region builds next.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "headline": "4 ways leaders can keep setbacks from derailing their teams—or themselves",
+      "dek": "Your new product is late. The sales team’s frustration is growing. Your boss is furious and embarrassed. So, what do you do? Reassure the team that everything will work out? Find someone to blame? Take responsibility yourself, even if the problem wasn’t yours?\nNo team executes flawlessly. Setbacks a",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91640277/4-ways-leaders-can-keep-setbacks-from-derailing-their-teams-or-themselves-leadership-setbacks",
+      "publishedAt": "2026-12-17T11:01:00",
+      "imageUrl": "https://images.unsplash.com/photo-1705234384669-c6d31c61b789?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw0JTIwd2F5cyUyMGxlYWRlcnMlMjBjYW4lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzUwODkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Markus Winkler on Unsplash"
     },
     {
       "id": "2026-12-17-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "Apple's iPhone makers are fighting over talent in India",
-      "dek": "The contest for skilled workers shows that capital and incentives alone cannot create precision electronics expertise as manufacturing shifts from China.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "headline": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+      "dek": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+      "publishedAt": "Thu, 17 Dec 2026 11:30:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1465101162946-4377e57745c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwTmV3JTIwJUUyJTgwJTk4UHJpc3RpbmUlMjBHYWxheHklRTIlODAlOTklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzUwODkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Jeremy Thomas on Unsplash"
     },
     {
       "id": "2026-12-17-in-the-world-4",
       "topic": "in-the-world",
-      "headline": "Don't draft me into the war on cancer",
-      "dek": "A Noema essay on why being called a cancer warrior, meant to boost morale, had the opposite effect.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "isHero": false
+      "headline": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "dek": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "publishedAt": "Wed, 16 Dec 2026 19:46:55 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1760901627502-4969155b3330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxMRyUyMFRWJTIwZmlybXdhcmUlMjBzdWdnZXN0cyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NTA4OTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Gavin Phillips on Unsplash"
+    },
+    {
+      "id": "2026-12-17-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50927980",
+      "publishedAt": "Wed, 16 Dec 2026 23:44:46 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1610141353646-14306dc6a9ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUZWxsJTIwSE4lM0ElMjBDYW5hZGElMjBqdXN0JTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc1MDg5MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Igor Kyryliuk & Tetiana Kravchenko on Unsplash"
+    },
+    {
+      "id": "2026-12-17-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "These 10 charts show what changed in AI in 2026",
+      "dek": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "publishedAt": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGVzZSUyMDEwJTIwY2hhcnRzJTIwc2hvdyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NTA4OTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Maxim Hopman on Unsplash"
+    },
+    {
+      "id": "2026-12-17-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Google is limiting Search results for users who aren’t signed in",
+      "dek": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more.\nThe restrictions ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "publishedAt": "2026-12-17T11:26:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1529612700005-e35377bf1415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjBpcyUyMGxpbWl0aW5nJTIwU2VhcmNoJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc1MDg5MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Pawel Czerwinski on Unsplash"
     }
   ]
 }
