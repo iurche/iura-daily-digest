@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-18",
+  "heroStoryId": "2026-12-18-product-design-0",
+  "stories": [
+    {
+      "id": "2026-12-18-product-design-0",
+      "topic": "product-design",
+      "headline": "Product design shifts from decoration to strategy in 2026",
+      "dek": "Sources expect design to become a growth driver that is agentic, adaptive and tied to AI, with core flows kept clean and personality reserved for onboarding and brand moments.",
+      "source": "DesignRush",
+      "sourceUrl": "https://www.designrush.com/trends/product-design-trends",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": true
+    },
+    {
+      "id": "2026-12-18-product-design-1",
+      "topic": "product-design",
+      "headline": "Product management trends 2026: the PM becomes an AI-powered decision maker",
+      "dek": "Userpilot argues the PM role is splitting and the middle is collapsing, as AI adoption turns from option to expectation.",
+      "source": "Userpilot",
+      "sourceUrl": "https://userpilot.com/blog/product-management-trends-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-product-design-2",
+      "topic": "product-design",
+      "headline": "Navigating the next decade as a product designer in tech",
+      "dek": "Atlassian's design leaders on how the craft and career path are changing as AI reshapes product teams.",
+      "source": "Atlassian",
+      "sourceUrl": "https://www.atlassian.com/blog/how-we-build/navigating-the-next-decade-as-a-product-designer-in-tech",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-product-design-3",
+      "topic": "product-design",
+      "headline": "Product management trends: product ops becomes a strategic function",
+      "dek": "airfocus expects product operations to link priorities, roadmaps, feedback and decisions into one strategic layer.",
+      "source": "airfocus",
+      "sourceUrl": "https://airfocus.com/blog/product-management-trends/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ux-research-0",
+      "topic": "ux-research",
+      "headline": "UX research tools organised by Double Diamond phase",
+      "dek": "UserTesting maps research tools and deliverables to each phase, including repositories that auto-group findings into themes.",
+      "source": "UserTesting",
+      "sourceUrl": "https://www.usertesting.com/blog/ux-research-tools",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ux-research-1",
+      "topic": "ux-research",
+      "headline": "65 UX methods and when to use them",
+      "dek": "A practical reference for choosing research and design methods by project stage.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/65-ux-methods-and-when-to-use-them-73e70c742d12",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ux-research-2",
+      "topic": "ux-research",
+      "headline": "UX research methods: generative vs evaluative",
+      "dek": "Toptal's guide separates problem-defining research from evaluative testing, including contextual inquiry as a hybrid method.",
+      "source": "Toptal",
+      "sourceUrl": "https://www.toptal.com/designers/ux-research-methods",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ai-tools-0",
+      "topic": "ai-tools",
+      "headline": "Daily AI Launch Radar: the operating layer around agents",
+      "dek": "Kingy AI's tracker highlights GitHub Copilot Chat seeing cloud-agent sessions, plus voice agents and agent-ready patch context tools.",
+      "source": "Kingy AI",
+      "sourceUrl": "https://kingy.ai/ai-launch-tracker/2026-06-11-ai-launch-radar/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ai-tools-1",
+      "topic": "ai-tools",
+      "headline": "Google, Anthropic, Microsoft release video features and enterprise productivity tools",
+      "dek": "eMarketer rounds up recent launches from the major AI vendors aimed at workplace productivity.",
+      "source": "eMarketer",
+      "sourceUrl": "https://www.emarketer.com/content/google-anthropic-microsoft-release-productivity-enhancing-enterprise-tools-video-features",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ai-research-0",
+      "topic": "ai-research",
+      "headline": "2025's AI-fueled scientific breakthroughs",
+      "dek": "Axios catalogues AI advances from Alzheimer's diagnosis to weather forecasting, many built by companies rather than universities.",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ai-research-1",
+      "topic": "ai-research",
+      "headline": "The next innovation revolution, powered by AI",
+      "dek": "McKinsey argues AI can reverse falling R&D productivity by speeding design-candidate generation and evaluation.",
+      "source": "McKinsey",
+      "sourceUrl": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-next-innovation-revolution-powered-by-ai",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-ai-research-2",
+      "topic": "ai-research",
+      "headline": "Benjamin Kompa and autonomous science tools",
+      "dek": "MIT Technology Review profiles Lila's work on AI-directed experiments in real labs.",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/innovator/benjamin-kompa-autonomous-science-tools/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-iot-hardware-0",
+      "topic": "iot-hardware",
+      "headline": "28 IoT devices connecting the world",
+      "dek": "Built In surveys the device landscape, from AI pins to smart rings, with 40.6 billion devices projected by 2034.",
+      "source": "Built In",
+      "sourceUrl": "https://builtin.com/internet-things/iot-devices",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-iot-hardware-1",
+      "topic": "iot-hardware",
+      "headline": "The next generation of connected IoT",
+      "dek": "Panasonic argues growth needs standardisation and smarter, smaller, cheaper sensors to fix a fragmented device landscape.",
+      "source": "Panasonic",
+      "sourceUrl": "https://connect.na.panasonic.com/blog/toughbook/the-next-generation-of-connected-iot",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-aiot-0",
+      "topic": "aiot",
+      "headline": "What is AIoT? Edge intelligence for connected devices",
+      "dek": "Cisco explains how AI embedded in chipsets and edge computing makes connected devices act autonomously.",
+      "source": "Cisco",
+      "sourceUrl": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-aiot.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-aiot-1",
+      "topic": "aiot",
+      "headline": "AI upgrades the Internet of Things",
+      "dek": "ACM covers generative AI and LLMs moving toward low-power devices, with Arm predicting a trillion more connected devices by 2035.",
+      "source": "Communications of the ACM",
+      "sourceUrl": "https://cacm.acm.org/news/ai-upgrades-the-internet-of-things",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-aiot-2",
+      "topic": "aiot",
+      "headline": "AIoT: The convergence of AI and IoT",
+      "dek": "Frontiers research topic on open challenges: lightweight models for constrained devices, security and privacy.",
+      "source": "Frontiers",
+      "sourceUrl": "https://www.frontiersin.org/research-topics/73661",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-smart-agriculture-0",
+      "topic": "smart-agriculture",
+      "headline": "AI for green agriculture and sustainable resource management",
+      "dek": "IEEE looks at AI-driven farming for efficiency, noting energy-efficient models exist but adoption is limited.",
+      "source": "IEEE Innovation",
+      "sourceUrl": "https://innovate.ieee.org/innovation-spotlight/ai-for-green-agriculture-and-sustainable-resource-management/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-smart-agriculture-1",
+      "topic": "smart-agriculture",
+      "headline": "Renewables, AI and IoT for climate-smart agriculture",
+      "dek": "A 2024 Energies review links smart irrigation, monitoring and efficient energy systems to lower emissions and resource use.",
+      "source": "MDPI Energies",
+      "sourceUrl": "https://mdpi.com/1996-1073/17/23/5984",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-smart-agriculture-2",
+      "topic": "smart-agriculture",
+      "headline": "AI-controlled greenhouses and digital crop advisory",
+      "dek": "Review of AI and IoT integration for automated greenhouses and crop advice systems.",
+      "source": "EBSCO",
+      "sourceUrl": "https://www.ebsco.com/articles/agriculture-and-agribusiness/80482812-e189-5caf-99d6-8477f19f297f/smart-agriculture-through-ai-and-iot-integration-automation-of-ai-controlled-greenhouses-and-digital-crop-advisory-systems",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-career-signals-0",
+      "topic": "career-signals",
+      "headline": "Senior Director of Product Design, Factorial (Barcelona)",
+      "dek": "Director-level opening posted October 2026, listed at EUR 120-150k plus equity.",
+      "source": "Factorial",
+      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268757-senior-director-of-product-design",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-career-signals-1",
+      "topic": "career-signals",
+      "headline": "Senior/Staff Product Designer, Factorial (Barcelona)",
+      "dek": "Works with the Design Director on long-term direction; listed at EUR 68-107k.",
+      "source": "Factorial",
+      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268764-senior-staff-product-designer",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-career-signals-2",
+      "topic": "career-signals",
+      "headline": "Senior Product Designer, Wallapop (Barcelona)",
+      "dek": "Asks for 8-10 years of experience, 5+ at senior or lead level.",
+      "source": "Wallapop",
+      "sourceUrl": "https://job-boards.greenhouse.io/wallapop/jobs/4483615101",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-career-signals-3",
+      "topic": "career-signals",
+      "headline": "Senior Product Designer, Spendesk",
+      "dek": "Focus on AI-powered and automation-driven workflows; process includes portfolio review and live workshop.",
+      "source": "Spendesk",
+      "sourceUrl": "https://career.spendesk.com/jobs/7802636-senior-product-designer",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-in-the-world-0",
+      "topic": "in-the-world",
+      "headline": "What we can't measure about AI yet",
+      "dek": "Aeon essay on the limits of how we evaluate AI systems.",
+      "source": "Aeon",
+      "sourceUrl": "https://aeon.co/essays/what-we-cant-measure-about-ai-yet",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-18-in-the-world-1",
+      "topic": "in-the-world",
+      "headline": "Tech vexed: how digital life threatens our capacity for awe",
+      "dek": "Aeon essay on how screens reshape experience and wonder.",
+      "source": "Aeon",
+      "sourceUrl": "https://aeon.co/essays/tech-vexed-how-digital-life-threatens-our-capacity-for-awe",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "isHero": false
+    }
+  ]
+}
