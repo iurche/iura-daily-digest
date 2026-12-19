@@ -9,9 +9,10 @@
       "dek": "Adaptive interfaces and products with a clear point of view are winning; personality belongs in marketing and onboarding while core flows stay clean.",
       "source": "DesignRush",
       "sourceUrl": "https://www.designrush.com/trends/product-design-trends",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1716471330463-f475b00f0506?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMCUyMFByb2R1Y3QlMjBEZXNpZ24lMjBUcmVuZHMlMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk3Njc4NzM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Andy Brown on Unsplash"
     },
     {
       "id": "2026-12-19-product-design-1",
@@ -20,75 +21,10 @@
       "dek": "Userpilot argues the PM role is dividing and the middle is collapsing, with AI becoming a baseline capability.",
       "source": "Userpilot",
       "sourceUrl": "https://userpilot.com/blog/product-management-trends-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1676285437175-4c271304f343?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQcm9kdWN0JTIwbWFuYWdlbWVudCUyMHRyZW5kcyUyMDIwMjYlM0ElMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk3NTk0MjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-product-design-2",
-      "topic": "product-design",
-      "headline": "Navigating the next decade as a product designer in tech",
-      "dek": "Atlassian's perspective on how product design careers and craft are evolving as AI reshapes tech teams.",
-      "source": "Atlassian",
-      "sourceUrl": "https://www.atlassian.com/blog/how-we-build/navigating-the-next-decade-as-a-product-designer-in-tech",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-product-design-3",
-      "topic": "product-design",
-      "headline": "Gartner: relentless feature delivery harms CX, deliberate design wins",
-      "dek": "A Gartner abstract (April 2026) argues that deliberate product design, not feature volume, will separate winners.",
-      "source": "Gartner",
-      "sourceUrl": "https://www.gartner.com/en/documents/7672661",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-ux-research-0",
-      "topic": "ux-research",
-      "headline": "65 UX methods and when to use them",
-      "dek": "A practical catalogue mapping research and design methods to project stage and question type.",
-      "source": "UX Collective",
-      "sourceUrl": "https://uxdesign.cc/65-ux-methods-and-when-to-use-them-73e70c742d12",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-ux-research-1",
-      "topic": "ux-research",
-      "headline": "UX design tools: the definitive 2026 guide",
-      "dek": "IxDF's roundup of design, prototyping and research tools for 2026, including heatmap and session-recording platforms.",
-      "source": "Interaction Design Foundation",
-      "sourceUrl": "https://ixdf.org/literature/article/ux-design-tools-definitive-guide",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-ux-research-2",
-      "topic": "ux-research",
-      "headline": "UX research tools overview",
-      "dek": "Covers research repositories that auto-transcribe recordings and tag data to make insights searchable.",
-      "source": "UserZoom",
-      "sourceUrl": "https://userzoom.com/ux-research/tools",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-ux-research-3",
-      "topic": "ux-research",
-      "headline": "UX research methods: primary vs secondary, generative vs evaluative",
-      "dek": "Toptal explains when to use generative research to define problems and why quantitative data cannot explain the why.",
-      "source": "Toptal",
-      "sourceUrl": "https://www.toptal.com/designers/ux-research-methods",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Walls.io on Unsplash"
     },
     {
       "id": "2026-12-19-ai-tools-0",
@@ -97,31 +33,10 @@
       "dek": "GitHub Copilot Chat can now view Copilot cloud-agent sessions, among other smaller launches in the tracker.",
       "source": "Kingy AI",
       "sourceUrl": "https://kingy.ai/ai-launch-tracker/2026-06-11-ai-launch-radar/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEYWlseSUyMEFJJTIwTGF1bmNoJTIwUmFkYXIlM0ElMjBhaS10b29sc3xlbnwwfDB8fHwxNzk3NTk0MjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-ai-tools-1",
-      "topic": "ai-tools",
-      "headline": "Google, Anthropic, Microsoft release video features and enterprise productivity tools",
-      "dek": "eMarketer roundup of recent enterprise AI releases including creative-tool connectors and AI design features.",
-      "source": "eMarketer",
-      "sourceUrl": "https://www.emarketer.com/content/google-anthropic-microsoft-release-productivity-enhancing-enterprise-tools-video-features",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-ai-tools-2",
-      "topic": "ai-tools",
-      "headline": "AI Tool Releases This Week",
-      "dek": "StoryChief's running guide to newly released AI tools.",
-      "source": "StoryChief",
-      "sourceUrl": "https://storychief.io/blog/new-ai-tools",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-19-ai-research-0",
@@ -130,9 +45,10 @@
       "dek": "Axios rounds up AI advances from faster Alzheimer's diagnosis to improved weather forecasting and new concrete ingredients.",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1674027215032-f0c4292318ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwyMDI1JTI3cyUyMEFJLWZ1ZWxlZCUyMHNjaWVudGlmaWMlMjBicmVha3Rocm91Z2hzJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5NzU5NDI2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Growtika on Unsplash"
     },
     {
       "id": "2026-12-19-ai-research-1",
@@ -141,9 +57,10 @@
       "dek": "Georgetown CSET examines direct applications of AI to new scientific and engineering breakthroughs.",
       "source": "CSET Georgetown",
       "sourceUrl": "https://cset.georgetown.edu/publication/machine-intelligence-for-scientific-discovery-and-engineering-invention/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNYWNoaW5lJTIwaW50ZWxsaWdlbmNlJTIwZm9yJTIwc2NpZW50aWZpYyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTc2Nzg3Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-19-ai-research-2",
@@ -152,20 +69,10 @@
       "dek": "McKinsey argues AI can speed design candidate generation and evaluation as R&D returns decline.",
       "source": "McKinsey",
       "sourceUrl": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-next-innovation-revolution-powered-by-ai",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBuZXh0JTIwaW5ub3ZhdGlvbiUyMHJldm9sdXRpb24lMkMlMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3Njc4NzM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-iot-hardware-0",
-      "topic": "iot-hardware",
-      "headline": "28 IoT devices connecting the world",
-      "dek": "Built In's guide notes IoT devices are expected to exceed 40.6 billion by 2034 and highlights AI pins as new screenless hardware.",
-      "source": "Built In",
-      "sourceUrl": "https://builtin.com/internet-things/iot-devices",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-19-iot-hardware-1",
@@ -174,9 +81,10 @@
       "dek": "Panasonic argues growth needs standardized, smaller, cheaper sensors to fix fragmented ecosystems.",
       "source": "Panasonic",
       "sourceUrl": "https://connect.na.panasonic.com/blog/toughbook/the-next-generation-of-connected-iot",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBuZXh0JTIwZ2VuZXJhdGlvbiUyMG9mJTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTc1OTQyNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Alexandre Debiève on Unsplash"
     },
     {
       "id": "2026-12-19-iot-hardware-2",
@@ -185,31 +93,10 @@
       "dek": "TechTarget's IoT Agenda hardware coverage and resources.",
       "source": "TechTarget",
       "sourceUrl": "https://www.techtarget.com/iotagenda/resources/Internet-of-Things-IoT-Hardware/page/3",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1750666502982-99447b26c134?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJbnRlcm5ldCUyMG9mJTIwVGhpbmdzJTIwJTI4SW9UJTI5JTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTc2Nzg3NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-aiot-0",
-      "topic": "aiot",
-      "headline": "AI upgrades the Internet of Things",
-      "dek": "CACM news on how AI is making connected devices more autonomous.",
-      "source": "CACM",
-      "sourceUrl": "https://cacm.acm.org/news/ai-upgrades-the-internet-of-things",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-aiot-1",
-      "topic": "aiot",
-      "headline": "What is the Artificial Intelligence of Things (AIoT)?",
-      "dek": "Cisco explains AIoT: devices that learn from data and adapt, with AI in chipsets and edge computing.",
-      "source": "Cisco",
-      "sourceUrl": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-aiot.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Alena Lavrova on Unsplash"
     },
     {
       "id": "2026-12-19-aiot-2",
@@ -218,9 +105,10 @@
       "dek": "Frontiers research topic on lightweight models, interoperability, energy efficiency and privacy across smart cities, healthcare and agriculture.",
       "source": "Frontiers",
       "sourceUrl": "https://www.frontiersin.org/research-topics/73661",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1777306469578-66a3af4f6bb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSW9UJTNBJTIwVGhlJTIwQ29udmVyZ2VuY2UlMjBvZiUyMGFpb3R8ZW58MHwwfHx8MTc5NzY3ODc0MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-19-smart-agriculture-0",
@@ -229,9 +117,10 @@
       "dek": "A 2024 Energies review examines smart irrigation, monitoring and energy-efficient systems to cut farm emissions.",
       "source": "MDPI Energies",
       "sourceUrl": "https://mdpi.com/1996-1073/17/23/5984",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920769842-6887c6df05ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGFuZCUyMElvVCUyMGZvciUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTc2Nzg3NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-19-smart-agriculture-1",
@@ -240,42 +129,10 @@
       "dek": "IEEE spotlight on applying AI to greener farming and resource use.",
       "source": "IEEE Innovate",
       "sourceUrl": "https://innovate.ieee.org/innovation-spotlight/ai-for-green-agriculture-and-sustainable-resource-management/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5230957/pexels-photo-5230957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-smart-agriculture-2",
-      "topic": "smart-agriculture",
-      "headline": "ITU focus group on AI and IoT for digital agriculture",
-      "dek": "Draft technical report collects use cases assessing environmental impact and sustainability of digital agriculture.",
-      "source": "ITU",
-      "sourceUrl": "https://itu.int/en/ITU-T/focusgroups/ai4a/Documents/Deliverables/FGAI4A-05.pdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-career-signals-0",
-      "topic": "career-signals",
-      "headline": "Senior Director of Product Design, Factorial (Barcelona)",
-      "dek": "Director-level role in Barcelona, listed at €120-150k plus equity; design treated as strategic, not a service function.",
-      "source": "Factorial via General Catalyst",
-      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268757-senior-director-of-product-design",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-19-career-signals-1",
-      "topic": "career-signals",
-      "headline": "Senior/Staff Product Designer, Factorial (Barcelona)",
-      "dek": "Hybrid Barcelona role at €68-107k working with the Design Director on long-term direction.",
-      "source": "Factorial via General Catalyst",
-      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268764-senior-staff-product-designer",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Anna Shvets on Pexels"
     },
     {
       "id": "2026-12-19-career-signals-2",
@@ -284,9 +141,10 @@
       "dek": "Very senior role asking 8-10 years of product design experience, 5+ at senior or lead level.",
       "source": "Wallapop",
       "sourceUrl": "https://job-boards.greenhouse.io/wallapop/jobs/4483615101",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1476357471311-43c0db9fb2b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTZW5pb3IlMjBQcm9kdWN0JTIwRGVzaWduZXIlMkMlMjBXYWxsYXBvcCUyMGNhcmVlci1zaWduYWxzfGVufDB8MHx8fDE3OTc1OTQyNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Edho Pratama on Unsplash"
     },
     {
       "id": "2026-12-19-career-signals-3",
@@ -295,42 +153,142 @@
       "dek": "Hybrid Barcelona role focused on AI-powered and automation-driven workflows.",
       "source": "Spendesk via Index Ventures",
       "sourceUrl": "https://www.indexventures.com/startup-jobs/spendesk/senior-product-designer-4/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39853122/pexels-photo-39853122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vitaly Gariev on Pexels"
     },
     {
       "id": "2026-12-19-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "The Hacking of Culture and the Creation of Socio-Technical Debt",
-      "dek": "Bruce Schneier argues culture is increasingly mediated by algorithms and treats culture as society's operating system.",
-      "source": "Schneier on Security",
-      "sourceUrl": "https://www.schneier.com/essays/archives/2024/06/the-hacking-of-culture-and-the-creation-of-socio-technical-debt.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "headline": "The Download: Changing Hollywood’s longevity narrative",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "publishedAt": "Fri, 18 Dec 2026 13:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1589053739346-ed32227546a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMENoYW5naW5nJTIwSG9sbHl3b29kJUUyJTgwJTk5cyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3Njc4NzQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by De'Andre Bush on Unsplash"
     },
     {
       "id": "2026-12-19-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Constructive technology criticism",
-      "dek": "Columbia Journalism Review report arguing tech criticism should give readers tools to think about technology and power.",
-      "source": "Columbia Journalism Review",
-      "sourceUrl": "https://www.cjr.org/tow_center_reports/constructive_technology_criticism.php",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "headline": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "dek": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "publishedAt": "Fri, 18 Dec 2026 23:41:56 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1609692235164-394d6828466c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTb2xkaWVyJTIwQWNxdWl0dGVkJTIwb2YlMjBJbnNpZGVyJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc2Nzg3NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Clay Banks on Unsplash"
     },
     {
       "id": "2026-12-19-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "Confronting the Technological Society",
-      "dek": "The New Atlantis revisits Ellul's critique of technology's dominance over human life.",
-      "source": "The New Atlantis",
-      "sourceUrl": "https://thenewatlantis.com/?p=10515",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "isHero": false
+      "headline": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "dek": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "publishedAt": "2026-12-18T23:47:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1605379399642-870262d3d051?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxMaW51eCUyMGFwcCUyMHN1cHBvcnQlMjBmaXhlcyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3Njc4NzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Fotis Fotopoulos on Unsplash"
+    },
+    {
+      "id": "2026-12-19-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "This free grammar checker is like Grammarly without AI",
+      "dek": "Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar?\nWith every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely ensure that your prose has no run-on sentences. Instead, they must transform the very structure of your ",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
+      "publishedAt": "2026-12-19T10:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1755397198828-bf81a4cc95ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGlzJTIwZnJlZSUyMGdyYW1tYXIlMjBjaGVja2VyJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc2Nzg3NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by am g on Unsplash"
+    },
+    {
+      "id": "2026-12-19-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "dek": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "publishedAt": "Fri, 18 Dec 2026 18:41:54 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1729158323129-35cc7630f694?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEb3plbnMlMjBvZiUyMElDRSUyMGNyaXRpY3MlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzY3ODc0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Tilak Baloni on Unsplash"
+    },
+    {
+      "id": "2026-12-19-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Anna's Archive Torrent Swarm Triage",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://project-elyx.github.io/ATor/",
+      "publishedAt": "Fri, 18 Dec 2026 18:06:01 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1775994121064-e75fa6f3e84c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBbm5hJTI3cyUyMEFyY2hpdmUlMjBUb3JyZW50JTIwU3dhcm0lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzY3ODc0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Bernd 📷 Dittrich on Unsplash"
+    },
+    {
+      "id": "2026-12-19-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "dek": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1729860649490-f4a76b11ac46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEdW9saW5nbyUyMFdlbnQlMjAlRTIlODAlOThBSSUyMEZpcnN0LiVFMiU4MCU5OSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3Njc4NzQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by appshunter.io on Unsplash"
+    },
+    {
+      "id": "2026-12-19-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "ChatGPT’s Skydive voice control is now on Windows",
+      "dek": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1762341119630-7cbf68227969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDaGF0R1BUJUUyJTgwJTk5cyUyMFNreWRpdmUlMjB2b2ljZSUyMGNvbnRyb2wlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzY3ODc0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
+    },
+    {
+      "id": "2026-12-19-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "dek": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "imageUrl": "https://images.pexels.com/photos/4614154/pexels-photo-4614154.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Life Matters on Pexels"
+    },
+    {
+      "id": "2026-12-19-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "dek": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99.\nVampire Party seems to be inspired by Nintendo",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "publishedAt": "2026-12-18T19:01:12.000Z",
+      "imageUrl": "https://images.pexels.com/photos/15124243/pexels-photo-15124243.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Ciel Fotos on Pexels"
+    },
+    {
+      "id": "2026-12-19-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "dek": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge\t\n\nIf your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire T",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "publishedAt": "2026-12-18T15:21:38.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBbWF6b24lRTIlODAlOTlzJTIwbGF0ZXN0JTIwc3RyZWFtaW5nJTIwc3RpY2tzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc2Nzg3NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Glenn Carstens-Peters on Unsplash"
+    },
+    {
+      "id": "2026-12-19-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "007 First Light is getting a sequel",
+      "dek": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "publishedAt": "2026-12-18T15:18:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1615409029660-61c81292b01c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwwMDclMjBGaXJzdCUyMExpZ2h0JTIwaXMlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5NzY3ODc1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Alex Devera on Unsplash"
     }
   ]
 }
