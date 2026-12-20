@@ -1,51 +1,7 @@
 {
   "date": "2026-12-20",
-  "heroStoryId": "2026-12-20-product-design-0",
+  "heroStoryId": "2026-12-20-ux-research-0",
   "stories": [
-    {
-      "id": "2026-12-20-product-design-0",
-      "topic": "product-design",
-      "headline": "Product management trends 2026: AI becomes a core part of the PM job",
-      "dek": "Airtable argues AI adoption is now a competitive requirement for product leaders, with strategy and research synthesis increasingly AI-assisted.",
-      "source": "Airtable",
-      "sourceUrl": "https://www.airtable.com/articles/product-management-trends",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": true
-    },
-    {
-      "id": "2026-12-20-product-design-1",
-      "topic": "product-design",
-      "headline": "The PM role is splitting in two, and the middle is collapsing",
-      "dek": "Userpilot outlines how product management is diverging into two tracks while outcome-based measurement replaces feature counting.",
-      "source": "Userpilot",
-      "sourceUrl": "https://userpilot.com/blog/product-management-trends-2026/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-product-design-2",
-      "topic": "product-design",
-      "headline": "10 product design trends for 2026 and where each one actually works",
-      "dek": "DesignRush says winning products have a clear point of view and adaptive interfaces, with personality kept to onboarding and marketing rather than core workflows.",
-      "source": "DesignRush",
-      "sourceUrl": "https://www.designrush.com/trends/product-design-trends",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-product-design-3",
-      "topic": "product-design",
-      "headline": "Navigating the next decade as a product designer in tech",
-      "dek": "Atlassian's design team reflects on how the product designer role is evolving as AI reshapes tooling and scope.",
-      "source": "Atlassian",
-      "sourceUrl": "https://www.atlassian.com/blog/how-we-build/navigating-the-next-decade-as-a-product-designer-in-tech",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
     {
       "id": "2026-12-20-ux-research-0",
       "topic": "ux-research",
@@ -53,31 +9,10 @@
       "dek": "UserTesting maps research tools across discovery, definition and design, with repositories that auto-transcribe and theme findings.",
       "source": "UserTesting",
       "sourceUrl": "https://www.usertesting.com/blog/ux-research-tools",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxVWCUyMHJlc2VhcmNoJTIwdG9vbHMlM0ElMjBhJTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5Nzc2NTY0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-ux-research-1",
-      "topic": "ux-research",
-      "headline": "UX design research methods",
-      "dek": "Figma's resource library walks through primary, secondary and hybrid research methods and when to apply each.",
-      "source": "Figma",
-      "sourceUrl": "https://figma.com/resource-library/ux-design-research-methods/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-ux-research-2",
-      "topic": "ux-research",
-      "headline": "65 UX methods and when to use them",
-      "dek": "A practical catalogue of UX methods organised by project stage, useful as a method-selection reference.",
-      "source": "UX Collective",
-      "sourceUrl": "https://uxdesign.cc/65-ux-methods-and-when-to-use-them-73e70c742d12",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UX Indonesia on Unsplash"
     },
     {
       "id": "2026-12-20-ai-tools-0",
@@ -86,9 +21,10 @@
       "dek": "A roundup of 2026 AI launches highlights Claude Design alongside Google's unified agent stack and OpenAI's Sandbox Agents.",
       "source": "Enterprise DNA",
       "sourceUrl": "https://enterprisedna.co/resources/topics/product-launch",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1781643434395-5c83f8f9c9bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBbnRocm9waWMlMjdzJTIwQ2xhdWRlJTIwRGVzaWduJTIwbGV0cyUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTc3NjU2NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-20-ai-tools-1",
@@ -97,9 +33,10 @@
       "dek": "At Cloud Next 2026 Google consolidated its agent tooling into one platform backed by a $750M partner fund.",
       "source": "ActuIA",
       "sourceUrl": "https://www.actuia.com/en/type/product-launch/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1675352161828-c07170f1b114?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjB1bmlmaWVzJTIwaXRzJTIwQUklMjBhaS10b29sc3xlbnwwfDB8fHwxNzk3NzY1NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Shutter Speed on Unsplash"
     },
     {
       "id": "2026-12-20-ai-tools-2",
@@ -108,218 +45,142 @@
       "dek": "Agents can now run in isolated environments, aimed at safer long-running work for enterprise teams.",
       "source": "ActuIA",
       "sourceUrl": "https://www.actuia.com/index.php/en/type/product-launch/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPcGVuQUklMjBBZ2VudHMlMjBTREslMjBhZGRzJTIwYWktdG9vbHN8ZW58MHwwfHx8MTc5Nzc2NTY0NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-ai-research-0",
-      "topic": "ai-research",
-      "headline": "AI-fueled scientific breakthroughs of 2025",
-      "dek": "Axios rounds up AI-assisted advances from earlier Alzheimer's diagnosis to lower-emission cement ingredients and extreme-weather detection.",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-ai-research-1",
-      "topic": "ai-research",
-      "headline": "Machine intelligence for scientific discovery and engineering invention",
-      "dek": "Georgetown CSET examines how AI and ML are accelerating discovery across medicine, chip design and other fields.",
-      "source": "Georgetown CSET",
-      "sourceUrl": "https://cset.georgetown.edu/publication/machine-intelligence-for-scientific-discovery-and-engineering-invention/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-ai-research-2",
-      "topic": "ai-research",
-      "headline": "The next innovation revolution, powered by AI",
-      "dek": "McKinsey argues AI can reverse declining R&D productivity via faster candidate generation and surrogate-model screening.",
-      "source": "McKinsey",
-      "sourceUrl": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-next-innovation-revolution-powered-by-ai",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-iot-hardware-0",
-      "topic": "iot-hardware",
-      "headline": "IoT devices expected to exceed 40 billion by 2034",
-      "dek": "Built In's updated forecast raises earlier device-count projections as sensor-based deployments keep growing.",
-      "source": "Built In",
-      "sourceUrl": "https://builtin.com/internet-things/iot-devices",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-iot-hardware-1",
-      "topic": "iot-hardware",
-      "headline": "The next generation of connected IoT",
-      "dek": "Panasonic argues growth hinges on standardisation and smaller, cheaper, more efficient sensors and wireless components.",
-      "source": "Panasonic",
-      "sourceUrl": "https://connect.na.panasonic.com/blog/toughbook/the-next-generation-of-connected-iot",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-iot-hardware-2",
-      "topic": "iot-hardware",
-      "headline": "IoT hardware coverage",
-      "dek": "TechTarget's IoT Agenda tracks hardware, sensor and security developments for connected devices.",
-      "source": "TechTarget",
-      "sourceUrl": "https://www.techtarget.com/iotagenda/resources/Internet-of-Things-IoT-Hardware/page/3",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-aiot-0",
-      "topic": "aiot",
-      "headline": "AI upgrades the Internet of Things",
-      "dek": "Communications of the ACM covers how AI is moving into IoT stacks across sensing, edge and cloud.",
-      "source": "CACM",
-      "sourceUrl": "https://cacm.acm.org/news/ai-upgrades-the-internet-of-things",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-aiot-1",
-      "topic": "aiot",
-      "headline": "AIoT: the convergence of AI and IoT",
-      "dek": "Frontiers research topic on distributing intelligence across device, edge and cloud, with lightweight models and security as open problems.",
-      "source": "Frontiers",
-      "sourceUrl": "https://www.frontiersin.org/research-topics/73661",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-aiot-2",
-      "topic": "aiot",
-      "headline": "What is the Artificial Intelligence of Things?",
-      "dek": "Cisco explains how AIoT integrates AI with connected devices to enable autonomous, lower-latency decisions at the edge.",
-      "source": "Cisco",
-      "sourceUrl": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-aiot.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-smart-agriculture-0",
-      "topic": "smart-agriculture",
-      "headline": "AI for green agriculture and sustainable resource management",
-      "dek": "IEEE spotlights AI-driven approaches to cutting resource use and emissions in farming.",
-      "source": "IEEE Innovate",
-      "sourceUrl": "https://innovate.ieee.org/innovation-spotlight/ai-for-green-agriculture-and-sustainable-resource-management/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-smart-agriculture-1",
-      "topic": "smart-agriculture",
-      "headline": "Renewables, AI and IoT for climate-smart agriculture",
-      "dek": "A 2024 Energies review synthesises how the three combine to optimise resources and reduce greenhouse gas emissions.",
-      "source": "MDPI Energies",
-      "sourceUrl": "https://mdpi.com/1996-1073/17/23/5984",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-smart-agriculture-2",
-      "topic": "smart-agriculture",
-      "headline": "ITU focus group on AI and IoT for digital agriculture",
-      "dek": "ITU-T's technical report collects use cases and recommendations for productivity and sustainability in digital agriculture.",
-      "source": "ITU",
-      "sourceUrl": "https://itu.int/en/ITU-T/focusgroups/ai4a/Documents/Deliverables/FGAI4A-05.pdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-career-signals-0",
-      "topic": "career-signals",
-      "headline": "Senior Director of Product Design, Factorial (Barcelona)",
-      "dek": "Director-level design leadership role in Barcelona, listed at €120-150k plus equity.",
-      "source": "General Catalyst Jobs",
-      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268757-senior-director-of-product-design",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-career-signals-1",
-      "topic": "career-signals",
-      "headline": "Senior/Staff Product Designer, Factorial (Barcelona)",
-      "dek": "Hybrid senior/staff role reporting to a Design Director, listed at €68-107k.",
-      "source": "General Catalyst Jobs",
-      "sourceUrl": "https://jobs.generalcatalyst.com/companies/factorial-2-c935a743-fbc6-456b-b258-e6cd1d93b9ca/jobs/96268764-senior-staff-product-designer",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-career-signals-2",
-      "topic": "career-signals",
-      "headline": "Senior Product Designer, Wallapop (Barcelona)",
-      "dek": "Asks for roughly 8-10 years of product design experience, 5+ at senior or lead level.",
-      "source": "Wallapop (Greenhouse)",
-      "sourceUrl": "https://job-boards.greenhouse.io/wallapop/jobs/4483615101",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-20-career-signals-3",
-      "topic": "career-signals",
-      "headline": "Senior Product Designer, Spendesk (Barcelona)",
-      "dek": "Hybrid role focused on AI and automation workflows.",
-      "source": "Index Ventures Jobs",
-      "sourceUrl": "https://www.indexventures.com/startup-jobs/spendesk/senior-product-designer-4/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Levart_Photographer on Unsplash"
     },
     {
       "id": "2026-12-20-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "The hacking of culture and the creation of socio-technical debt",
-      "dek": "Schneier and Córdova argue algorithms have splintered how culture is organised, and that culture is society's operating system.",
-      "source": "Schneier on Security",
-      "sourceUrl": "https://www.schneier.com/essays/archives/2024/06/the-hacking-of-culture-and-the-creation-of-socio-technical-debt.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
+      "headline": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "dek": "Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon\t\n\nWith Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1737107464566-fd5ceaaa6537?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGVzZSUyMGFyZSUyMG91ciUyMGZhdm9yaXRlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc3NjU2NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-20-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Constructive technology criticism",
-      "dek": "A Tow Center report calls for technology criticism that gives readers tools to think about their relationship to technology and power.",
-      "source": "Columbia Journalism Review",
-      "sourceUrl": "https://www.cjr.org/tow_center_reports/constructive_technology_criticism.php",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
+      "headline": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+      "dek": "OpenAI’s Skydive, its voice-activated control system for computers, garnered a mixed reaction when it was unveiled last week. Some immediately saw its utility, calling it a new paradigm for how we interact with our devices and saying it could change computing. Others wondered why the hell they’d wan",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
+      "publishedAt": "2026-12-20T11:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1776952199880-b9619672c86a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBtaXhlZCUyMHJlYWN0aW9uJTIwdG8lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzc2NTY0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-20-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "Confronting the Technological Society",
-      "dek": "The New Atlantis revisits Jacques Ellul's critique of technique and its reception.",
-      "source": "The New Atlantis",
-      "sourceUrl": "https://thenewatlantis.com/?p=10515",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "isHero": false
+      "headline": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+      "dek": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/best-aer-deals-december-2026/",
+      "publishedAt": "Sun, 20 Dec 2026 11:15:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1775737599962-fa2f0db12e4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBCZXN0JTIwQWVyJTIwRGVhbHMlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzc2NTY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Tom Caillarec on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "dek": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "publishedAt": "Sat, 19 Dec 2026 21:46:30 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1703702756941-3504879af434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSZXZpZXclM0ElMjBXaXRoJTIwRHVuZSUyMFBhcnQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzc2NTY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Tamara Harhai on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "TypeScript's new Content Mapper API is a big deal",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+      "publishedAt": "Sun, 20 Dec 2026 07:48:49 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1699885960867-56d5f5262d38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUeXBlU2NyaXB0JTI3cyUyMG5ldyUyMENvbnRlbnQlMjBNYXBwZXIlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzc2NTY0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Timothy Cuenat on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "The Verge’s 2026 holiday gift guide for kids",
+      "dek": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving targ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/41550562/pexels-photo-41550562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Steppe Walker on Pexels"
+    },
+    {
+      "id": "2026-12-20-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "The year AI got better, and the backlash got worse",
+      "dek": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrie",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1783438016473-860c80829bb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjB5ZWFyJTIwQUklMjBnb3QlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzc2NTY0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Of course AI can’t make GTA VI",
+      "dek": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1743095168187-37e26c5b2104?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPZiUyMGNvdXJzZSUyMEFJJTIwY2FuJUUyJTgwJTk5dCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NzY1NjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "dek": "Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings\t\n\nA video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside r",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1685486654059-239efa223b55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJdCUyMHN1cmUlMjBsb29rcyUyMGxpa2UlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzc2NTY0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Samuel Regan-Asante on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Our favorite Installer things of 2026",
+      "dek": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Mira Murati and AI computers and professional stone ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1650782530825-f0a7ae1db0bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPdXIlMjBmYXZvcml0ZSUyMEluc3RhbGxlciUyMHRoaW5ncyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NzY1NjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Sai Swaroop Bedamatta on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "You’ve got snail mail: Analog newsletters are booming",
+      "dek": "EJ Hill, an Albuquerque-based business strategist, wanted to create something that resonated with small business owners, something that spoke to the challenges and loneliness of trying to bring an idea into the world. Hill could have built a social media following, launched a substack, or organized ",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91660050/analog-newsletters-are-booming",
+      "publishedAt": "2026-12-20T11:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1628586449574-c45daee0dd74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxZb3UlRTIlODAlOTl2ZSUyMGdvdCUyMHNuYWlsJTIwbWFpbCUzQSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3NzY1NjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Nick Sorockin on Unsplash"
+    },
+    {
+      "id": "2026-12-20-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "Why eBay’s CEO believes AI will be a boon for secondhand shopping",
+      "dek": "Everyone’s asking whether AI will erode trust in online shopping. eBay CEO Jamie Iannone says it’s doing the opposite. As holiday shopping hits its peak, Iannone, who first joined eBay in 2001, later left, and came back as CEO in 2020, reflects on an eventful year to see where things stand with Game",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91660994/why-ebays-ceo-thinks-ai-will-be-a-boon-for-secondhand-shopping",
+      "publishedAt": "2026-12-20T10:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1729860648269-0959ae8a7b0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaHklMjBlQmF5JUUyJTgwJTk5cyUyMENFTyUyMGJlbGlldmVzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc3NjU2NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by appshunter.io on Unsplash"
     }
   ]
 }
