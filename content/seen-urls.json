@@ -1,93 +1,5 @@
 [
   {
-    "url": "https://www.atlassian.com/blog/how-we-build/navigating-the-next-decade-as-a-product-designer-in-tech",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://contentsquare.com/en/guides/ux-research/tools/",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://figma.com/resource-library/ux-design-research-methods/",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.emarketer.com/content/google-anthropic-microsoft-release-productivity-enhancing-enterprise-tools-video-features",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-next-innovation-revolution-powered-by-ai",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://builtin.com/internet-things/iot-devices",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.cnx-software.com/news/sensor/",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://cacm.acm.org/news/ai-upgrades-the-internet-of-things",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-aiot.html",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://itu.int/en/ITU-T/focusgroups/ai4a/Documents/Deliverables/FGAI4A-05.pdf",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.wired.com/story/how-this-years-super-el-nino-will-worsen-global-hunger/",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/podcast/1039716/tamagotchi-history-digital-pets-anniversary",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.fastcompany.com/91646863/crowdstrike-ceo-companies-are-choosing-between-getting-hacked-and-shutting-down",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1038713/apple-homeview-audio-smart-speaker-spotify-airplay",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-    "date": "2026-11-22"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale",
-    "date": "2026-11-22"
-  },
-  {
     "url": "https://productschool.com/blog/product-fundamentals/product-management-trends",
     "date": "2026-11-23"
   },
@@ -2074,5 +1986,125 @@
   {
     "url": "https://www.fastcompany.com/91654421/how-17-busy-leaders-make-their-messages-easier-to-answer",
     "date": "2026-12-21"
+  },
+  {
+    "url": "https://www.nngroup.com/videos/ux-context-design/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.nngroup.com/articles/top-articles-2026/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.aol.com/articles/anthropic-launches-claude-opus-5-214847000.html",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-22-2026",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://arena.ai/product/api",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://krisp.ai/developers/voice-isolation/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://iotbusinessnews.com/2026/12/18/lorawan-standard-enables-network-switching-for-deployed-iot-fleets/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://iottechnews.com/news/why-vodafone-embedding-cellular-iot-medical-devices/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://iottechnews.com/news/emass-production-design-edge-ai-chip/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://iottechnews.com/news/lg-ai-safety-certification-industrial-robots/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://globenewswire.com/news-release/2026/12/21/3425487/28124/en/2026-ai-applications-in-automotive-cockpits-research-report-agentic-ai-edge-deployment-and-cockpit-driving-integration-unlock-oem-growth-opportunities.html",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.agnavigator.com/Article/2026/12/09/hexafarms-launches-sensors-as-it-doubles-down-on-ai-powered-harvest-forecasting/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421915/28124/en/smart-greenhouse-market-size-shares-and-global-forecast-to-2032-usd-4-13-billion-opportunity-grows-at-11-3-cagr-as-ai-iot-and-automation-transform-precision-agriculture.html",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://jobpilot.suxrobgm.net/jobs/senior-product-designer-at-011h-15dc6d",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://jobpilot.suxrobgm.net/jobs/senior-product-designer-at-mapon-56dc03",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://jobpilot.suxrobgm.net/jobs/senior-product-designer-at-blacklane-85d6d4",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.fastcompany.com/91658859/the-year-ai-forced-us-to-ask-what-writing-is-for",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.wired.com/story/the-best-android-tablets/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+    "date": "2026-12-22"
   }
 ]

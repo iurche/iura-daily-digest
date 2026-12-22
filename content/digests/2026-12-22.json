@@ -1,18 +1,7 @@
 {
   "date": "2026-12-22",
-  "heroStoryId": "2026-12-22-product-design-0",
+  "heroStoryId": "2026-12-22-product-design-1",
   "stories": [
-    {
-      "id": "2026-12-22-product-design-0",
-      "topic": "product-design",
-      "headline": "Figma's agent is now in Slack",
-      "dek": "Mentioning @Figma in a thread lets the agent apply feedback, build a prototype or summarize a discussion into FigJam. It needs the Figma for Slack app and uses AI credits.",
-      "source": "Figma",
-      "sourceUrl": "https://www.figma.com/release-notes/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": true
-    },
     {
       "id": "2026-12-22-product-design-1",
       "topic": "product-design",
@@ -20,31 +9,10 @@
       "dek": "NN/g argues that research and design work must become context that guides AI, and proposes a ux.md file.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/videos/ux-context-design/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxVWCUyMENvbnRleHQlMjBEZXNpZ24lM0ElMjByZXNlYXJjaCUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTc5NDQ4Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-22-product-design-2",
-      "topic": "product-design",
-      "headline": "Figma brings FigJam, Specs and Slides into ChatGPT",
-      "dek": "The Figma plugin in ChatGPT now covers three more surfaces, extending design work into the chat workflow.",
-      "source": "Figma",
-      "sourceUrl": "https://www.figma.com/release-notes/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-22-product-design-3",
-      "topic": "product-design",
-      "headline": "Eight December updates to the Figma agent",
-      "dek": "Additions include model and effort controls, prompt queuing, memory, video attachments and tagging the agent in comments.",
-      "source": "Figma",
-      "sourceUrl": "https://www.figma.com/release-notes/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-22-ux-research-0",
@@ -53,31 +21,10 @@
       "dek": "A roundup of the most popular UX articles Nielsen Norman Group published this year.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/top-articles-2026/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOTiUyRmclMjdzJTIwdG9wJTIwMTAlMjBVWCUyMHV4LXJlc2VhcmNofGVufDB8MHx8fDE3OTc5NDQ4Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-22-ux-research-1",
-      "topic": "ux-research",
-      "headline": "UX research cheat sheet: methods by product stage",
-      "dek": "NN/g's guide organizes research methods across Discover, Explore, Test and Listen stages.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-22-ux-research-2",
-      "topic": "ux-research",
-      "headline": "Figma Specs adds mentions, video embeds and PDF export",
-      "dek": "Specs also gain highlights, code layers and in-document search, making requirements easier to review and share.",
-      "source": "Figma",
-      "sourceUrl": "https://www.figma.com/release-notes/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-22-ai-tools-0",
@@ -86,9 +33,10 @@
       "dek": "The release landed the same day OpenAI revealed new offerings. Anthropic says Opus 5.6 keeps the price of Opus 5.5 while improving on benchmarks.",
       "source": "AOL / Yahoo Finance",
       "sourceUrl": "https://www.aol.com/articles/anthropic-launches-claude-opus-5-214847000.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1781643439137-b578fa8b1179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBbnRocm9waWMlMjBsYXVuY2hlcyUyMENsYXVkZSUyME9wdXMlMjBhaS10b29sc3xlbnwwfDB8fHwxNzk3OTQ0ODc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-22-ai-tools-1",
@@ -97,9 +45,10 @@
       "dek": "The API returns expert-rated design references, with 200 free credits and a $19 monthly tier.",
       "source": "The Tool Nerd",
       "sourceUrl": "https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-22-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/8439091/pexels-photo-8439091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Pavel Danilyuk on Pexels"
     },
     {
       "id": "2026-12-22-ai-tools-2",
@@ -108,9 +57,10 @@
       "dek": "Arena says it charges provider prices with no markup and provides automatic failover.",
       "source": "Arena",
       "sourceUrl": "https://arena.ai/product/api",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1679403766665-67ed6cd2df30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBcmVuYSUyMEFQSSUyMG9mZmVycyUyMG9uZSUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTc5NDQ4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Andrew Neel on Unsplash"
     },
     {
       "id": "2026-12-22-ai-tools-3",
@@ -119,9 +69,10 @@
       "dek": "It isolates the main speaker before speech-to-text, priced at $0.18 per hour of audio.",
       "source": "Krisp",
       "sourceUrl": "https://krisp.ai/developers/voice-isolation/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/32021560/pexels-photo-32021560.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tim Witzdam on Pexels"
     },
     {
       "id": "2026-12-22-ai-research-0",
@@ -130,9 +81,10 @@
       "dek": "The award cites an AI-built, Lean-certified Riemann hypothesis proof, although no human-readable version exists yet.",
       "source": "Interesting Engineering",
       "sourceUrl": "https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTY2llbmNlJTIwbmFtZXMlMjBBSSUyN3MlMjBpbXBhY3QlMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk3OTQ0ODgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-22-ai-research-1",
@@ -141,20 +93,10 @@
       "dek": "Researchers are split over Anthropic's release of more than 250 scientific conjectures, which come with grants of up to $120,000 to test them.",
       "source": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaHklMjBiaW9sb2dpc3RzJTIwc2Vuc2UlMjBhbiUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTc5NDQ4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-22-ai-research-2",
-      "topic": "ai-research",
-      "headline": "The six worst technologies of 2026",
-      "dek": "MIT Technology Review's annual list includes ultrahazardous AI and noisy Amazon delivery drones.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-22-iot-hardware-0",
@@ -163,9 +105,10 @@
       "dek": "Both pre-certified cellular IoT modules ship ready for nRF Cloud, with over-the-air updates for modem and host MCU.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1724600011363-99c4ed64b64a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOb3JkaWMlMjBwdXRzJTIwblJGOTNNMSUyMGFuZCUyMGlvdC1oYXJkd2FyZXxlbnwwfDB8fHwxNzk3OTQ0ODgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mikhail | luxkstn on Unsplash"
     },
     {
       "id": "2026-12-22-iot-hardware-1",
@@ -174,9 +117,10 @@
       "dek": "The LoRa Alliance published a common export format for device session state so fleets can migrate between networks.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/18/lorawan-standard-enables-network-switching-for-deployed-iot-fleets/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1762340915398-000c216e7cd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxMb1JhV0FOJTIwc3RhbmRhcmQlMjBsZXRzJTIwZGVwbG95ZWQlMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5Nzk0NDg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
     },
     {
       "id": "2026-12-22-iot-hardware-2",
@@ -185,9 +129,10 @@
       "dek": "Managed multi-network connectivity aims to stop remote patient monitoring depending on home Wi-Fi.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/why-vodafone-embedding-cellular-iot-medical-devices/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-22-aiot-0",
@@ -196,9 +141,10 @@
       "dek": "The 22nm chip for battery devices targets tape-out in Q1 2027. Benchmarks come from engineering samples and are not independently verified.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/emass-production-design-edge-ai-chip/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/34718925/pexels-photo-34718925.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Yetkin Ağaç on Pexels"
     },
     {
       "id": "2026-12-22-aiot-1",
@@ -207,9 +153,10 @@
       "dek": "UL Solutions certified LG's vision-language-action model under UL 3115. The certificate covers the software, not the robot.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/lg-ai-safety-certification-industrial-robots/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1782034706663-5c8027050f22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxMRyUyMGVhcm5zJTIwQUklMjBzYWZldHklMjBhaW90fGVufDB8MHx8fDE3OTc5NDQ4ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Timofey Radkevich on Unsplash"
     },
     {
       "id": "2026-12-22-aiot-2",
@@ -218,9 +165,10 @@
       "dek": "A new research report says agentic AI and on-device processing are opening growth opportunities for carmakers.",
       "source": "GlobeNewswire",
       "sourceUrl": "https://globenewswire.com/news-release/2026/12/21/3425487/28124/en/2026-ai-applications-in-automotive-cockpits-research-report-agentic-ai-edge-deployment-and-cockpit-driving-integration-unlock-oem-growth-opportunities.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/19101603/pexels-photo-19101603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Joerg Mangelsen on Pexels"
     },
     {
       "id": "2026-12-22-smart-agriculture-0",
@@ -229,9 +177,10 @@
       "dek": "MIT Technology Review examines the methane footprint behind the rapid build-out of data centers.",
       "source": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5230957/pexels-photo-5230957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Anna Shvets on Pexels"
     },
     {
       "id": "2026-12-22-smart-agriculture-1",
@@ -240,9 +189,10 @@
       "dek": "Four wireless AgNode sensors track irrigation, climate and soil without mains power or a separate gateway. Deliveries start in Q1 2027.",
       "source": "AgNavigator",
       "sourceUrl": "https://www.agnavigator.com/Article/2026/12/09/hexafarms-launches-sensors-as-it-doubles-down-on-ai-powered-harvest-forecasting/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/37549144/pexels-photo-37549144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Giant Asparagus on Pexels"
     },
     {
       "id": "2026-12-22-smart-agriculture-2",
@@ -251,9 +201,10 @@
       "dek": "A market report cites AI, IoT and automation as drivers of precision growing through 2032.",
       "source": "GlobeNewswire",
       "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/15/3421915/28124/en/smart-greenhouse-market-size-shares-and-global-forecast-to-2032-usd-4-13-billion-opportunity-grows-at-11-3-cagr-as-ai-iot-and-automation-transform-precision-agriculture.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1658753145551-8f44e5811d21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTbWFydCUyMGdyZWVuaG91c2UlMjBtYXJrZXQlMjBmb3JlY2FzdCUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTc5NDQ4ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Siân Wynn-Jones on Unsplash"
     },
     {
       "id": "2026-12-22-career-signals-0",
@@ -262,9 +213,10 @@
       "dek": "Full-time, 5+ years, fluent Spanish and AI tool experience. Listed since 7 December; check it is still open.",
       "source": "JobPilot",
       "sourceUrl": "https://jobpilot.suxrobgm.net/jobs/senior-product-designer-at-011h-15dc6d",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39853122/pexels-photo-39853122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vitaly Gariev on Pexels"
     },
     {
       "id": "2026-12-22-career-signals-1",
@@ -273,9 +225,10 @@
       "dek": "Listed since 8 December, with applications via LinkedIn. Check it is still open.",
       "source": "JobPilot",
       "sourceUrl": "https://jobpilot.suxrobgm.net/jobs/senior-product-designer-at-mapon-56dc03",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39853122/pexels-photo-39853122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vitaly Gariev on Pexels"
     },
     {
       "id": "2026-12-22-career-signals-2",
@@ -284,53 +237,131 @@
       "dek": "An end-to-end role across web and mobile, with applications via LinkedIn. Check it is still open.",
       "source": "JobPilot",
       "sourceUrl": "https://jobpilot.suxrobgm.net/jobs/senior-product-designer-at-blacklane-85d6d4",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39853122/pexels-photo-39853122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vitaly Gariev on Pexels"
     },
     {
       "id": "2026-12-22-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "The End of Empathy",
-      "dek": "Jacob Baynham traces how empathy, once a civic virtue, came to be attacked by powerful figures as a flaw.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/the-end-of-empathy",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "headline": "AI in science: 5 existential questions, answered",
+      "dek": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1717505694195-e8bf65dc52b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGluJTIwc2NpZW5jZSUzQSUyMDUlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzk0NDg4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-22-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "The hominin in the mirror",
-      "dek": "Peter Sahlins argues that stories about Neanderthals mostly reveal shifting ideas about ourselves.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "headline": "Xbox is down, stopping users from signing in and playing games",
+      "dek": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "publishedAt": "2026-12-22T13:07:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxYYm94JTIwaXMlMjBkb3duJTJDJTIwc3RvcHBpbmclMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzk0NDg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Billy Freeman on Unsplash"
     },
     {
       "id": "2026-12-22-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "OpenAI faces first lawsuit over teen suicide outside the US",
-      "dek": "A case from Lebanon raises questions about how chatbot safety guardrails work across cultures.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "headline": "The year AI forced us to ask what writing is for",
+      "dek": "In 1996, a distinguished physicist set forth his own big bang: Gravity was a “social and linguistic construct.” The “so-called” scientific method needed to be scrapped in favor of a “postmodern and liberatory” science that rejected the idea of a physical reality. When the leftist journal Social Text",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91658859/the-year-ai-forced-us-to-ask-what-writing-is-for",
+      "publishedAt": "2026-12-22T12:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1729240100637-121dff881553?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjB5ZWFyJTIwQUklMjBmb3JjZWQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzk0NDg5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-22-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "How smaller nations can check the AI superpowers",
-      "dek": "A proposal for an independent body to verify AI systems bought from US or Chinese firms.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "isHero": false
+      "headline": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "dek": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/the-best-android-tablets/",
+      "publishedAt": "Tue, 22 Dec 2026 12:30:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1766241632392-1c84994a5e62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw2JTIwQmVzdCUyMEFuZHJvaWQlMjBUYWJsZXRzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc5NDQ4OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Andrey Matveev on Unsplash"
+    },
+    {
+      "id": "2026-12-22-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "dek": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "publishedAt": "Mon, 21 Dec 2026 21:31:05 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1620336655052-b57986f5a26a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBdmVuZ2VycyUzQSUyMERvb21zZGF5JTIwZG9lc24lMjd0JTIwZGVzZXJ2ZSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3OTQ0ODkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Erik Mclean on Unsplash"
+    },
+    {
+      "id": "2026-12-22-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "publishedAt": "Tue, 22 Dec 2026 06:05:14 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1757518219339-041de46c2d71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDbGF1ZGUlMjB3b24lMjd0JTIwZmluaXNoJTIwYW4lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzk0NDg5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-22-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "MIT Technology Review’s most popular stories of 2026",
+      "dek": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and h",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNSVQlMjBUZWNobm9sb2d5JTIwUmV2aWV3JUUyJTgwJTk5cyUyMG1vc3QlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzk0NDg5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
+    },
+    {
+      "id": "2026-12-22-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Why biologists sense an AI reckoning ahead",
+      "dek": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "publishedAt": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1648792940059-3b782a7b8b20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaHklMjBiaW9sb2dpc3RzJTIwc2Vuc2UlMjBhbiUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3OTQ0ODk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Ashraful Islam on Unsplash"
+    },
+    {
+      "id": "2026-12-22-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "The Arc browser is dead. It’s also everywhere",
+      "dek": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1669630127566-adeac5492686?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBBcmMlMjBicm93c2VyJTIwaXMlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5Nzk0NDg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Nebular on Unsplash"
+    },
+    {
+      "id": "2026-12-22-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "The danger in Surprise",
+      "dek": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Secu",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "publishedAt": "2026-12-22T12:30:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1624021097786-e621f5e3d52d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBkYW5nZXIlMjBpbiUyMFN1cnByaXNlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTc5NDQ4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Bernd 📷 Dittrich on Unsplash"
+    },
+    {
+      "id": "2026-12-22-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "The smart home in 2026 was all talk",
+      "dek": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. T",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519558260268-cde7e03a0152?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBzbWFydCUyMGhvbWUlMjBpbiUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk3OTQ0ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by BENCE BOROS on Unsplash"
     }
   ]
 }
