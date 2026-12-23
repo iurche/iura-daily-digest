@@ -9,9 +9,10 @@
       "dek": "A five-question check on source, assumption, impact, control and rationale, so people can verify AI advice before acting on it.",
       "source": "Smashing Magazine",
       "sourceUrl": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxEZXNpZ25pbmclMjBBSSUyMHJlY29tbWVuZGF0aW9ucyUyMHVzZXJzJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODAzMDI1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-23-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "AI-generated front ends can ship accessibility problems that teams have to pay back later.",
       "source": "Smashing Magazine",
       "sourceUrl": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1782711927583-ceb0bcc9ffae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBhY2Nlc3NpYmlsaXR5JTIwZGVidCUyMG9mJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODAzMDI1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-23-product-design-2",
@@ -31,42 +33,10 @@
       "dek": "A look at how AI agents read design system docs and where they fail.",
       "source": "Smashing Magazine",
       "sourceUrl": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1716471330463-f475b00f0506?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjB0byUyMG1ha2UlMjBkZXNpZ24lMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk4MDMwMjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-ux-research-0",
-      "topic": "ux-research",
-      "headline": "AI for UX: six core proficiencies",
-      "dek": "NN/G argues that frequent AI use does not equal skilled use, and names six proficiencies that produce real value.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-ux-research-1",
-      "topic": "ux-research",
-      "headline": "UX research cheat sheet",
-      "dek": "Research methods mapped to the Discover, Explore, Test and Listen stages.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-ux-research-2",
-      "topic": "ux-research",
-      "headline": "Top 10 UX articles of 2026",
-      "dek": "NN/G's year-end list of its standout articles.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/top-articles-2026/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Andy Brown on Unsplash"
     },
     {
       "id": "2026-12-23-ai-tools-0",
@@ -75,9 +45,10 @@
       "dek": "A weekly roundup including Taste Labs' design-reference search API and Lumier's agentic video studio.",
       "source": "The Tool Nerd",
       "sourceUrl": "https://thetoolnerd.com/p/new-ai-tools-this-week-dec-22-2026",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMCUyMG5ldyUyMEFJJTIwdG9vbHMlM0ElMjBhaS10b29sc3xlbnwwfDB8fHwxNzk4MDMwMjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-23-ai-tools-1",
@@ -86,9 +57,10 @@
       "dek": "Dec 22 digest led by agent and developer tooling, including Raycast Agents and CodeRabbit Secure.",
       "source": "StartupCorners",
       "sourceUrl": "https://startupcorners.com/digest/product-digest-2026-12-22",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1675557009285-b55f562641b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQcm9kdWN0JTIwbGF1bmNoZXMlM0ElMjBBSSUyMGFnZW50cyUyQyUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTgwMzAyNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jonathan Kemper on Unsplash"
     },
     {
       "id": "2026-12-23-ai-tools-2",
@@ -97,86 +69,10 @@
       "dek": "The daily digest of new AI, developer and app launches.",
       "source": "StartupCorners",
       "sourceUrl": "https://startupcorners.com/digest/product-digest-2026-12-23",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1746286720965-cccf57e56c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUb2RheSUyN3MlMjBwcm9kdWN0JTIwbGF1bmNoZXMlMkMlMjBEZWMlMjBhaS10b29sc3xlbnwwfDB8fHwxNzk4MDMwMjYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-ai-research-0",
-      "topic": "ai-research",
-      "headline": "AI in science: five existential questions, answered",
-      "dek": "Scientists weigh worries about displaced research roles, junior researchers and AI slop in journals.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-ai-research-1",
-      "topic": "ai-research",
-      "headline": "Why biologists sense an AI reckoning ahead",
-      "dek": "A look at the backlash over Anthropic's scientific conjectures.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-ai-research-2",
-      "topic": "ai-research",
-      "headline": "Ten charts showing what changed in AI in 2026",
-      "dek": "The year's main AI trends in data.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-iot-hardware-0",
-      "topic": "iot-hardware",
-      "headline": "Why Vodafone is embedding cellular IoT into medical devices",
-      "dek": "Managed cellular connectivity means remote monitoring no longer depends on home Wi-Fi.",
-      "source": "IoT Tech News",
-      "sourceUrl": "https://iottechnews.com/news/why-vodafone-embedding-cellular-iot-medical-devices/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-iot-hardware-1",
-      "topic": "iot-hardware",
-      "headline": "EMASS completes production design of edge AI chip",
-      "dek": "The chip targets battery-powered devices.",
-      "source": "IoT Tech News",
-      "sourceUrl": "https://iottechnews.com/news/emass-production-design-edge-ai-chip/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-iot-hardware-2",
-      "topic": "iot-hardware",
-      "headline": "LG earns AI safety certification for industrial robot software",
-      "dek": "The certification covers software used in industrial robots.",
-      "source": "IoT Tech News",
-      "sourceUrl": "https://iottechnews.com/news/lg-ai-safety-certification-industrial-robots/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-aiot-0",
-      "topic": "aiot",
-      "headline": "AWS uses Bedrock agents to diagnose machine faults",
-      "dek": "A reference architecture where agents read excavator sensor telemetry to find faults.",
-      "source": "IoT Tech News",
-      "sourceUrl": "https://iottechnews.com/news/aws-smart-machines-bedrock-agents-to-diagnose-faults/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Aerps.com on Unsplash"
     },
     {
       "id": "2026-12-23-aiot-1",
@@ -185,9 +81,10 @@
       "dek": "Research on BEAVER-EDGE, a framework using LLMs to automate model deployment across edge hardware.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/edge-ai-deployment-limits/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1633311905139-7b6088a69e33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTbWFsbGVyJTIwQUklMjBtb2RlbHMlMjBoaWdobGlnaHQlMjBhaW90fGVufDB8MHx8fDE3OTgwMzAyNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jackson Sophat on Unsplash"
     },
     {
       "id": "2026-12-23-aiot-2",
@@ -196,9 +93,10 @@
       "dek": "An AI-RAN trial runs edge AI on the mobile network.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/nokia-t-mobile-nvidia-ai-ran-trial-edge-ai-la/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/30608594/pexels-photo-30608594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UMA media on Pexels"
     },
     {
       "id": "2026-12-23-smart-agriculture-0",
@@ -207,9 +105,10 @@
       "dek": "A framework spanning energy, agriculture and water, including Green AI and carbon-aware computing.",
       "source": "ScienceDirect",
       "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2949823626002904",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1774636815965-985e74eb51e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSZXZpZXclM0ElMjBBSSUyQyUyMElvVCUyMGFuZCUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTgwMzAyNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-23-smart-agriculture-1",
@@ -218,9 +117,10 @@
       "dek": "A systematic mapping of IoT, AI and remote sensing in farming, with gaps in digital adoption.",
       "source": "ScienceDirect",
       "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2772375526007653",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1658753145551-8f44e5811d21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNYXBwaW5nJTIwSUNUJTIwZm9yJTIwY2xpbWF0ZS1zbWFydCUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTgwMzAyNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Siân Wynn-Jones on Unsplash"
     },
     {
       "id": "2026-12-23-smart-agriculture-2",
@@ -229,86 +129,131 @@
       "dek": "A review of directions for greener farming with AI and IoT.",
       "source": "ScienceDirect",
       "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2949736126000175",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920769842-6887c6df05ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGFuZCUyMElvVCUyMGZvciUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTgwMzAyNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-career-signals-0",
-      "topic": "career-signals",
-      "headline": "Senior Product Designer (VPN), Proton, Barcelona or Geneva",
-      "dek": "Asks for 5+ years of consumer product design; Barcelona pay listed at EUR 49,000–80,000.",
-      "source": "Proton",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/proton/jobs/4999112101",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-career-signals-1",
-      "topic": "career-signals",
-      "headline": "Principal Product Designer, New Relic, Barcelona or Madrid",
-      "dek": "Senior IC role on New Relic's job board.",
-      "source": "New Relic",
-      "sourceUrl": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-23-career-signals-2",
-      "topic": "career-signals",
-      "headline": "Senior Product Designer, Enginy, Barcelona",
-      "dek": "Hands-on role at a Barcelona AI startup.",
-      "source": "Enginy",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/enginy/jobs/5040281101",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-23-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "Programming existed before code. It will survive AI too",
-      "dek": "Samuel Arbesman argues programming will outlast today's coding practices.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "headline": "This astrophysicist’s techniques could reveal the very first stars",
+      "dek": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoc",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "publishedAt": "Wed, 23 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1548124771-9f2040b66df8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGlzJTIwYXN0cm9waHlzaWNpc3QlRTIlODAlOTlzJTIwdGVjaG5pcXVlcyUyMGNvdWxkJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgwMzAyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Patrick Hendry on Unsplash"
     },
     {
       "id": "2026-12-23-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Intellectual debt after generative AI",
-      "dek": "James O'Sullivan asks who pays when AI explanations replace building real understanding.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "headline": "Meta is glasslighting me on smart glasses privacy",
+      "dek": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/4389971/pexels-photo-4389971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Darlene Alderson on Pexels"
     },
     {
       "id": "2026-12-23-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "AI is a good scientific tool – no more, but also no less",
-      "dek": "Predicting protein shapes is not the same as understanding why they fold.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "headline": "Columns had a very bad year. Thank Trump",
+      "dek": "2026 is apparently the year of the column.\nThe ancient architectural feature has suddenly become the domineering aesthetic element of some of the most significant and controversial buildings of the year. And probably several years to come.\nThis is all the plan of the most powerful person in the coun",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91661284/columns-had-a-very-bad-year-thank-trump",
+      "publishedAt": "2026-12-23T11:30:00",
+      "imageUrl": "https://images.unsplash.com/photo-1761416376094-94aa4f0e2933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDb2x1bW5zJTIwaGFkJTIwYSUyMHZlcnklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODAzMDI2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Khristian Ortiz on Unsplash"
     },
     {
       "id": "2026-12-23-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "The AI clone economy",
-      "dek": "Startups are building AI clones of people's views, such as doctors, for market research.",
+      "headline": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+      "dek": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "imageUrl": "https://images.pexels.com/photos/9565865/pexels-photo-9565865.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by MART  PRODUCTION on Pexels"
+    },
+    {
+      "id": "2026-12-23-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "dek": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:55 +0000",
+      "imageUrl": "https://images.pexels.com/photos/5821295/pexels-photo-5821295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Andrew Neel on Pexels"
+    },
+    {
+      "id": "2026-12-23-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Tell HN: Claude Is Stopping My Everything",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
+      "publishedAt": "Wed, 23 Dec 2026 08:07:08 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1738781994212-f461b5732576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUZWxsJTIwSE4lM0ElMjBDbGF1ZGUlMjBJcyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MDMwMjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-23-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our ",
       "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "isHero": false
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1768889098025-42a200b21e4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMFRoZSUyMHllYXIlRTIlODAlOTlzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgwMzAyNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Leo_Visions on Unsplash"
+    },
+    {
+      "id": "2026-12-23-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "No human in the loop",
+      "dek": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1747745139883-b641673288bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxObyUyMGh1bWFuJTIwaW4lMjB0aGUlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODAzMDI2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Dimitris Asproloupos on Unsplash"
+    },
+    {
+      "id": "2026-12-23-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "This $99 phone has a vibe-codable OS",
+      "dek": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "publishedAt": "2026-12-23T10:39:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1672413514634-4781b15fd89e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGlzJTIwJTI0OTklMjBwaG9uZSUyMGhhcyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MDMwMjY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by kuaileqie RE on Unsplash"
+    },
+    {
+      "id": "2026-12-23-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "dek": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1698423847324-e85fae1f312f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHcmFtbWFybHklMjBzZXR0bGVzJTIwbGF3c3VpdCUyMGZyb20lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODAzMDI2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Jason Leung on Unsplash"
+    },
+    {
+      "id": "2026-12-23-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "Mathematicians challenge OpenAI to show its receipts",
+      "dek": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1781444504181-e2cd9e19f37e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNYXRoZW1hdGljaWFucyUyMGNoYWxsZW5nZSUyME9wZW5BSSUyMHRvJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgwMzAyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     }
   ]
 }
