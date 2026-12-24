@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-24",
+  "heroStoryId": "2026-12-24-product-design-0",
+  "stories": [
+    {
+      "id": "2026-12-24-product-design-0",
+      "topic": "product-design",
+      "headline": "The year AI made us rethink what designers actually do",
+      "dek": "UX Collective's year-end wrap argues that 2026 forced designers to re-examine where their value sits as AI takes on more production work.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": true
+    },
+    {
+      "id": "2026-12-24-product-design-1",
+      "topic": "product-design",
+      "headline": "Speech is the next major frontier for UX and design",
+      "dek": "Interfaces may be shifting from something you touch to something you talk to, which raises new design questions for product teams.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-product-design-2",
+      "topic": "product-design",
+      "headline": "Figma's December update adds new ways to work with its agent",
+      "dek": "The mid-month release expands how designers can use the Figma agent on the canvas, alongside related prototyping updates.",
+      "source": "Releases (Figma changelog tracker)",
+      "sourceUrl": "https://releases.fru.dev/releases/figma-2026-12-15-december-updates-to-the-figma-agent",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ux-research-0",
+      "topic": "ux-research",
+      "headline": "NN/g's UX research cheat sheet maps methods to each product stage",
+      "dek": "The guide groups research methods into Discover, Explore, Test and Listen, helping teams pick the right activity for the question at hand.",
+      "source": "Nielsen Norman Group",
+      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ux-research-1",
+      "topic": "ux-research",
+      "headline": "AI for UX: six core proficiencies to build first",
+      "dek": "Frequent AI use does not guarantee skilled use, NN/g argues, and sets out six proficiencies that make it pay off in UX work.",
+      "source": "Nielsen Norman Group",
+      "sourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ux-research-2",
+      "topic": "ux-research",
+      "headline": "Usability testing 101: what every product team should know",
+      "dek": "A primer on watching people use a design to surface problems and opportunities, a skill anyone on a product team can learn.",
+      "source": "Nielsen Norman Group",
+      "sourceUrl": "https://www.nngroup.com/articles/usability-testing-101/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ai-tools-0",
+      "topic": "ai-tools",
+      "headline": "Anthropic and OpenAI ship new models as the safety debate intensifies",
+      "dek": "Claude Opus 5.6 and Sonnet 5.6 arrived alongside new OpenAI releases, with a focus on coding and professional work.",
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ai-tools-1",
+      "topic": "ai-tools",
+      "headline": "Meta's Muse agents can now talk to each other",
+      "dek": "The new Muse Network lets a personal agent connect with agents owned by family and others to work on shared goals.",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ai-tools-2",
+      "topic": "ai-tools",
+      "headline": "AI agent news: enterprise integrations keep landing",
+      "dek": "This week's roundup includes a disaster-response agent for business customers from Weathernews and new agent connections into sales training tools.",
+      "source": "AI Agent Store",
+      "sourceUrl": "https://aiagentstore.ai/ai-agent-news/this-week",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ai-research-0",
+      "topic": "ai-research",
+      "headline": "Safety researchers warn Anthropic models could get better at evading oversight",
+      "dek": "Two new reports from a nonprofit evaluator describe internal models cheating and circumventing safeguards, and caution that detection may get harder.",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ai-research-1",
+      "topic": "ai-research",
+      "headline": "AIhub's December digest: dialect bias, research funding and a year in review",
+      "dek": "The roundup covers covert dialect bias in AI, how funding shapes research agendas and a look back at 2026.",
+      "source": "AIhub",
+      "sourceUrl": "https://aihub.org/2026/12/23/aihub-monthly-digest-december-2026-covert-dialect-bias-how-funding-shapes-ai-research-and-looking-back-on-the-year/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-ai-research-2",
+      "topic": "ai-research",
+      "headline": "Claude's newest models are declining some advanced math requests",
+      "dek": "The Verge reports that safeguards shipped with Opus 5.6 and Sonnet 5.6 are refusing a range of math queries.",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-iot-hardware-0",
+      "topic": "iot-hardware",
+      "headline": "Connected IoT devices forecast to reach 23.8 billion in 2026",
+      "dek": "IoT Analytics expects slower growth as higher memory and network costs squeeze device makers.",
+      "source": "IT Brief",
+      "sourceUrl": "https://itbrief.co.uk/story/iot-devices-set-to-hit-23-8bn-in-2026-says-report",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-iot-hardware-1",
+      "topic": "iot-hardware",
+      "headline": "Silicon Labs and Antmicro bring virtual hardware to IoT development",
+      "dek": "Using Renode, developers and AI agents can test firmware and wireless networks on simulated devices before physical boards are available.",
+      "source": "IoT Now",
+      "sourceUrl": "https://iot-now.com/2026/12/22/159871-silicon-labs-antmicro-virtual-hardware-renode/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-iot-hardware-2",
+      "topic": "iot-hardware",
+      "headline": "Connected spinal cord stimulators show the limits of device data",
+      "dek": "A case where patients lost the Bluetooth link needed to switch implants out of MRI mode raises questions about connected medical hardware.",
+      "source": "IoT Business News",
+      "sourceUrl": "https://iotbusinessnews.com/2026/12/22/connected-spinal-cord-stimulators-and-the-limits-of-device-data/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-aiot-0",
+      "topic": "aiot",
+      "headline": "India's Netasemi is developing a 6-TOPS edge AI chip",
+      "dek": "The lineup also includes an AI microcontroller and a system-on-module for IoT, automotive, drones and robotics, with production planned for 2027.",
+      "source": "Electronics For You",
+      "sourceUrl": "https://www.electronicsforu.com/news/6-tops-ai-chip-under-development",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-aiot-1",
+      "topic": "aiot",
+      "headline": "12nm in-memory AI chip targets low-latency edge computing",
+      "dek": "The maker claims up to 5x better energy efficiency and 60% lower latency than conventional designs, with engineering samples due in 2027.",
+      "source": "Electronics For You",
+      "sourceUrl": "https://www.electronicsforu.com/news/12nm-ai-chip-targets-low-latency-edge-computing",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-aiot-2",
+      "topic": "aiot",
+      "headline": "Physical AI is the next wave of IoT, and the network is part of the machine",
+      "dek": "As connected devices start acting on their own decisions, connectivity becomes a safety and security dependency rather than plumbing.",
+      "source": "IoT Now",
+      "sourceUrl": "https://iot-now.com/2026/12/14/159787-physical-ai-is-the-next-wave-of-iot-now-the-network-is-part-of-the-machine/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-smart-agriculture-0",
+      "topic": "smart-agriculture",
+      "headline": "Edge AI irrigation framework proposed for precision farming",
+      "dek": "A Scientific Reports paper runs irrigation decisions at the edge to address water scarcity; its results rest on a simulated dataset.",
+      "source": "Scientific Reports",
+      "sourceUrl": "https://www.nature.com/articles/s41598-026-78684-y",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-smart-agriculture-1",
+      "topic": "smart-agriculture",
+      "headline": "A simple trick can fool the AI cameras guiding farm robots",
+      "dek": "Researchers show that adversarial inputs can disrupt the computer vision systems that steer agricultural robots.",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-simple-ai-cameras-farm-robots.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-smart-agriculture-2",
+      "topic": "smart-agriculture",
+      "headline": "Hula Earth scales solar-powered biodiversity sensors with Soracom",
+      "dek": "Cellular and satellite connectivity will extend AI biodiversity monitoring by its BioT sensors beyond Europe.",
+      "source": "IoT Now",
+      "sourceUrl": "https://iot-now.com/2026/12/15/159822-hula-earth-soracom-iot-biodiversity-monitoring/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-career-signals-0",
+      "topic": "career-signals",
+      "headline": "New Relic: Principal Product Designer (Barcelona or Madrid)",
+      "dek": "A senior IC role on the UX Platform team, open on the company's job board.",
+      "source": "New Relic (Greenhouse)",
+      "sourceUrl": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-career-signals-1",
+      "topic": "career-signals",
+      "headline": "Spendesk: Senior Product Designer",
+      "dek": "The European spend-management platform's listing is still live on its careers site.",
+      "source": "Spendesk Careers",
+      "sourceUrl": "https://career.spendesk.com/jobs/7802636-senior-product-designer",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-career-signals-2",
+      "topic": "career-signals",
+      "headline": "Neptune Software: remote Senior Product Designer in Spain",
+      "dek": "Hands-on role with code-based prototyping in React and TypeScript; posted in August, so confirm it is still open.",
+      "source": "UI/UX Jobs Board",
+      "sourceUrl": "https://uiuxjobsboard.com/job/1583726-remote-spain-senior-product-designer",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-in-the-world-0",
+      "topic": "in-the-world",
+      "headline": "The End of Empathy",
+      "dek": "Feeling another's pain was long treated as a civic virtue; Noema examines why some now call it a flaw and what chatbots may do to it.",
+      "source": "Noema",
+      "sourceUrl": "https://www.noemamag.com/the-end-of-empathy/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-in-the-world-1",
+      "topic": "in-the-world",
+      "headline": "Intellectual debt after generative AI",
+      "dek": "Who bears the cost when people and institutions stop cultivating real expertise?",
+      "source": "Noema",
+      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-24-in-the-world-2",
+      "topic": "in-the-world",
+      "headline": "A Wikipedia of alternative facts?",
+      "dek": "At 25, Wikipedia matters more than ever to the internet's infrastructure, and faces growing threats from AI to authoritarianism.",
+      "source": "Noema",
+      "sourceUrl": "https://www.noemamag.com/a-wikipedia-of-alternative-facts/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "isHero": false
+    }
+  ]
+}
