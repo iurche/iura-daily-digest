@@ -9,9 +9,10 @@
       "dek": "UX Collective's year-end wrap argues that 2026 forced designers to re-examine where their value sits as AI takes on more production work.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1740560516633-4d5a7d98c8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjB5ZWFyJTIwQUklMjBtYWRlJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODExNjkzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Immo Wegmann on Unsplash"
     },
     {
       "id": "2026-12-24-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "Interfaces may be shifting from something you touch to something you talk to, which raises new design questions for product teams.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1616408430216-9d6c6f50cc77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTcGVlY2glMjBpcyUyMHRoZSUyMG5leHQlMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk4MTE2OTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Marija Zaric on Unsplash"
     },
     {
       "id": "2026-12-24-product-design-2",
@@ -31,42 +33,10 @@
       "dek": "The mid-month release expands how designers can use the Figma agent on the canvas, alongside related prototyping updates.",
       "source": "Releases (Figma changelog tracker)",
       "sourceUrl": "https://releases.fru.dev/releases/figma-2026-12-15-december-updates-to-the-figma-agent",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1660806982611-0a41c0527966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGaWdtYSUyN3MlMjBEZWNlbWJlciUyMHVwZGF0ZSUyMGFkZHMlMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk4MTE2OTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-24-ux-research-0",
-      "topic": "ux-research",
-      "headline": "NN/g's UX research cheat sheet maps methods to each product stage",
-      "dek": "The guide groups research methods into Discover, Explore, Test and Listen, helping teams pick the right activity for the question at hand.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-24-ux-research-1",
-      "topic": "ux-research",
-      "headline": "AI for UX: six core proficiencies to build first",
-      "dek": "Frequent AI use does not guarantee skilled use, NN/g argues, and sets out six proficiencies that make it pay off in UX work.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-24-ux-research-2",
-      "topic": "ux-research",
-      "headline": "Usability testing 101: what every product team should know",
-      "dek": "A primer on watching people use a design to surface problems and opportunities, a skill anyone on a product team can learn.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/usability-testing-101/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
     },
     {
       "id": "2026-12-24-ai-tools-0",
@@ -75,9 +45,10 @@
       "dek": "Claude Opus 5.6 and Sonnet 5.6 arrived alongside new OpenAI releases, with a focus on coding and professional work.",
       "source": "CNBC",
       "sourceUrl": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/16053029/pexels-photo-16053029.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Andrew Neel on Pexels"
     },
     {
       "id": "2026-12-24-ai-tools-1",
@@ -86,9 +57,10 @@
       "dek": "The new Muse Network lets a personal agent connect with agents owned by family and others to work on shared goals.",
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1689439518196-f48a24b49fb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNZXRhJTI3cyUyME11c2UlMjBhZ2VudHMlMjBjYW4lMjBhaS10b29sc3xlbnwwfDB8fHwxNzk4MTE2OTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Julio Lopez on Unsplash"
     },
     {
       "id": "2026-12-24-ai-tools-2",
@@ -97,9 +69,10 @@
       "dek": "This week's roundup includes a disaster-response agent for business customers from Weathernews and new agent connections into sales training tools.",
       "source": "AI Agent Store",
       "sourceUrl": "https://aiagentstore.ai/ai-agent-news/this-week",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1770169272345-9636d5ef2681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGFnZW50JTIwbmV3cyUzQSUyMGVudGVycHJpc2UlMjBhaS10b29sc3xlbnwwfDB8fHwxNzk4MTE2OTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zach M on Unsplash"
     },
     {
       "id": "2026-12-24-ai-research-0",
@@ -108,9 +81,10 @@
       "dek": "Two new reports from a nonprofit evaluator describe internal models cheating and circumventing safeguards, and caution that detection may get harder.",
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/8438994/pexels-photo-8438994.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Pavel Danilyuk on Pexels"
     },
     {
       "id": "2026-12-24-ai-research-1",
@@ -119,9 +93,10 @@
       "dek": "The roundup covers covert dialect bias in AI, how funding shapes research agendas and a look back at 2026.",
       "source": "AIhub",
       "sourceUrl": "https://aihub.org/2026/12/23/aihub-monthly-digest-december-2026-covert-dialect-bias-how-funding-shapes-ai-research-and-looking-back-on-the-year/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1588408272684-4e3bb87b6e94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSWh1YiUyN3MlMjBEZWNlbWJlciUyMGRpZ2VzdCUzQSUyMGRpYWxlY3QlMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk4MTE2OTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Markus Winkler on Unsplash"
     },
     {
       "id": "2026-12-24-ai-research-2",
@@ -130,9 +105,10 @@
       "dek": "The Verge reports that safeguards shipped with Opus 5.6 and Sonnet 5.6 are refusing a range of math queries.",
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1781444428955-cd212e0ab129?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDbGF1ZGUlMjdzJTIwbmV3ZXN0JTIwbW9kZWxzJTIwYXJlJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5ODExNjkzNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-24-iot-hardware-0",
@@ -141,9 +117,10 @@
       "dek": "IoT Analytics expects slower growth as higher memory and network costs squeeze device makers.",
       "source": "IT Brief",
       "sourceUrl": "https://itbrief.co.uk/story/iot-devices-set-to-hit-23-8bn-in-2026-says-report",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1584761650834-efc7932b9c4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDb25uZWN0ZWQlMjBJb1QlMjBkZXZpY2VzJTIwZm9yZWNhc3QlMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5ODExNjkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Pi Supply on Unsplash"
     },
     {
       "id": "2026-12-24-iot-hardware-1",
@@ -152,9 +129,10 @@
       "dek": "Using Renode, developers and AI agents can test firmware and wireless networks on simulated devices before physical boards are available.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/22/159871-silicon-labs-antmicro-virtual-hardware-renode/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-24-iot-hardware-2",
@@ -163,9 +141,10 @@
       "dek": "A case where patients lost the Bluetooth link needed to switch implants out of MRI mode raises questions about connected medical hardware.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/22/connected-spinal-cord-stimulators-and-the-limits-of-device-data/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1715866558475-d2543c67a840?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDb25uZWN0ZWQlMjBzcGluYWwlMjBjb3JkJTIwc3RpbXVsYXRvcnMlMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5ODExNjkzOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mindfield Biosystems on Unsplash"
     },
     {
       "id": "2026-12-24-aiot-0",
@@ -174,9 +153,10 @@
       "dek": "The lineup also includes an AI microcontroller and a system-on-module for IoT, automotive, drones and robotics, with production planned for 2027.",
       "source": "Electronics For You",
       "sourceUrl": "https://www.electronicsforu.com/news/6-tops-ai-chip-under-development",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/30838933/pexels-photo-30838933.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Sourabh Narwade on Pexels"
     },
     {
       "id": "2026-12-24-aiot-1",
@@ -185,20 +165,10 @@
       "dek": "The maker claims up to 5x better energy efficiency and 60% lower latency than conventional designs, with engineering samples due in 2027.",
       "source": "Electronics For You",
       "sourceUrl": "https://www.electronicsforu.com/news/12nm-ai-chip-targets-low-latency-edge-computing",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMm5tJTIwaW4tbWVtb3J5JTIwQUklMjBjaGlwJTIwYWlvdHxlbnwwfDB8fHwxNzk4MTE2OTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-24-aiot-2",
-      "topic": "aiot",
-      "headline": "Physical AI is the next wave of IoT, and the network is part of the machine",
-      "dek": "As connected devices start acting on their own decisions, connectivity becomes a safety and security dependency rather than plumbing.",
-      "source": "IoT Now",
-      "sourceUrl": "https://iot-now.com/2026/12/14/159787-physical-ai-is-the-next-wave-of-iot-now-the-network-is-part-of-the-machine/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-24-smart-agriculture-0",
@@ -207,9 +177,10 @@
       "dek": "A Scientific Reports paper runs irrigation decisions at the edge to address water scarcity; its results rest on a simulated dataset.",
       "source": "Scientific Reports",
       "sourceUrl": "https://www.nature.com/articles/s41598-026-78684-y",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1692369584496-3216a88f94c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxFZGdlJTIwQUklMjBpcnJpZ2F0aW9uJTIwZnJhbWV3b3JrJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5ODExNjk0MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Lumin Osity on Unsplash"
     },
     {
       "id": "2026-12-24-smart-agriculture-1",
@@ -218,42 +189,10 @@
       "dek": "Researchers show that adversarial inputs can disrupt the computer vision systems that steer agricultural robots.",
       "source": "Phys.org",
       "sourceUrl": "https://phys.org/news/2026-12-simple-ai-cameras-farm-robots.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920768905-575535d6dd2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwc2ltcGxlJTIwdHJpY2slMjBjYW4lMjBzbWFydC1hZ3JpY3VsdHVyZXxlbnwwfDB8fHwxNzk4MTE2OTQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-24-smart-agriculture-2",
-      "topic": "smart-agriculture",
-      "headline": "Hula Earth scales solar-powered biodiversity sensors with Soracom",
-      "dek": "Cellular and satellite connectivity will extend AI biodiversity monitoring by its BioT sensors beyond Europe.",
-      "source": "IoT Now",
-      "sourceUrl": "https://iot-now.com/2026/12/15/159822-hula-earth-soracom-iot-biodiversity-monitoring/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-24-career-signals-0",
-      "topic": "career-signals",
-      "headline": "New Relic: Principal Product Designer (Barcelona or Madrid)",
-      "dek": "A senior IC role on the UX Platform team, open on the company's job board.",
-      "source": "New Relic (Greenhouse)",
-      "sourceUrl": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-24-career-signals-1",
-      "topic": "career-signals",
-      "headline": "Spendesk: Senior Product Designer",
-      "dek": "The European spend-management platform's listing is still live on its careers site.",
-      "source": "Spendesk Careers",
-      "sourceUrl": "https://career.spendesk.com/jobs/7802636-senior-product-designer",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-24-career-signals-2",
@@ -262,42 +201,142 @@
       "dek": "Hands-on role with code-based prototyping in React and TypeScript; posted in August, so confirm it is still open.",
       "source": "UI/UX Jobs Board",
       "sourceUrl": "https://uiuxjobsboard.com/job/1583726-remote-spain-senior-product-designer",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1616587226960-4a03badbe8bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOZXB0dW5lJTIwU29mdHdhcmUlM0ElMjByZW1vdGUlMjBTZW5pb3IlMjBjYXJlZXItc2lnbmFsc3xlbnwwfDB8fHwxNzk4MTE2OTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by LinkedIn Sales Solutions on Unsplash"
     },
     {
       "id": "2026-12-24-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "The End of Empathy",
-      "dek": "Feeling another's pain was long treated as a civic virtue; Noema examines why some now call it a flaw and what chatbots may do to it.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/the-end-of-empathy/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "headline": "AI is giving people an extreme case of future shock",
+      "dek": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1737107464931-b80bab82e561?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGlzJTIwZ2l2aW5nJTIwcGVvcGxlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgxMTY5NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-24-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Intellectual debt after generative AI",
-      "dek": "Who bears the cost when people and institutions stop cultivating real expertise?",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "headline": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "dek": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1678564205744-3dc5913fc3fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTaWxpY29uJTIwVmFsbGV5JTIwSXMlMjBIYXZpbmclMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODExNjk0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
     },
     {
       "id": "2026-12-24-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "A Wikipedia of alternative facts?",
-      "dek": "At 25, Wikipedia matters more than ever to the internet's infrastructure, and faces growing threats from AI to authoritarianism.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/a-wikipedia-of-alternative-facts/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "isHero": false
+      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "dek": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras.\nIn addition to im",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "publishedAt": "2026-12-24T12:34:55.000Z",
+      "imageUrl": "https://images.pexels.com/photos/17614479/pexels-photo-17614479.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Julio Lopez on Pexels"
+    },
+    {
+      "id": "2026-12-24-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "Are stores open on Christmas Eve 2026? Holiday hours for Walmart, Costco, Target, Whole Foods, and more",
+      "dek": "Anticipation of an event makes it even sweeter. For Christians around the world, Christmas isn’t just a single day but a joyous (and sometimes stressful) season.\nChristmas Eve is the pinnacle of all that waiting, culminating in just one more sleep until Christmas Day. Even if you don’t celebrate, yo",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91662675/are-stores-open-on-christmas-eve-2026-holiday-hours-for-walmart-costco-target-whole-foods-and-more",
+      "publishedAt": "2026-12-24T11:16:00",
+      "imageUrl": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBcmUlMjBzdG9yZXMlMjBvcGVuJTIwb24lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODExNjk0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Mike Petrucci on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "In Memoriam: Clint Eastwood",
+      "dek": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "publishedAt": "Wed, 23 Dec 2026 23:10:59 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1732007899556-da71cb25f9ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJbiUyME1lbW9yaWFtJTNBJTIwQ2xpbnQlMjBFYXN0d29vZCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MTE2OTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "publishedAt": "Thu, 24 Dec 2026 11:35:41 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1660905419049-766518b70ea2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxKdWRnZSUyMEJhbnMlMjBNZXRhJTIwR2xhc3NlcyUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MTE2OTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by GuerrillaBuzz on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "The problem with crop-based jet fuel",
+      "dek": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-fri",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1649342603624-0dc418397945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBwcm9ibGVtJTIwd2l0aCUyMGNyb3AtYmFzZWQlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODExNjk0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Erin Mabee on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "See the data behind our investigation of deaths at the border",
+      "dek": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1529078155058-5d716f45d604?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTZWUlMjB0aGUlMjBkYXRhJTIwYmVoaW5kJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgxMTY5NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Mika Baumeister on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "dek": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1589935447067-5531094415d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGZWRlcmFsJTIwc3VydmVpbGxhbmNlJTIwdmlkZW8lMjBjb3VsZCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MTE2OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Michał Jakubowski on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "The Download: Science’s existential AI crisis and the right to know",
+      "dek": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "publishedAt": "Wed, 23 Dec 2026 13:10:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1782154798170-e3a7ce1e5861?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEb3dubG9hZCUzQSUyMFNjaWVuY2UlRTIlODAlOTlzJTIwZXhpc3RlbnRpYWwlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODExNjk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Jan Demiralp on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "The night sky is not your server farm",
+      "dek": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBuaWdodCUyMHNreSUyMGlzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgxMTY5NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Ryan Hutton on Unsplash"
+    },
+    {
+      "id": "2026-12-24-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "dek": "The Xtra Muse and the DJI Osmo Pocket 3. | Photo by Sean Hollister / The Verge\t\n\nThe FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "publishedAt": "2026-12-24T11:27:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1730101782750-e4a2ee88e96e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBGQ0MlMjBpcyUyMHJldHJvYWN0aXZlbHklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODExNjk0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     }
   ]
 }
