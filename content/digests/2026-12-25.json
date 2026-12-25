@@ -9,9 +9,10 @@
       "dek": "Cora builds designs across Canva's platform and is rolling out to free and paid users. The launch follows a 22% layoff and a lowered growth forecast.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/17771086/pexels-photo-17771086.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Jonathan Borba on Pexels"
     },
     {
       "id": "2026-12-25-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "Figma's blog sets out ten rules from Jeetu Patel on shipping AI products at scale.",
       "source": "Figma Blog",
       "sourceUrl": "https://www.figma.com/blog/jeetu-patels-10-rules/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/15543041/pexels-photo-15543041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Walls.io on Pexels"
     },
     {
       "id": "2026-12-25-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "A look at how a Figma product manager uses AI in day-to-day work.",
       "source": "Figma Blog",
       "sourceUrl": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/38555190/pexels-photo-38555190.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Sogi . on Pexels"
     },
     {
       "id": "2026-12-25-product-design-3",
@@ -42,31 +45,10 @@
       "dek": "Figma explains the work behind bringing code into its design platform.",
       "source": "Figma Blog",
       "sourceUrl": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1660806982611-0a41c0527966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjBGaWdtYSUyMGJyb3VnaHQlMjBjb2RlJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODIwMjg0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-25-ux-research-0",
-      "topic": "ux-research",
-      "headline": "UX Research Cheat Sheet: matching methods to project stages",
-      "dek": "NN/G maps research methods to Discover, Explore, Test and Listen, and warns that fast AI prototyping tempts teams to skip early research.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-25-ux-research-1",
-      "topic": "ux-research",
-      "headline": "AI for UX: six core proficiencies to build",
-      "dek": "Frequent AI use does not guarantee skilled use. NN/G outlines six proficiencies for getting real value from AI in UX work.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
     },
     {
       "id": "2026-12-25-ux-research-2",
@@ -75,9 +57,10 @@
       "dek": "NN/G compares designs generated from raw research data with designs generated from synthesized data.",
       "source": "Nielsen Norman Group",
       "sourceUrl": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1770233621425-5d9ee7a0a700?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDYW4lMjBBSSUyMGdlbmVyYXRlJTIwZ29vZCUyMHV4LXJlc2VhcmNofGVufDB8MHx8fDE3OTgyMDI4NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zach M on Unsplash"
     },
     {
       "id": "2026-12-25-ai-tools-0",
@@ -86,9 +69,10 @@
       "dek": "Developers can start sessions, get notifications, and review and merge pull requests from their phones.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDb2duaXRpb24lMjBicmluZ3MlMjBpdHMlMjBEZXZpbiUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTgyMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-25-ai-tools-1",
@@ -97,9 +81,10 @@
       "dek": "Gemini can pull details from texts and catch users up on chats. The beta is limited to US English and certain Android 17+ flagships.",
       "source": "9to5Google",
       "sourceUrl": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1675352161828-c07170f1b114?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjByb2xscyUyMG91dCUyMGRlZXBlciUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTgyMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Shutter Speed on Unsplash"
     },
     {
       "id": "2026-12-25-ai-tools-2",
@@ -108,9 +93,10 @@
       "dek": "The guide notes the model runs more tests than its predecessor and can waste time on small tasks; rules and time targets help rein that in.",
       "source": "The Decoder",
       "sourceUrl": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1781643439137-b578fa8b1179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBbnRocm9waWMlMjBwdWJsaXNoZXMlMjBhJTIwcHJvbXB0aW5nJTIwYWktdG9vbHN8ZW58MHwwfHx8MTc5ODIwMjg0OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
     },
     {
       "id": "2026-12-25-ai-tools-3",
@@ -119,9 +105,10 @@
       "dek": "Agentic Detection and Response is designed to detect and stop cyberattacks run by AI agents.",
       "source": "SiliconANGLE",
       "sourceUrl": "https://siliconangle.com/2026/12/22/abstract-security-launches-agentic-detection-and-response-to-stop-cyberattacks-run-by-ai-agents/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1690585703267-de31ea667ef0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBYnN0cmFjdCUyMFNlY3VyaXR5JTIwbGF1bmNoZXMlMjBkZXRlY3Rpb24lMjBhaS10b29sc3xlbnwwfDB8fHwxNzk4MjAyODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Walkator on Unsplash"
     },
     {
       "id": "2026-12-25-ai-research-0",
@@ -130,9 +117,10 @@
       "dek": "A controller for water electrolyzers learns how ramp-ups and restarts degrade materials and balances that against electricity cost.",
       "source": "MIT News",
       "sourceUrl": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNSVQlMjB1c2VzJTIwQUklMjB0byUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTgyMDI4NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2026-12-25-ai-research-1",
@@ -141,9 +129,10 @@
       "dek": "In a 1,730-person study, the chatbot was most persuasive when participants believed they were talking to a human expert.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1770171323762-7b9a517a7094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGaXZlJTIwbWludXRlcyUyMHdpdGglMjBhJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5ODIwMjg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zach M on Unsplash"
     },
     {
       "id": "2026-12-25-ai-research-2",
@@ -152,20 +141,10 @@
       "dek": "A University of Copenhagen model beat the Early Warning Score in testing, though researchers say it is not ready for clinical use.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1771931322109-180bb1b35bf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGVzdGltYXRlcyUyMG1vcnRhbGl0eSUyMHJpc2slMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk4MjAyODUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-25-ai-research-3",
-      "topic": "ai-research",
-      "headline": "AI in science: five existential questions, answered",
-      "dek": "As AI logs a string of findings, scientists are asking what their role in discovery will be.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Sasun Bughdaryan on Unsplash"
     },
     {
       "id": "2026-12-25-iot-hardware-0",
@@ -174,9 +153,10 @@
       "dek": "The Talaria 7 platform combines Wi-Fi 7, Bluetooth and GNSS. Sampling is expected in Q2 2027.",
       "source": "PR Newswire",
       "sourceUrl": "https://www.prnewswire.com/news-releases/innophase-iot-unveils-the-worlds-smallest-tri-band-wi-fi-7-connected-mcu-with-bluetooth-and-gnss-302967049.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-25-iot-hardware-1",
@@ -185,9 +165,10 @@
       "dek": "The T-CAN485 C5 pairs dual-band Wi-Fi 6, BLE and 802.15.4 with industrial interfaces.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-25-iot-hardware-2",
@@ -196,9 +177,10 @@
       "dek": "An argument that connected-vehicle telemetry creates value only when it is presented in a form drivers can act on.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/24/fleet-data-only-pays-off-when-drivers-can-read-it/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1667984390538-3dea7a3fe33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGbGVldCUyMGRhdGElMjBvbmx5JTIwcGF5cyUyMGlvdC1oYXJkd2FyZXxlbnwwfDB8fHwxNzk4MjAyODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Growtika on Unsplash"
     },
     {
       "id": "2026-12-25-aiot-0",
@@ -207,9 +189,10 @@
       "dek": "ClearWorkZone is a connected safety system; crew feedback moved its haptic alerts to vests and belt clips.",
       "source": "IoT Tech News",
       "sourceUrl": "https://iottechnews.com/news/thruway-authority-google-deploy-edge-ai-work-safety-system/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1586812416094-a79ae86d22f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOZXclMjBZb3JrJTIwVGhydXdheSUyMGFuZCUyMGFpb3R8ZW58MHwwfHx8MTc5ODIwMjg1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Paulo Silva on Unsplash"
     },
     {
       "id": "2026-12-25-aiot-1",
@@ -218,9 +201,10 @@
       "dek": "The Thames driver opens up the neural processing unit on the TI AM67A single-board computer.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1604480133054-2597dad6f610?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxCZWFnbGVZLUFJJTIwYm9hcmQlMjBnYWlucyUyMGFuJTIwYWlvdHxlbnwwfDB8fHwxNzk4MjAyODU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Total Shape on Unsplash"
     },
     {
       "id": "2026-12-25-aiot-2",
@@ -229,9 +213,10 @@
       "dek": "The NVIDIA Jetson Thor T5000 system targets robotics and physical AI workloads.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/21/recomputer-j6015-a-compact-nvidia-jetson-thor-t5000-edge-ai-box-for-robotics-and-physical-ai/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/8602202/pexels-photo-8602202.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Veit - on Pexels"
     },
     {
       "id": "2026-12-25-smart-agriculture-0",
@@ -240,9 +225,10 @@
       "dek": "A University of Saskatchewan centre is building a 3-metre-resolution digital model to predict yields and test farming practices.",
       "source": "Phys.org",
       "sourceUrl": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1704144270650-766d69bb8bee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGhlbHBzJTIwbWFwJTIwMTgwJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5ODIwMjg1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Abdullah Malik on Unsplash"
     },
     {
       "id": "2026-12-25-smart-agriculture-1",
@@ -251,9 +237,10 @@
       "dek": "An Imperial College London study finds effective intervention could instead lower them by 1.4%. These are scenarios, not predictions.",
       "source": "Phys.org",
       "sourceUrl": "https://phys.org/news/2026-12-ai-global-emissions.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1787773577674-d527d462afd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGNvdWxkJTIwcmFpc2UlMjBjdW11bGF0aXZlJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5ODIwMjg1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Bernd 📷 Dittrich on Unsplash"
     },
     {
       "id": "2026-12-25-smart-agriculture-2",
@@ -262,9 +249,10 @@
       "dek": "Vendors including Greeneye and PTx say weed detection holds up in no-till and strip-till conditions.",
       "source": "Precision Farming Dealer",
       "sourceUrl": "https://www.precisionfarmingdealer.com/articles/7422-spot-spray-tech-can-handle-no-till-conditions-manufacturers-say",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1627920768905-575535d6dd2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTcG90LXNwcmF5JTIwbWFrZXJzJTIwc2F5JTIwdGhlaXIlMjBzbWFydC1hZ3JpY3VsdHVyZXxlbnwwfDB8fHwxNzk4MjAyODU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by James Baltz on Unsplash"
     },
     {
       "id": "2026-12-25-smart-agriculture-3",
@@ -273,9 +261,10 @@
       "dek": "The Brazilian agtech firm will present its physical-AI farm robot in January.",
       "source": "PR Newswire",
       "sourceUrl": "https://www.prnewswire.com/news-releases/brazilian-agricultural-technology-gains-a-foothold-at-the-worlds-largest-innovation-trade-show-302971833.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/31776842/pexels-photo-31776842.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mokhtar Med on Pexels"
     },
     {
       "id": "2026-12-25-career-signals-0",
@@ -284,9 +273,10 @@
       "dek": "The Knot Worldwide is hiring a lead product designer in Barcelona.",
       "source": "The Knot Worldwide",
       "sourceUrl": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5427377008",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1600869009498-8d429f88d4f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxMZWFkJTIwUHJvZHVjdCUyMERlc2lnbmVyJTJDJTIwVGhlJTIwY2FyZWVyLXNpZ25hbHN8ZW58MHwwfHx8MTc5ODIwMjg1OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kumpan Electric on Unsplash"
     },
     {
       "id": "2026-12-25-career-signals-1",
@@ -295,9 +285,10 @@
       "dek": "Fever has an open Product Design Lead role based in Barcelona.",
       "source": "Fever",
       "sourceUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/4964209101",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1676285436462-e27f3e96f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQcm9kdWN0JTIwRGVzaWduJTIwTGVhZCUyMCVFMiU4MCU5NCUyMGNhcmVlci1zaWduYWxzfGVufDB8MHx8fDE3OTgyMDI4NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Walls.io on Unsplash"
     },
     {
       "id": "2026-12-25-career-signals-2",
@@ -306,42 +297,142 @@
       "dek": "Fever is hiring a staff-level design engineer for data, remote within Spain.",
       "source": "Fever",
       "sourceUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/5021133101",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/3862374/pexels-photo-3862374.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by ThisIsEngineering on Pexels"
     },
     {
       "id": "2026-12-25-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "AI is giving people an extreme case of future shock",
-      "dek": "Technology is racing ahead of regulation, but past innovation cycles offer some reassurance.",
+      "headline": "Tiny trackers are unlocking the lives of insects",
+      "dek": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
       "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "sourceUrl": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "publishedAt": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1584756028741-f44da96d92ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaW55JTIwdHJhY2tlcnMlMjBhcmUlMjB1bmxvY2tpbmclMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODIwMjg2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Pi Supply on Unsplash"
     },
     {
       "id": "2026-12-25-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Intellectual debt after generative AI",
-      "dek": "Who bears the cost when people and institutions stop cultivating real expertise?",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "dek": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero'",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1612771322163-3a2817f95d47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxKZW5zZW4lMjBIdWFuZyUyMGFuZCUyMHRoZSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MjAyODYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Yousaf Khalil on Unsplash"
     },
     {
       "id": "2026-12-25-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "Programming existed before code. It will survive AI too",
-      "dek": "AI now writes much of our software, but coding was only one season of programming.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "isHero": false
+      "headline": "21 of our favorite Fast Company stories of 2026",
+      "dek": "The holiday season is about joy, gratitude, and, of course, best-of lists. And so, as 2026 comes to a close, my colleagues and I would like to share our picks for some of our favorite Fast Company stories of the year. It’s an eclectic mix. AI and Apple are included but so are working moms, the Waymo",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91650889/the-best-fast-company-stories-of-2026-best-of-lists-2026-journalism-magazines-innovation",
+      "publishedAt": "2026-12-25T11:30:55",
+      "imageUrl": "https://images.unsplash.com/photo-1737107464566-fd5ceaaa6537?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwyMSUyMG9mJTIwb3VyJTIwZmF2b3JpdGUlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODIwMjg2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "dek": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "publishedAt": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1523540939399-141cbff6a8d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw0JTIwVGlwcyUyMHRvJTIwR2V0JTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgyMDI4NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Sam Dan Truong on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "dek": "This holiday season, give the gift of repairability.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "publishedAt": "Fri, 25 Dec 2026 11:00:28 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1665655034446-1536f6de3fe6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNeSUyMHNtb2tlJTIwYWxhcm0lMjBleHBpcmVkJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgyMDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Yosuke Ota on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://yle.fi/a/74-20264001",
+      "publishedAt": "Fri, 25 Dec 2026 11:44:04 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1525969400584-bdd69c615bfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPYmplY3QlMjBzaG90JTIwZG93biUyMGJ5JTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgyMDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Keagan Henman on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "Volkswagen is the canary in China’s automotive coal mine",
+      "dek": "A VW ID. Polo electric automobile and a VW ID. Cross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: Bloomberg via Getty Images\t\n\nVolkswagen Group is in crisis right now. The German auto giant is reeli",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1561517118-6068d92c6474?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxWb2xrc3dhZ2VuJTIwaXMlMjB0aGUlMjBjYW5hcnklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODIwMjg2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Cesar Salazar on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "dek": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1638255402906-e838358069ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSYWJiaXQlMjBSMSUyMGdldHMlMjBhJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgyMDI4NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Enq 1998 on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "dek": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "publishedAt": "2026-12-24T15:30:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/34558045/pexels-photo-34558045.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by HONG SON on Pexels"
+    },
+    {
+      "id": "2026-12-25-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "dek": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA varie",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "publishedAt": "2026-12-24T13:08:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1689439518196-f48a24b49fb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNZXRhJTIwZW1wbG95ZWVzJTIwa25ldyUyMEFJJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgyMDI4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Julio Lopez on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "dek": "With a Disney Plus gift card, your giftee can stream the new season of Star Wars: Ahsoka when it premieres on January 20th. | Image: Lucasfilm\t\n\nThe window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The in",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1729062172755-58382d8323d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIZXJlJTIwYXJlJTIwMjUlMjB0aG91Z2h0ZnVsJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgyMDI4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-25-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "This year’s most embarrassing AI oopsies",
+      "dek": "This year, people used AI in some productive and exciting—even revolutionary—ways. Researchers used large language models to produce novel mathematical proofs and make breakthroughs in science and physics. There were patients who turned to AI for help making sense of symptoms that their doctors had ",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies",
+      "publishedAt": "2026-12-25T11:06:00",
+      "imageUrl": "https://images.unsplash.com/photo-1737566357612-b692118b3a7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGlzJTIweWVhciVFMiU4MCU5OXMlMjBtb3N0JTIwZW1iYXJyYXNzaW5nJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgyMDI4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     }
   ]
 }
