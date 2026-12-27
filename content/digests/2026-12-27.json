@@ -9,9 +9,10 @@
       "dek": "A UX Collective essay takes on a client's question: why pay a designer when the client has the same AI models? Its answer is that tools produce the competent version, not the good one.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/31030911/pexels-photo-31030911.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by EqualStock IN on Pexels"
     },
     {
       "id": "2026-12-27-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "A look at how Apple's Human Interface Guidelines have changed since 2008, including recent iPhone Duo guidance.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1762960137224-8b1eab363075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGcm9tJTIwZ2xvc3N5JTIwYnV0dG9ucyUyMHRvJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODM3Mzg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by olga safronova on Unsplash"
     },
     {
       "id": "2026-12-27-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "A PM who moved into a director role looks back on a year of agents, spec-driven development and changing team practice.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1743385779347-1549dabf1320?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwcHJvZHVjdCUyMG1hbmFnZXIlMjdzJTIwMjQlMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk4MzczODk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kelly Sikkema on Unsplash"
     },
     {
       "id": "2026-12-27-ux-research-0",
@@ -42,20 +45,10 @@
       "dek": "Teams tend to judge 'enough' against their own constraints, while users compare the work with what they had before.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1619885997278-967056b7b9af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29kJTIwZW5vdWdoJTIwZm9yJTIwd2hvbSUzRiUyMHV4LXJlc2VhcmNofGVufDB8MHx8fDE3OTgzNzM4OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-27-ux-research-1",
-      "topic": "ux-research",
-      "headline": "NN/g's UX research cheat sheet",
-      "dek": "A reference for picking research methods across the Discover, Explore, Test and Listen stages.",
-      "source": "Nielsen Norman Group",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2026-12-27-ai-tools-0",
@@ -64,9 +57,10 @@
       "dek": "Figma describes the context and skills it gives agents to make data science work more useful and trustworthy.",
       "source": "Figma",
       "sourceUrl": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1642132652806-8aa09801c2ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb3clMjBGaWdtYSUyMGJ1aWx0JTIwYSUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTgzNzM4OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Team Nocoloco on Unsplash"
     },
     {
       "id": "2026-12-27-ai-tools-1",
@@ -75,9 +69,10 @@
       "dek": "Guidelines can now be handled in an editor, through the agent, or in bulk via MCP.",
       "source": "fru.dev Releases",
       "sourceUrl": "https://releases.fru.dev/releases/figma-2026-12-16-more-ways-to-manage-guidelines",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1642132652806-8aa09801c2ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGaWdtYSUyMGFkZHMlMjBtb3JlJTIwd2F5cyUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTgzNzM4OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Team Nocoloco on Unsplash"
     },
     {
       "id": "2026-12-27-ai-tools-2",
@@ -86,9 +81,10 @@
       "dek": "The deal aims to help organisations patch security flaws before AI-equipped attackers can exploit them.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/442154/pexels-photo-442154.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Field Engineer on Pexels"
     },
     {
       "id": "2026-12-27-ai-research-0",
@@ -97,9 +93,10 @@
       "dek": "A new study finds chatbots may give sound advice at first, then drop it when the user resists.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1784073829327-76999d522e45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGNoYXRib3RzJTIwYWJhbmRvbiUyMHNhZmUlMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk4MzczOTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brett Wharton on Unsplash"
     },
     {
       "id": "2026-12-27-ai-research-1",
@@ -108,9 +105,10 @@
       "dek": "A researcher used an OpenAI model to find new approaches to maths behind modern cryptography, though existing elliptic-curve attacks remain faster.",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGJyZWFrdGhyb3VnaHMlMjBjdXQlMjBlbmNyeXB0aW9uJTI3cyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTgzNzM5MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-27-ai-research-2",
@@ -119,9 +117,10 @@
       "dek": "An AI analysis of speech from nearly 3,000 people links vocal patterns to brain health and dementia.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/4790255/pexels-photo-4790255.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Anete Lusina on Pexels"
     },
     {
       "id": "2026-12-27-iot-hardware-0",
@@ -130,9 +129,10 @@
       "dek": "Seeed's cheapest XIAO board has a 48 MHz microcontroller, 18 GPIOs and USB-C, with no wireless.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-27-iot-hardware-1",
@@ -141,9 +141,10 @@
       "dek": "The board supports Wi-Fi 6, Bluetooth 5.4, Thread and Zigbee for IoT work.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-27-iot-hardware-2",
@@ -152,9 +153,10 @@
       "dek": "A microkernel system brings automatic memory protection to Cortex-M and RISC-V chips without an MMU.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1652111865960-15f4a46a7688?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDTVJYJTNBJTIwYW4lMjBvcGVuLXNvdXJjZSUyMFJUT1MlMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5ODM3MzkwNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Markus Winkler on Unsplash"
     },
     {
       "id": "2026-12-27-iot-hardware-3",
@@ -163,9 +165,10 @@
       "dek": "Rocket Lab will supply 160 satellite buses for a low-orbit constellation serving direct-to-device connectivity.",
       "source": "IoT Now",
       "sourceUrl": "https://iot-now.com/2026/12/24/159881-viasat-rocket-lab-satellite-buses-equatys-constellation/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1517976487492-5750f3195933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxWaWFzYXQlMjBwaWNrcyUyMFJvY2tldCUyMExhYiUyMGlvdC1oYXJkd2FyZXxlbnwwfDB8fHwxNzk4MzczOTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by SpaceX on Unsplash"
     },
     {
       "id": "2026-12-27-aiot-0",
@@ -174,20 +177,10 @@
       "dek": "An MIT method has models summarise their calculations during training, saving memory on limited hardware.",
       "source": "MIT News",
       "sourceUrl": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-27-aiot-1",
-      "topic": "aiot",
-      "headline": "AIoT in 2026: from edge intelligence to agentic systems",
-      "dek": "An outlook on sensors feeding edge processing and AI agents that act without a human in the normal path.",
-      "source": "IoT Evolution World",
-      "sourceUrl": "https://www.iotevolutionworld.com/iot/articles/463180-aiot-2026-from-edge-intelligence-agentic-systems.htm",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Google DeepMind on Pexels"
     },
     {
       "id": "2026-12-27-smart-agriculture-0",
@@ -196,9 +189,10 @@
       "dek": "Twelve years of data from western Kenya show higher maize yields than comparison fields, even under heat and rainfall stress.",
       "source": "Phys.org",
       "sourceUrl": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1594771804886-a933bb2d609b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQdXNoLXB1bGwlMjBmYXJtaW5nJTIwYWRkcyUyMGNsaW1hdGUlMjBzbWFydC1hZ3JpY3VsdHVyZXxlbnwwfDB8fHwxNzk4MzczOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Randy Fath on Unsplash"
     },
     {
       "id": "2026-12-27-smart-agriculture-1",
@@ -207,9 +201,10 @@
       "dek": "Researchers in Japan examine how to cut the large heating and humidity-control costs of greenhouse growing.",
       "source": "Phys.org",
       "sourceUrl": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1790701321518-3a0932fb8581?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUZXN0aW5nJTIwYSUyMG5ldC16ZXJvJTIwZW5lcmd5JTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5ODM3MzkwNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Arnold Krausz on Unsplash"
     },
     {
       "id": "2026-12-27-career-signals-0",
@@ -218,9 +213,10 @@
       "dek": "Open listing for a senior product designer in Barcelona.",
       "source": "UI/UX Jobs Board",
       "sourceUrl": "https://uiuxjobsboard.com/job/1695126-senior-ux-product-designer-barcelona-spain",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/8128192/pexels-photo-8128192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Ofspace LLC, Culture on Pexels"
     },
     {
       "id": "2026-12-27-career-signals-1",
@@ -229,9 +225,10 @@
       "dek": "Open listing for a senior UX/UI and product designer in Barcelona.",
       "source": "UI/UX Jobs Board",
       "sourceUrl": "https://uiuxjobsboard.com/job/1690626-senior-ux-ui-product-designer-barcelona-spain",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1743385779313-ac03bb0f997b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTZW5pb3IlMjBVWCUyRlVJJTIwJTI2JTIwUHJvZHVjdCUyMGNhcmVlci1zaWduYWxzfGVufDB8MHx8fDE3OTgzNzM5MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kelly Sikkema on Unsplash"
     },
     {
       "id": "2026-12-27-career-signals-2",
@@ -240,53 +237,142 @@
       "dek": "Fintech role with design-system work, posted 16 November and listed as valid to 31 December.",
       "source": "UI/UX Jobs Board",
       "sourceUrl": "https://uiuxjobsboard.com/job/1678026-remote-europe-senior-product-designer",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/39853122/pexels-photo-39853122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vitaly Gariev on Pexels"
     },
     {
       "id": "2026-12-27-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "How grassroots workers are taking back AI power",
-      "dek": "From Brazil to Kenya, workers are building cooperatively owned AI tools.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "headline": "How China’s EVs became an existential threat to the US",
+      "dek": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images\t\n\nFew people have watched the global auto industry transform from as close range as Michael Dunne. \nThe son o",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/41015887/pexels-photo-41015887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by J.D. Books on Pexels"
     },
     {
       "id": "2026-12-27-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "How smaller nations can check the AI superpowers",
-      "dek": "The case for an independent body to help countries verify the AI systems they buy from US and Chinese firms.",
-      "source": "Rest of World",
-      "sourceUrl": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "headline": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
+      "dek": "Hannah Cowley kept noticing the same kinds of videos playing in the background of people’s Instagram and YouTube vlogs: idyllic snow-covered scenes, softly lit libraries, rain-soaked coffee shops. As an artist based in Cambridgeshire, England, the 22-year-old had gotten pretty good at spotting the t",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+      "publishedAt": "2026-12-27T10:11:00",
+      "imageUrl": "https://images.unsplash.com/photo-1521302200778-33500795e128?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxZb3VUdWJlJUUyJTgwJTk5cyUyMGFtYmllbnQlMjBtdXNpYyUyMHNjZW5lJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgzNzM5MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Christian Wiediger on Unsplash"
     },
     {
       "id": "2026-12-27-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "The End of Empathy",
-      "dek": "A Noema essay that opens with a nearly blind refugee left alone by federal agents in a Buffalo parking lot.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/the-end-of-empathy",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "headline": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "dek": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "imageUrl": "https://images.pexels.com/photos/19374140/pexels-photo-19374140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Sami TÜRK on Pexels"
     },
     {
       "id": "2026-12-27-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "2026 was the year AI pace-quitting became a thing",
-      "dek": "Researchers quitting over safety fears are feeding a push for regulation going into 2027.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "isHero": false
+      "headline": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://eprint.iacr.org/2026/3595",
+      "publishedAt": "Sun, 27 Dec 2026 11:10:56 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1623018035782-b269248df916?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOZXclMjBDb2xsaXNpb24lMjBBdHRhY2tzJTIwb24lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODM3MzkxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by David Pupăză on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "One company says Congress just gave it a green light for deep-sea mining",
+      "dek": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026. | Photo: Getty Images\t\n\nThe Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1620924333549-6ca69f51e5c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPbmUlMjBjb21wYW55JTIwc2F5cyUyMENvbmdyZXNzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgzNzM5MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Nick Fewings on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "5 ways to solve hard problems like a neuroscientist",
+      "dek": "Below, Anna Chambers shares five key insights from her new book, Circuit Breakers: How Neuroscientists Get Inside Your Head.\nAnna is a neuroscientist at Harvard Medical School and the Eaton-Peabody Laboratories at Massachusetts Eye and Ear. Her research explores hearing, sleep, memory, and the brain",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91662769/5-ways-to-solve-hard-problems-like-a-neuroscientist",
+      "publishedAt": "2026-12-27T09:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1582731489394-51b65c9fcb04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw1JTIwd2F5cyUyMHRvJTIwc29sdmUlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODM3MzkxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Waldemar Brandt on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "The craziest leadership stories of 2026—and what to learn from them",
+      "dek": "2026 was a year full of hard lessons for a handful of leaders who lost their way. From affairs that set off major national security concerns to social media videos that led to a consensus of cringe, the PR scandals were tough to miss this year.\nTime will tell whether the bosses who landed in the hea",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91659326/the-craziest-leadership-stories-of-2026-and-what-to-learn-from-them",
+      "publishedAt": "2026-12-27T08:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1705234384778-5d9fd77d1617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBjcmF6aWVzdCUyMGxlYWRlcnNoaXAlMjBzdG9yaWVzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgzNzM5MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Markus Winkler on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Track your well-being the way you track your KPIs",
+      "dek": "Organizations love their high performers. They love that they consistently deliver excellent results as well as go above and beyond what is expected. All this upside comes with a hidden cost, though. High performers are also prone to burnout.\n“In many workplaces, exhaustion has quietly become a badg",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91653492/track-your-well-being-the-way-you-track-your-kpis",
+      "publishedAt": "2026-12-27T06:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1796120448004-3b45db73f5a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUcmFjayUyMHlvdXIlMjB3ZWxsLWJlaW5nJTIwdGhlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgzNzM5MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by C on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "The case for embracing boredom this holiday season",
+      "dek": "Below, Maartje Willems and Lona Aalders share five key insights from their new book, How to Be Bored: The Dutch Art of Living Well by Doing Absolutely Nothing.\nWillems is a Dutch freelance journalist who contributes to the public radio program Never Sleep Again. Aalders is a photographer and illustr",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91662758/doing-absolutely-nothing-holiday-season",
+      "publishedAt": "2026-12-26T16:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1779376087893-a507a6982510?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBjYXNlJTIwZm9yJTIwZW1icmFjaW5nJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTgzNzM5MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "dek": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "publishedAt": "Sun, 27 Dec 2026 11:30:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1793637992809-b33d0d2c39de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBEcmVhbSUyMG9mJTIwQ29sZCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MzczOTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "dek": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/best-air-quality-monitors/",
+      "publishedAt": "Sun, 27 Dec 2026 11:05:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1545280405-f06710f1779d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBCZXN0JTIwQWlyJTIwUXVhbGl0eSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4MzczOTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Tim Mossholder on Unsplash"
+    },
+    {
+      "id": "2026-12-27-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "dek": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "publishedAt": "Sun, 27 Dec 2026 11:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1612278920639-cfbae3835fee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUcnVtcCVFMiU4MCU5OXMlMjBGZWRzJTIwSGF2ZSUyMEJlZW4lMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODM3MzkxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by History in HD on Unsplash"
     }
   ]
 }
