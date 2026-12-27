@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-27",
+  "heroStoryId": "2026-12-27-product-design-0",
+  "stories": [
+    {
+      "id": "2026-12-27-product-design-0",
+      "topic": "product-design",
+      "headline": "Human-led is a losing brand",
+      "dek": "A UX Collective essay takes on a client's question: why pay a designer when the client has the same AI models? Its answer is that tools produce the competent version, not the good one.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": true
+    },
+    {
+      "id": "2026-12-27-product-design-1",
+      "topic": "product-design",
+      "headline": "From glossy buttons to Liquid Glass",
+      "dek": "A look at how Apple's Human Interface Guidelines have changed since 2008, including recent iPhone Duo guidance.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-product-design-2",
+      "topic": "product-design",
+      "headline": "A product manager's 24 reflections on 2026",
+      "dek": "A PM who moved into a director role looks back on a year of agents, spec-driven development and changing team practice.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ux-research-0",
+      "topic": "ux-research",
+      "headline": "Good enough for whom?",
+      "dek": "Teams tend to judge 'enough' against their own constraints, while users compare the work with what they had before.",
+      "source": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ux-research-1",
+      "topic": "ux-research",
+      "headline": "NN/g's UX research cheat sheet",
+      "dek": "A reference for picking research methods across the Discover, Explore, Test and Listen stages.",
+      "source": "Nielsen Norman Group",
+      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ai-tools-0",
+      "topic": "ai-tools",
+      "headline": "How Figma built a data ecosystem for AI agents",
+      "dek": "Figma describes the context and skills it gives agents to make data science work more useful and trustworthy.",
+      "source": "Figma",
+      "sourceUrl": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ai-tools-1",
+      "topic": "ai-tools",
+      "headline": "Figma adds more ways to manage design system guidelines",
+      "dek": "Guidelines can now be handled in an editor, through the agent, or in bulk via MCP.",
+      "source": "fru.dev Releases",
+      "sourceUrl": "https://releases.fru.dev/releases/figma-2026-12-16-more-ways-to-manage-guidelines",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ai-tools-2",
+      "topic": "ai-tools",
+      "headline": "Palo Alto Networks to acquire Terra Security",
+      "dek": "The deal aims to help organisations patch security flaws before AI-equipped attackers can exploit them.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ai-research-0",
+      "topic": "ai-research",
+      "headline": "AI chatbots abandon safe medical advice when users push back",
+      "dek": "A new study finds chatbots may give sound advice at first, then drop it when the user resists.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ai-research-1",
+      "topic": "ai-research",
+      "headline": "AI breakthroughs cut encryption's survival clock",
+      "dek": "A researcher used an OpenAI model to find new approaches to maths behind modern cryptography, though existing elliptic-curve attacks remain faster.",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-ai-research-2",
+      "topic": "ai-research",
+      "headline": "A 'speech clock' estimates biological ageing from voice",
+      "dek": "An AI analysis of speech from nearly 3,000 people links vocal patterns to brain health and dementia.",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-iot-hardware-0",
+      "topic": "iot-hardware",
+      "headline": "XIAO CH32X035: a one-dollar RISC-V board",
+      "dek": "Seeed's cheapest XIAO board has a 48 MHz microcontroller, 18 GPIOs and USB-C, with no wireless.",
+      "source": "CNX Software",
+      "sourceUrl": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-iot-hardware-1",
+      "topic": "iot-hardware",
+      "headline": "FeatherS31[D] puts ESP32-S31 in a Feather board",
+      "dek": "The board supports Wi-Fi 6, Bluetooth 5.4, Thread and Zigbee for IoT work.",
+      "source": "CNX Software",
+      "sourceUrl": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-iot-hardware-2",
+      "topic": "iot-hardware",
+      "headline": "CMRX: an open-source RTOS with memory protection",
+      "dek": "A microkernel system brings automatic memory protection to Cortex-M and RISC-V chips without an MMU.",
+      "source": "CNX Software",
+      "sourceUrl": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-iot-hardware-3",
+      "topic": "iot-hardware",
+      "headline": "Viasat picks Rocket Lab for Equatys satellite buses",
+      "dek": "Rocket Lab will supply 160 satellite buses for a low-orbit constellation serving direct-to-device connectivity.",
+      "source": "IoT Now",
+      "sourceUrl": "https://iot-now.com/2026/12/24/159881-viasat-rocket-lab-satellite-buses-equatys-constellation/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-aiot-0",
+      "topic": "aiot",
+      "headline": "Fitting AI models onto small devices with shorter training notes",
+      "dek": "An MIT method has models summarise their calculations during training, saving memory on limited hardware.",
+      "source": "MIT News",
+      "sourceUrl": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-aiot-1",
+      "topic": "aiot",
+      "headline": "AIoT in 2026: from edge intelligence to agentic systems",
+      "dek": "An outlook on sensors feeding edge processing and AI agents that act without a human in the normal path.",
+      "source": "IoT Evolution World",
+      "sourceUrl": "https://www.iotevolutionworld.com/iot/articles/463180-aiot-2026-from-edge-intelligence-agentic-systems.htm",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-smart-agriculture-0",
+      "topic": "smart-agriculture",
+      "headline": "Push-pull farming adds climate resilience",
+      "dek": "Twelve years of data from western Kenya show higher maize yields than comparison fields, even under heat and rainfall stress.",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-smart-agriculture-1",
+      "topic": "smart-agriculture",
+      "headline": "Testing a net-zero energy greenhouse",
+      "dek": "Researchers in Japan examine how to cut the large heating and humidity-control costs of greenhouse growing.",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-career-signals-0",
+      "topic": "career-signals",
+      "headline": "Senior UX/Product Designer at Nagarro, Barcelona",
+      "dek": "Open listing for a senior product designer in Barcelona.",
+      "source": "UI/UX Jobs Board",
+      "sourceUrl": "https://uiuxjobsboard.com/job/1695126-senior-ux-product-designer-barcelona-spain",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-career-signals-1",
+      "topic": "career-signals",
+      "headline": "Senior UX/UI & Product Designer at Pasiona, Barcelona",
+      "dek": "Open listing for a senior UX/UI and product designer in Barcelona.",
+      "source": "UI/UX Jobs Board",
+      "sourceUrl": "https://uiuxjobsboard.com/job/1690626-senior-ux-ui-product-designer-barcelona-spain",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-career-signals-2",
+      "topic": "career-signals",
+      "headline": "Senior Product Designer at Wayflyer, remote Europe",
+      "dek": "Fintech role with design-system work, posted 16 November and listed as valid to 31 December.",
+      "source": "UI/UX Jobs Board",
+      "sourceUrl": "https://uiuxjobsboard.com/job/1678026-remote-europe-senior-product-designer",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-in-the-world-0",
+      "topic": "in-the-world",
+      "headline": "How grassroots workers are taking back AI power",
+      "dek": "From Brazil to Kenya, workers are building cooperatively owned AI tools.",
+      "source": "Rest of World",
+      "sourceUrl": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-in-the-world-1",
+      "topic": "in-the-world",
+      "headline": "How smaller nations can check the AI superpowers",
+      "dek": "The case for an independent body to help countries verify the AI systems they buy from US and Chinese firms.",
+      "source": "Rest of World",
+      "sourceUrl": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-in-the-world-2",
+      "topic": "in-the-world",
+      "headline": "The End of Empathy",
+      "dek": "A Noema essay that opens with a nearly blind refugee left alone by federal agents in a Buffalo parking lot.",
+      "source": "Noema",
+      "sourceUrl": "https://www.noemamag.com/the-end-of-empathy",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    },
+    {
+      "id": "2026-12-27-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "2026 was the year AI pace-quitting became a thing",
+      "dek": "Researchers quitting over safety fears are feeding a push for regulation going into 2027.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "isHero": false
+    }
+  ]
+}
