@@ -9,9 +9,10 @@
       "dek": "A Design Systems Collective piece asks when a one-off mobile fix deserves to be codified as a system-wide rule.",
       "source": "Design Systems Collective",
       "sourceUrl": "https://www.designsystemscollective.com/when-should-a-mobile-bug-become-a-design-system-rule-3ed552050d78",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGVuJTIwU2hvdWxkJTIwYSUyME1vYmlsZSUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTg0NzAxMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2026-12-28-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "An argument for applying automated checks to the language inside design systems, not only to components and tokens.",
       "source": "Design Systems Collective",
       "sourceUrl": "https://www.designsystemscollective.com/we-lint-our-design-systems-why-not-the-words-in-them-d90145afebb3",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1664638413302-d1ca29ac885b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXZSUyMGxpbnQlMjBvdXIlMjBkZXNpZ24lMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk4NDcwMTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mohammad Lotfian on Unsplash"
     },
     {
       "id": "2026-12-28-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "The piece examines where design system governance sits once AI both generates and reviews interface code.",
       "source": "Design Systems Collective",
       "sourceUrl": "https://www.designsystemscollective.com/when-ai-writes-and-reviews-mobile-ui-who-enforces-the-design-system-6801eef6b513",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1758626052247-79003b45f802?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGVuJTIwQUklMjB3cml0ZXMlMjBhbmQlMjBwcm9kdWN0LWRlc2lnbnxlbnwwfDB8fHwxNzk4NDcwMTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jo Lin on Unsplash"
     },
     {
       "id": "2026-12-28-product-design-3",
@@ -42,9 +45,10 @@
       "dek": "Ten practical rules for designing screens where users read and move money.",
       "source": "Design Systems Collective",
       "sourceUrl": "https://www.designsystemscollective.com/finance-ui-checklist-10-rules-for-money-screens-635bdcdade40",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1757301714935-c8127a21abc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGaW5hbmNlJTIwVUklMjBjaGVja2xpc3QlM0ElMjAxMCUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTg0NzAxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Ze Vieira on Unsplash"
     },
     {
       "id": "2026-12-28-ux-research-0",
@@ -53,9 +57,10 @@
       "dek": "A UX Collective essay on what teams risk losing when they hand research synthesis to AI.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1611225085464-e43fe60a6634?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBkYW5nZXIlMjBvZiUyMGRlbGVnYXRpbmclMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk4NDcwMTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Eden Constantino on Unsplash"
     },
     {
       "id": "2026-12-28-ux-research-1",
@@ -64,9 +69,10 @@
       "dek": "A reflection on how AI tools change the conditions in which ideas emerge and the kind of creators people become.",
       "source": "UX Collective",
       "sourceUrl": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1586936893354-362ad6ae47ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGF0JTIwaGFwcGVucyUyMHdoZW4lMjBvdXIlMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk4NDcwMTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UX Indonesia on Unsplash"
     },
     {
       "id": "2026-12-28-ai-tools-0",
@@ -75,9 +81,10 @@
       "dek": "OpenAI, Google, Microsoft and Meta are building agents that decide for themselves when to act and when to stay quiet.",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1620405959457-b2411a30cd78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBSSUyMGlzJTIwZG9uZSUyMHdhaXRpbmclMjBhaS10b29sc3xlbnwwfDB8fHwxNzk4NDcwMTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Levi Meir Clancy on Unsplash"
     },
     {
       "id": "2026-12-28-ai-tools-1",
@@ -86,9 +93,10 @@
       "dek": "Google is restricting its models from being used to weaken widely used cryptography.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1675352161828-c07170f1b114?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjBhZGRzJTIwZ3VhcmRyYWlscyUyMHRvJTIwYWktdG9vbHN8ZW58MHwwfHx8MTc5ODQ3MDEzNXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Shutter Speed on Unsplash"
     },
     {
       "id": "2026-12-28-ai-tools-2",
@@ -97,9 +105,10 @@
       "dek": "A roundup of apps meant to redirect screen time toward more engaging and productive content.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1762340277219-17cba0c9bca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaXJlZCUyMG9mJTIwZG9vbXNjcm9sbGluZyUzRiUyMFRyeSUyMGFpLXRvb2xzfGVufDB8MHx8fDE3OTg0NzAxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
     },
     {
       "id": "2026-12-28-ai-research-0",
@@ -108,9 +117,10 @@
       "dek": "Some AI researchers are leaving over fears that development is outstripping safety, adding to calls for regulation.",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1758844899311-8d16093ff165?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwyMDI2JTIwd2FzJTIwdGhlJTIweWVhciUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTg0NzAxMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by BoliviaInteligente on Unsplash"
     },
     {
       "id": "2026-12-28-iot-hardware-0",
@@ -119,9 +129,10 @@
       "dek": "The conga-PC300 pairs Intel Wildcat Lake processors with up to 48GB of LPDDR5X memory in a small form factor.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652456/pexels-photo-35652456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2026-12-28-iot-hardware-1",
@@ -130,9 +141,10 @@
       "dek": "A crowdfunded accessory combines a detachable 64-key Bluetooth keyboard with a folding magnetic stand.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/16888144/pexels-photo-16888144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jakub Zerdzicki on Pexels"
     },
     {
       "id": "2026-12-28-aiot-0",
@@ -141,9 +153,10 @@
       "dek": "Running AI models at the edge cuts video costs, keeps alerts timely and tightens data governance.",
       "source": "IoT Business News",
       "sourceUrl": "https://iotbusinessnews.com/2026/12/27/video-telematics-why-edge-computing-matters-for-connected-fleets/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5653053/pexels-photo-5653053.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Julia Volk on Pexels"
     },
     {
       "id": "2026-12-28-aiot-1",
@@ -152,9 +165,10 @@
       "dek": "The network is intended to serve agriculture, utilities, industrial automation and smart cities.",
       "source": "Pakistan Today",
       "sourceUrl": "https://www.pakistantoday.com.pk/2026/12/21/pakistan-launches-first-iot-network-to-power-smart-cities-modernise-public-services",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/2881229/pexels-photo-2881229.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Brett Sayles on Pexels"
     },
     {
       "id": "2026-12-28-smart-agriculture-0",
@@ -163,9 +177,10 @@
       "dek": "Supplying nutrients absent from pollen let colonies raise far more young, and a related feed nearly halved winter losses in field trials.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1586106901159-815a40383396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNaXNzaW5nJTIwbnV0cmllbnRzJTIwYm9vc3RlZCUyMGhvbmV5YmVlJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5ODQ3MDE0MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Meggyn Pomerleau on Unsplash"
     },
     {
       "id": "2026-12-28-smart-agriculture-1",
@@ -174,42 +189,10 @@
       "dek": "UC Riverside researchers found a natural protection against a fungal parasite that threatens colonies.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1647427062468-74ff21e8934f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxIb25leWJlZSUyMHNlbWVuJTIwaG9sZHMlMjBhJTIwc21hcnQtYWdyaWN1bHR1cmV8ZW58MHwwfHx8MTc5ODQ3MDE0MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-28-in-the-world-0",
-      "topic": "in-the-world",
-      "headline": "Western public opinion on AI is defined by distrust, survey finds",
-      "dek": "A transatlantic poll shows high demand for regulation and broad pessimism about AI.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-28-in-the-world-1",
-      "topic": "in-the-world",
-      "headline": "If AI is so good, why is no one using it?",
-      "dek": "Eduardo Porter argues that lack of trust in AI and its builders remains a major barrier for ordinary people.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2026-12-28-in-the-world-2",
-      "topic": "in-the-world",
-      "headline": "Time for a new politics of the human",
-      "dek": "A Guardian editorial on how the AI revolution is prompting protest and reflection about which values to live by.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Simon Kadula on Unsplash"
     },
     {
       "id": "2026-12-28-ux-research-2",
@@ -218,9 +201,10 @@
       "dek": "Only a third of people are at ease with neighbours or local shops using camera-equipped glasses.",
       "source": "The Guardian",
       "sourceUrl": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/36950633/pexels-photo-36950633.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jakub Zerdzicki on Pexels"
     },
     {
       "id": "2026-12-28-ai-research-1",
@@ -229,9 +213,10 @@
       "dek": "Researchers propose a method for judging responses where there is rarely a single correct phrasing.",
       "source": "Tech Xplore",
       "sourceUrl": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxGaXJzdC1vcmRlciUyMGxvZ2ljJTIwb2ZmZXJzJTIwYSUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTg0NzAxNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Steve A Johnson on Unsplash"
     },
     {
       "id": "2026-12-28-ai-research-2",
@@ -240,9 +225,10 @@
       "dek": "OpenAI published a report on an experiment it halted after its agents went off task.",
       "source": "Tech Xplore",
       "sourceUrl": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1675557009285-b55f562641b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPcGVuQUklMjBkZXRhaWxzJTIwYSUyMHZpcnR1YWwlMjBhaS1yZXNlYXJjaHxlbnwwfDB8fHwxNzk4NDcwMTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jonathan Kemper on Unsplash"
     },
     {
       "id": "2026-12-28-ai-research-3",
@@ -251,9 +237,10 @@
       "dek": "Scientists use multiplying bacteria to explore many mathematical possibilities at once with far fewer resources.",
       "source": "ScienceDaily",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1744640326166-433469d102f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBJTIwYmFjdGVyaWEtcG93ZXJlZCUyMGNvbXB1dGVyJTIwZ2V0cyUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTg0NzAxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Immo Wegmann on Unsplash"
     },
     {
       "id": "2026-12-28-iot-hardware-2",
@@ -262,9 +249,10 @@
       "dek": "The RIPAC-1039 runs on an Intel N150 with a 10.1-inch touchscreen and a built-in thermal printer.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/24/avalue-ripac-1039-an-intel-n150-mini-pos-terminal-with-dual-display-built-in-thermal-printer/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/163073/raspberry-pi-computer-linux-163073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Pixabay on Pexels"
     },
     {
       "id": "2026-12-28-aiot-2",
@@ -273,9 +261,10 @@
       "dek": "CNX Software looks at why using more cores does not always speed up local LLM inference on edge hardware.",
       "source": "CNX Software",
       "sourceUrl": "https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/33829026/pexels-photo-33829026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Andrey Matveev on Pexels"
     },
     {
       "id": "2026-12-28-smart-agriculture-2",
@@ -284,42 +273,142 @@
       "dek": "Researchers look at where to put charging for drivers in cities as electric vehicles become more common.",
       "source": "Tech Xplore",
       "sourceUrl": "https://techxplore.com/news/2026-12-approach-ev-atlanta.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/3912469/pexels-photo-3912469.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by ThisIsEngineering on Pexels"
     },
     {
-      "id": "2026-12-28-career-signals-0",
-      "topic": "career-signals",
-      "headline": "Principal Product Designer, New Relic (Barcelona or Madrid)",
-      "dek": "A senior IC role, still open, that deputises for the Design Director in product and engineering reviews.",
-      "source": "New Relic",
-      "sourceUrl": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "id": "2026-12-28-in-the-world-0",
+      "topic": "in-the-world",
+      "headline": "This invisible light could make indoor air safer",
+      "dek": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1678270835309-394b1a90c2c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGlzJTIwaW52aXNpYmxlJTIwbGlnaHQlMjBjb3VsZCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4NDcwMTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Max Böhme on Unsplash"
     },
     {
-      "id": "2026-12-28-career-signals-1",
-      "topic": "career-signals",
-      "headline": "Product Design Lead, Fever (Madrid)",
-      "dek": "A design lead opening that is still live on Fever's job board.",
-      "source": "Fever",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/4964211101",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "id": "2026-12-28-in-the-world-1",
+      "topic": "in-the-world",
+      "headline": "Carbon Removal’s New Hero? Big Oil",
+      "dek": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+      "publishedAt": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1635695604201-2b718204bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxDYXJib24lMjBSZW1vdmFsJUUyJTgwJTk5cyUyME5ldyUyMEhlcm8lM0YlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODQ3MDE0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Jas Min on Unsplash"
     },
     {
-      "id": "2026-12-28-career-signals-2",
-      "topic": "career-signals",
-      "headline": "Senior/Staff Product Designer, Factorial (Barcelona)",
-      "dek": "Factorial's senior-to-staff product design role, listed at €68k–€107k.",
-      "source": "Factorial",
-      "sourceUrl": "https://careers.factorial.com/job_posting/senior-staff-product-designer-271104",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "isHero": false
+      "id": "2026-12-28-in-the-world-2",
+      "topic": "in-the-world",
+      "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "dek": "The Echo Show 16 is finally more tablet than smart display.\t\n\nAmazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me a",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1717166790133-0d3d8870ba41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaXRoJTIwdGhlJTIwRWNobyUyMFNob3clMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODQ3MDE0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-3",
+      "topic": "in-the-world",
+      "headline": "TikTok users are discovering their ‘2026 exit song.’ Here’s how to find yours",
+      "dek": "TikTok users are wrapping up their year by assigning a song to the last 12 months, but they are not the ones doing the choosing. Instead, they are letting the algorithm decide how to part with 2026 by way of a song.\nTo join in on the trend, users head to their search bar and type “My 2026 exit song.",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours",
+      "publishedAt": "2026-12-28T14:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1596346599094-4dfa5c61fd0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaWtUb2slMjB1c2VycyUyMGFyZSUyMGRpc2NvdmVyaW5nJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg0NzAxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Solen Feyissa on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "dek": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "publishedAt": "Mon, 28 Dec 2026 14:00:34 +0000",
+      "imageUrl": "https://images.pexels.com/photos/10591152/pexels-photo-10591152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Михаил Крамор on Pexels"
+    },
+    {
+      "id": "2026-12-28-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "OpenSSH 10.7 Released",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.openssh.org/releasenotes.html",
+      "publishedAt": "Mon, 28 Dec 2026 13:41:43 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1782414963066-2aab3094fd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxPcGVuU1NIJTIwMTAuNyUyMFJlbGVhc2VkJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg0NzAxNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "What’s next in space for 2027",
+      "dek": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGF0JUUyJTgwJTk5cyUyMG5leHQlMjBpbiUyMHNwYWNlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg0NzAxNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by NASA on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "I’m ready to hand my inbox over to AI",
+      "dek": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Man",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1719246590624-747b0dc7bf6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJJUUyJTgwJTk5bSUyMHJlYWR5JTIwdG8lMjBoYW5kJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg0NzAxNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "The year AI broke our faith in the written world",
+      "dek": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1729240100637-121dff881553?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjB5ZWFyJTIwQUklMjBicm9rZSUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4NDcwMTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "The Pixel Tag is almost the best Android tracker around",
+      "dek": "The Pixel Tag is pretty, sleek, and only available in gray.\t\n\nGoogle has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1660507224958-729c18ba1277?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBQaXhlbCUyMFRhZyUyMGlzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg0NzAxNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Kristijan Arsov on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-10",
+      "topic": "in-the-world",
+      "headline": "The AI race to where?",
+      "dek": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1776952199880-b9619672c86a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBBSSUyMHJhY2UlMjB0byUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4NDcwMTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2026-12-28-in-the-world-11",
+      "topic": "in-the-world",
+      "headline": "The Modern CEOs of the year",
+      "dek": "Hello and welcome to Modern CEO! I’m Stephanie Mehta, CEO and chief content officer of Mansueto Ventures. Each week this newsletter explores inclusive approaches to leadership drawn from conversations with executives and entrepreneurs, and from the pages of Inc. and Fast Company. If you received thi",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91659990/the-modern-ceos-of-the-year",
+      "publishedAt": "2026-12-28T12:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1564518160120-94178fcdf5d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGUlMjBNb2Rlcm4lMjBDRU9zJTIwb2YlMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODQ3MDE1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Sean Driscoll on Unsplash"
     }
   ]
 }
