@@ -9,9 +9,10 @@
       "dek": "UX Studio expects agentic products, generative UI, prompt-based animation editing and voice control to lead the year.",
       "source": "UX Studio",
       "sourceUrl": "https://www.uxstudioteam.com/ux-blog/product-design-ux-predictions",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1743385779313-ac03bb0f997b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxOaW5lJTIwcHJlZGljdGlvbnMlMjBmb3IlMjBwcm9kdWN0JTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODg5Mzk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": true
+      "isHero": true,
+      "imageCredit": "Photo by Kelly Sikkema on Unsplash"
     },
     {
       "id": "2027-01-02-product-design-1",
@@ -20,9 +21,10 @@
       "dek": "Tom Scott and Vitor Amaral argue that designers are increasingly building and shipping code themselves.",
       "source": "Verified Insider",
       "sourceUrl": "https://verifiedinsider.substack.com/p/product-design-in-2027",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1683818051102-dd1199d163b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQcm9kdWN0JTIwZGVzaWduJTIwaW4lMjAyMDI3JTNBJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODg5Mzk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Kevin Shek on Unsplash"
     },
     {
       "id": "2027-01-02-product-design-2",
@@ -31,9 +33,10 @@
       "dek": "Fuselab expects oversight screens to move to the centre of design work while runtime generative UI stays rare.",
       "source": "Fuselab Creative",
       "sourceUrl": "https://fuselabcreative.com/ai-design-predictions/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1630852722172-a1943ca8a55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUZW4lMjBBSSUyMGRlc2lnbiUyMHByZWRpY3Rpb25zJTJDJTIwcHJvZHVjdC1kZXNpZ258ZW58MHwwfHx8MTc5ODg5Mzk1MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Karl Solano on Unsplash"
     },
     {
       "id": "2027-01-02-product-design-3",
@@ -42,9 +45,10 @@
       "dek": "Agentic UX, adaptive interfaces, design-code convergence and accessibility as a legal baseline make the list.",
       "source": "Lollypop",
       "sourceUrl": "https://lollypop.design/blog/2026/december/design-trends-2027/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1658863025658-4a259cc68fc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMCUyMGRlc2lnbiUyMHRyZW5kcyUyMGZvciUyMHByb2R1Y3QtZGVzaWdufGVufDB8MHx8fDE3OTg4OTM5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by 2H Media on Unsplash"
     },
     {
       "id": "2027-01-02-ux-research-0",
@@ -53,9 +57,10 @@
       "dek": "Jakob Nielsen covers a Molich et al. study of actual user interviews, with advice such as not rephrasing guide questions.",
       "source": "Jakob Nielsen",
       "sourceUrl": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261204",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1518349619113-03114f06ac3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSZWFsJTIwaW50ZXJ2aWV3JTIwYW5hbHlzaXMlMjB5aWVsZHMlMjB1eC1yZXNlYXJjaHxlbnwwfDB8fHwxNzk4ODkzOTUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by David Travis on Unsplash"
     },
     {
       "id": "2027-01-02-ux-research-1",
@@ -64,9 +69,10 @@
       "dek": "Seer Interactive's recorded ChatGPT and Google AI Mode sessions point to product images driving clicks and agentic buying lagging.",
       "source": "Seer Interactive",
       "sourceUrl": "https://seerinteractive.com/insights/ai-search-predictions",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1576153192396-180ecef2a715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMTMlMjB1c2FiaWxpdHklMjBzZXNzaW9ucyUyMHNoYXBlJTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5ODg5Mzk1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Amélie Mourichon on Unsplash"
     },
     {
       "id": "2027-01-02-ux-research-2",
@@ -75,9 +81,10 @@
       "dek": "A roundup of Anthropic research says intentional use mattered more than hours.",
       "source": "Jakob Nielsen",
       "sourceUrl": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261218",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1664188613064-7eea761238f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTdHVkeSUyMG9mJTIwMiUyQzE5MiUyMHVzZXJzJTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5ODg5Mzk1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by David Trinks on Unsplash"
     },
     {
       "id": "2027-01-02-ux-research-3",
@@ -86,9 +93,10 @@
       "dek": "A Maze guide maps methods as generative or evaluative, qualitative or quantitative.",
       "source": "Maze",
       "sourceUrl": "https://maze.co/guides/ux-research/methods/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHwxMSUyMFVYJTIwcmVzZWFyY2glMjBtZXRob2RzJTIwdXgtcmVzZWFyY2h8ZW58MHwwfHx8MTc5ODg5Mzk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by UX Indonesia on Unsplash"
     },
     {
       "id": "2027-01-02-ai-tools-0",
@@ -97,9 +105,10 @@
       "dek": "The Grok beta goes to Ultra subscribers and invited testers; Qwen's new model handles image generation and editing.",
       "source": "EuropeClouds",
       "sourceUrl": "https://europeclouds.com/blog/ai-news-31-december-2026-the-last-launches-of-the-year",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1717143587138-2532a35ce9b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxZZWFyLWVuZCUyMGxhdW5jaGVzJTNBJTIwR3JvayUyMDUlMjBhaS10b29sc3xlbnwwfDB8fHwxNzk4ODkzOTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Mariia Berezovsky on Unsplash"
     },
     {
       "id": "2027-01-02-ai-tools-1",
@@ -108,9 +117,10 @@
       "dek": "The first day of the year also brought design tools, developer utilities and small consumer apps.",
       "source": "Startup Corners",
       "sourceUrl": "https://startupcorners.com/digest/product-digest-2027-01-02",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/16094046/pexels-photo-16094046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Matheus Bertelli on Pexels"
     },
     {
       "id": "2027-01-02-ai-tools-2",
@@ -119,9 +129,10 @@
       "dek": "A look back at the year's key developments in language models.",
       "source": "Digest AI",
       "sourceUrl": "https://digestai.news/story/simon-willison-reviews-key-ai-trends-and-2026-developments-in-llms",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Daniil Komov on Pexels"
     },
     {
       "id": "2027-01-02-ai-research-0",
@@ -130,9 +141,10 @@
       "dek": "Picks include a Lean-checked but not yet peer-reviewed Riemann proof, template-free enzyme design and a mammography trial.",
       "source": "Jorge Bravo Abad",
       "sourceUrl": "https://bravoabad.substack.com/p/ten-highlights-of-ai-for-science",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUZW4lMjBoaWdobGlnaHRzJTIwb2YlMjBBSSUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTg4OTM5NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2027-01-02-ai-research-1",
@@ -141,20 +153,10 @@
       "dek": "University of Florida researchers found sharply degraded detection of tree trunks and fruit.",
       "source": "University of Florida",
       "sourceUrl": "https://news.ufl.edu/2026/12/ai-ag-camera-study/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1770233621425-5d9ee7a0a700?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBZHZlcnNhcmlhbCUyMHBpeGVsJTIwY2hhbmdlcyUyMGNhbiUyMGFpLXJlc2VhcmNofGVufDB8MHx8fDE3OTg4OTM5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2027-01-02-ai-research-2",
-      "topic": "ai-research",
-      "headline": "Biology reckons with a flood of AI-generated conjectures",
-      "dek": "MIT Technology Review covers biologists' reaction to Anthropic releasing more than 250 AI-generated conjectures.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Zach M on Unsplash"
     },
     {
       "id": "2027-01-02-ai-research-3",
@@ -163,9 +165,10 @@
       "dek": "Researchers introduce code-vad, a very small detector for streaming audio.",
       "source": "Digest AI",
       "sourceUrl": "https://digestai.news/story/researchers-introduce-code-vad-for-streaming-voice-activity-detection",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1598550480917-1c485268676e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxTdHJlYW1pbmclMjB2b2ljZSUyMGFjdGl2aXR5JTIwZGV0ZWN0aW9uJTIwYWktcmVzZWFyY2h8ZW58MHwwfHx8MTc5ODg5Mzk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by ELLA DON on Unsplash"
     },
     {
       "id": "2027-01-02-iot-hardware-0",
@@ -174,9 +177,10 @@
       "dek": "The company will demo edge AI, smart home, cargo and sensing connectivity from January 6.",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/semtech-connects-physical-world-ai-130000742.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/35652454/pexels-photo-35652454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Tanha Tamanna  Syed on Pexels"
     },
     {
       "id": "2027-01-02-iot-hardware-1",
@@ -185,9 +189,10 @@
       "dek": "EforLink will show it at CES alongside a UWB pet door; pricing is unconfirmed.",
       "source": "Gizmotimes",
       "sourceUrl": "https://www.gizmotimes.com/news/eforlink-uwb-id-presence-sensor-pet-door-ces-2027/61586",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/27662922/pexels-photo-27662922.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Jakub Zerdzicki on Pexels"
     },
     {
       "id": "2027-01-02-iot-hardware-2",
@@ -196,9 +201,10 @@
       "dek": "The lineup spans motion, soil, leak and climate sensors plus plugs and lighting over Thread.",
       "source": "Forbes",
       "sourceUrl": "https://www.forbes.com/sites/paullamkin/2026/12/28/third-reality-is-going-big-on-matter-and-local-control-at-ces-2027/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1714123113510-8f3954b277e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxUaGlyZCUyMFJlYWxpdHklMjBnb2VzJTIwYmlnJTIwaW90LWhhcmR3YXJlfGVufDB8MHx8fDE3OTg4OTM5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Daniel Silva on Unsplash"
     },
     {
       "id": "2027-01-02-iot-hardware-3",
@@ -207,9 +213,10 @@
       "dek": "The Matter-based hub includes in-home elder-care monitoring.",
       "source": "The Elec",
       "sourceUrl": "https://www.thelec.net/news/articleView.html?idxno=15598",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1519558260268-cde7e03a0152?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXaGF0c01hdHRlciUyN3MlMjBBSSUyMGhvbWUlMjBodWIlMjBpb3QtaGFyZHdhcmV8ZW58MHwwfHx8MTc5ODg5Mzk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by BENCE BOROS on Unsplash"
     },
     {
       "id": "2027-01-02-aiot-0",
@@ -218,20 +225,10 @@
       "dek": "RT Insights expects demand across robotics, industry and agriculture, with real-time data and security as the main hurdles.",
       "source": "RT Insights",
       "sourceUrl": "https://rtinsights.com/artificial-intelligence/physical-ai-in-2027-bringing-artificial-intelligence-into-the-real-world",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxQaHlzaWNhbCUyMEFJJTIwaW4lMjAyMDI3JTIwYWlvdHxlbnwwfDB8fHwxNzk4ODkzOTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2027-01-02-aiot-1",
-      "topic": "aiot",
-      "headline": "Edge AI roundup: LoRa Plus, HaLow cameras and AI-to-PLC loops",
-      "dek": "IoT News Digest 2648 tracks edge AI moves from Semtech, CamThink, Ambarella and Siemens.",
-      "source": "IoT News Digest",
-      "sourceUrl": "https://iotdigest.substack.com/p/iot-news-digest-2648",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Igor Omilaev on Unsplash"
     },
     {
       "id": "2027-01-02-aiot-2",
@@ -240,9 +237,10 @@
       "dek": "The provider will show five product areas aimed at taking connected devices from prototype to mass production.",
       "source": "PR Newswire",
       "sourceUrl": "https://www.prnewswire.com/news-releases/uascent-to-showcase-end-to-end-ai-and-iot-solutions-for-consumer-electronics-at-ces-2027-302975736.html",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/41389969/pexels-photo-41389969.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Dan Davison on Pexels"
     },
     {
       "id": "2027-01-02-smart-agriculture-0",
@@ -251,20 +249,10 @@
       "dek": "By 2030, 70% of monitoring equipment should be digital, 60% of that using IoT.",
       "source": "VnEconomy",
       "sourceUrl": "https://en.vneconomy.vn/application-of-iot-in-the-agriculture-and-environment-sector-to-be-enhanced.htm",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1732098407342-6b6a05e3da3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxWaWV0bmFtJTIwdGFyZ2V0cyUyMElvVCUyMGZvciUyMHNtYXJ0LWFncmljdWx0dXJlfGVufDB8MHx8fDE3OTg4OTM5NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2027-01-02-smart-agriculture-1",
-      "topic": "smart-agriculture",
-      "headline": "Data-driven precision agriculture framework pairs IoT sensors with resource management",
-      "dek": "A research article proposes a sensor-based framework for sustainable farming.",
-      "source": "ScienceDirect",
-      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2773186326002410",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Vivu Vietnam on Unsplash"
     },
     {
       "id": "2027-01-02-smart-agriculture-2",
@@ -273,9 +261,10 @@
       "dek": "Tampered camera input degraded AI detection in orchard pipelines, a concern for autonomous field equipment.",
       "source": "University of Florida",
       "sourceUrl": "https://news.ufl.edu/2026/12/ai-ag-camera-study/",
-      "imageUrl": null,
+      "imageUrl": "https://images.unsplash.com/photo-1594771804886-a933bb2d609b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxVRiUyMHN0dWR5JTIwZXhwb3NlcyUyMGElMjBzbWFydC1hZ3JpY3VsdHVyZXxlbnwwfDB8fHwxNzk4ODkzOTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Randy Fath on Unsplash"
     },
     {
       "id": "2027-01-02-career-signals-0",
@@ -284,64 +273,120 @@
       "dek": "Market Data role listed at EUR 70,000-90,000.",
       "source": "UI/UX Jobs Board",
       "sourceUrl": "https://uiuxjobsboard.com/job/1779226-principal-product-designer-barcelona-spain",
-      "imageUrl": null,
+      "imageUrl": "https://images.pexels.com/photos/5561915/pexels-photo-5561915.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
       "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
-    },
-    {
-      "id": "2027-01-02-career-signals-1",
-      "topic": "career-signals",
-      "headline": "The Knot Worldwide: Lead Product Designer, The Bump, Barcelona",
-      "dek": "Listed on the company's Greenhouse board; check it is still open, as one aggregator marks it filled.",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5427377008",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "isHero": false,
+      "imageCredit": "Photo by Leeloo The First on Pexels"
     },
     {
       "id": "2027-01-02-in-the-world-0",
       "topic": "in-the-world",
-      "headline": "2027 is our last chance to control AI",
-      "dek": "Nicolas Berggruen and Nathan Gardels call for pre-release safety testing and US-China cooperation.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "headline": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+      "dek": "The best glass of juice is the one you’ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/gallery/the-best-juicer-2027/",
+      "publishedAt": "Sat, 02 Jan 2027 11:03:00 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1730453040295-c05a8c31d63b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHw3JTIwQmVzdCUyMEp1aWNlcnMlMjAlMjgyMDI3JTI5JTNBJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg4OTM5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
     },
     {
       "id": "2027-01-02-in-the-world-1",
       "topic": "in-the-world",
-      "headline": "Intellectual debt after generative AI",
-      "dek": "James O'Sullivan asks who actually understands AI-assisted work once it is signed off.",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "dek": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. \nPlaud is one of the most popular brands o",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "imageUrl": "https://images.pexels.com/photos/5380652/pexels-photo-5380652.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Tima Miroshnichenko on Pexels"
     },
     {
       "id": "2027-01-02-in-the-world-2",
       "topic": "in-the-world",
-      "headline": "What was coding?",
-      "dek": "Samuel Arbesman argues programming has always changed form and will survive AI agents.",
-      "source": "Aeon",
-      "sourceUrl": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "headline": "Release your font rage with our new game, Fontsmasher",
+      "dek": "Pixelated lightning is shooting from the blood-red December sky. My character’s 8-bit eyes are bloodshot; he’s wearing green Hulk hands. The rain is coming down in sheets and the fonts are falling too fast and I don’t know how to stop this madness. My video game is playing like Tetris on level 29. I",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game",
+      "publishedAt": "2027-01-02T12:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1570716892027-8347dbdac4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxSZWxlYXNlJTIweW91ciUyMGZvbnQlMjByYWdlJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg4OTM5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Drew Beamer on Unsplash"
     },
     {
       "id": "2027-01-02-in-the-world-3",
       "topic": "in-the-world",
-      "headline": "Why nostalgia and retro tech went mainstream",
-      "dek": "Cassettes, dumbphones and wired headphones read as a response to AI and constant connectivity.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T08:00:00.000Z",
-      "isHero": false
+      "headline": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "dek": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "publishedAt": "Fri, 01 Jan 2027 16:21:15 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1798625146756-4b832b695cb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxNZWV0JTIwdGhlJTIwTlNBJTI3cyUyMHRvcCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4ODkzOTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Andreas Conrad FrontRowSociety on Unsplash"
+    },
+    {
+      "id": "2027-01-02-in-the-world-4",
+      "topic": "in-the-world",
+      "headline": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "dek": "Comments",
+      "source": "Hacker News",
+      "sourceUrl": "https://data.pewdiepie.com/",
+      "publishedAt": "Sat, 02 Jan 2027 11:58:16 +0000",
+      "imageUrl": "https://images.unsplash.com/photo-1690233339256-777b854ad0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBamF4JTIwaXMlMjBhJTIwZmluZS10dW5lZCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4ODkzOTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Winston Tjia on Unsplash"
+    },
+    {
+      "id": "2027-01-02-in-the-world-5",
+      "topic": "in-the-world",
+      "headline": "Google raises Pixel 11 prices by up to $350",
+      "dek": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 to ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxHb29nbGUlMjByYWlzZXMlMjBQaXhlbCUyMDExJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg4OTM5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Daniel Romero on Unsplash"
+    },
+    {
+      "id": "2027-01-02-in-the-world-6",
+      "topic": "in-the-world",
+      "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "dek": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1781643439137-b578fa8b1179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxBbnRocm9waWMlMjBzYXlzJTIwaXQlMjAlRTIlODAlOTh1bmludGVudGlvbmFsbHklRTIlODAlOTklMjBpbi10aGUtd29ybGR8ZW58MHwwfHx8MTc5ODg5Mzk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brecht Corbeel on Unsplash"
+    },
+    {
+      "id": "2027-01-02-in-the-world-7",
+      "topic": "in-the-world",
+      "headline": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "dek": "Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images\t\n\nThe new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in additi",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
+      "imageUrl": "https://images.pexels.com/photos/37707710/pexels-photo-37707710.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "imageCredit": "Photo by Jocelyn Erskine-Kellie on Pexels"
+    },
+    {
+      "id": "2027-01-02-in-the-world-8",
+      "topic": "in-the-world",
+      "headline": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+      "dek": "If we believe certain people in the know, AI is about to break encryption, potentially rendering all our data accessible to any bad actor who wants it. And that’s bad news for any individual or company that sends messages, financial transactions, or files over the internet.\nYet if our current encryp",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum",
+      "publishedAt": "2027-01-02T10:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1717505694195-e8bf65dc52b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxJZiUyMEFJJTIwaXMlMjBhYm91dCUyMGluLXRoZS13b3JsZHxlbnwwfDB8fHwxNzk4ODkzOTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Brett Jordan on Unsplash"
+    },
+    {
+      "id": "2027-01-02-in-the-world-9",
+      "topic": "in-the-world",
+      "headline": "Watch out, YouTube: This free site turns the Internet Archive into live ’90s cable",
+      "dek": "My family had a VHS tape we slowly filled with Christmas specials. We didn’t bother to stop recording for the commercials, so over time the tape became a time capsule—a way to experience not just Rudolph and Frosty but also all the weird commercials​ that aired in the early ’90s.\nI’m not alone. It t",
+      "source": "Fast Company",
+      "sourceUrl": "https://www.fastcompany.com/91661023/watch-internet-archive-video",
+      "publishedAt": "2027-01-02T10:00:00",
+      "imageUrl": "https://images.unsplash.com/photo-1762340274205-06b6e0147640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MzEwNTJ8MHwxfHNlYXJjaHwxfHxXYXRjaCUyMG91dCUyQyUyMFlvdVR1YmUlM0ElMjBUaGlzJTIwaW4tdGhlLXdvcmxkfGVufDB8MHx8fDE3OTg4OTM5Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Zulfugar Karimov on Unsplash"
     }
   ]
 }
